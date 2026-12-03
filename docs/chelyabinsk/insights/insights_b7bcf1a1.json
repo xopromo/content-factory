@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "platform": "Городские события",
+    "title": "В Челябинске объявлен аукцион на застройку квартала в ...",
+    "content": "1 day ago · В Челябинске объявили аукцион на застройку старых кварталов с двухэтажками. Количество комментариев 82 | 74.ру",
+    "snippet": "1 day ago · В Челябинске объявили аукцион на застройку старых кварталов с двухэтажками. Количество комментариев 82 | 74.ру",
+    "summary": "",
+    "source_published_at": "",
+    "category": "infrastructure",
+    "confidence": 7,
+    "discovered_at": "2026-12-03T06:38:06.393761",
+    "tags": [],
+    "source_url": "https://74.ru/text/gorod/2026/12/02/76807042/comments/"
+  },
+  {
+    "id": 2,
+    "platform": "Общество и жизнь",
+    "title": "Увеличение пассажиропотока на Южном Урале в 2026 году ...",
+    "content": "1 day ago · Губерния - Южный Урал В ноябре 2026 года более 792 тысяч пассажиров воспользовались услугами железной дороги. Это на 4,7% больше, чем в ноябре 2025 года.",
+    "snippet": "1 day ago · Губерния - Южный Урал В ноябре 2026 года более 792 тысяч пассажиров воспользовались услугами железной дороги. Это на 4,7% больше, чем в ноябре 2025 года.",
+    "summary": "",
+    "source_published_at": "",
+    "category": "regional",
+    "confidence": 7,
+    "discovered_at": "2026-12-03T06:38:47.641725",
+    "tags": [],
+    "source_url": "https://molniya.ru/chelyabinsk/novosti-obshchestva/bolee-9-5-mln-chelovek-sostavil-passazhiropotok-na-zheleznoy-doroge-v-chelyabinskoy-oblasti-s-nachala-goda-446178"
+  }
+]
