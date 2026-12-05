@@ -1,6 +1,6 @@
 {
-  "total_insights": 759,
-  "last_updated": "2026-12-04T17:55:46.215972",
+  "total_insights": 760,
+  "last_updated": "2026-12-05T17:53:42.971956",
   "insights": [
     {
       "id": 1,
@@ -10352,6 +10352,20 @@
       "discovered_at": "2026-05-31T09:59:33.192080",
       "tags": [],
       "source_url": "https://ytimarketing.ru/blog/kak-yandeks-realno-primenyaet-minus-slova-to-chto-tratit-bjudzhety/"
+    },
+    {
+      "id": 1,
+      "platform": "VK",
+      "title": "Лучшее время для публикации в VK, Instagram и Telegram в 2026 ...",
+      "content": "Apr 2, 2026 · Оптимальные часы для публикации в VK, Instagram и Telegram в 2026: данные, таблицы, рекомендации по дням недели.",
+      "snippet": "Apr 2, 2026 · Оптимальные часы для публикации в VK, Instagram и Telegram в 2026: данные, таблицы, рекомендации по дням недели.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "timing",
+      "confidence": 7,
+      "discovered_at": "2026-12-05T17:52:54.041159",
+      "tags": [],
+      "source_url": "https://marbsocial.com/blog/best-posting-time-vk-instagram-telegram-2026/"
     },
     {
       "id": 1,
