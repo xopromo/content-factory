@@ -1,0 +1,963 @@
+{
+  "session_id": "7e3cd813",
+  "started_at": "2026-12-08T17:53:06.482829",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-08T17:53:06.482842",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "7e3cd813",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:06.482882",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:06.482893",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:11.082651",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:13.377671",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Занесло на встречку. Два водителя погибли в лобовом ДТП на федеральной трассе в ",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:13.377706",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В ДТП с такси в Челябинской области погиб подросток - 8 декабря 2026 | 74.ру",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:13.377722",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Водитель грузовика рассыпал трубы по проспекту Ленина в Челябинске — видео - 8 д",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:13.377734",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:16.473852",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:18.245192",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:53:37.271428",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:28.280441",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Авария парализовала федеральную трассу - Газета | Новости",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:28.280482",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В ДТП на трассе под Уйским погиб подросток | Новости ...",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:28.280515",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "ДТП на Урале: погиб подросток из-за косули на дороге",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:28.280526",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 6
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:28.280535",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:28.280542",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:32.551453",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:33.256597",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Челябинский аэропорт закрыли из-за угрозы БПЛА - 7 декабря 2026 | 74.ру",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:33.256633",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Беспилотная опасность в Челябинской области - 7 декабря 2026 | 74.ру",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:33.256648",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Трасса М-5 в Челябинской области встала в пробку из-за ДТП - 8 декабря 2026 | 74",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:33.256658",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:34.443911",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Мэрия опровергла засекреченные беременности пони и гибель жеребенка в зоопарке Ч",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:34.443943",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало про",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:34.443956",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Почему перекрыли улицу Морскую на ЧМЗ в Челябинске - 7 декабря 2026 | 74.ру",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:34.443964",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:35.749308",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Высотные башни и собственный парк на крыше: разбираемся, не станет ли проект нов",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:35.749361",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Когда продлят улицу Братьев Кашириных в Челябинске - 7 декабря 2026 | 74.ру",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:35.749376",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Почему перекрыли улицу Морскую на ЧМЗ в Челябинске - 7 декабря 2026 | 74.ру",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:35.749402",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:37.102732",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 9
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:37.102781",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:37.102793",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:38.681345",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Возле ТК Кольцо в Челябинске появится новый храм - 7 декабря 2026 | 74.ру",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:38.681393",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало про",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:38.681410",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Беспилотная опасность в Челябинской области - 7 декабря 2026 | 74.ру",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:38.681420",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:39.717000",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:41.540536",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:50.215034",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Новости науки: разработки и технологии в Челябинской области",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:50.215068",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 4
+      }
+    },
+    {
+      "timestamp": "2026-12-08T17:54:50.215079",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-08T17:54:50.215104",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 19,
+        "insights_by_platform": {
+          "ЧП и происшествия": 6,
+          "Городские события": 9,
+          "Общество и жизнь": 4
+        },
+        "insights_by_category": {
+          "accidents": 6,
+          "highlights": 3,
+          "government": 3,
+          "infrastructure": 3,
+          "society": 3,
+          "regional": 1
+        },
+        "top_categories": [
+          [
+            "accidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Занесло на встречку. Два водителя погибли в лобовом ДТП на федеральной трассе в ",
+                "content": "1 day ago - Авария произошла в 14:15 7 декабря на 125-м километре.",
+                "snippet": "1 day ago - Авария произошла в 14:15 7 декабря на 125-м километре.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-08T17:53:13.377652",
+                "tags": [],
+                "source_url": "/go/v1/AQ4_R7VX7PRmaxhD_AH7s61FSySA0--Dboy981hfgOdX34km-C3Y7LKO3MMDL8vX2VfBtR_Xl3nw3Dg0W7z6bMYx5ICMkN6n9vmeL98gqKSHD86Zp-nHkcc7Pzm3He9z8P3CACA-DS8WVvoQkOUusNG9SpKehtTzFh8zrM70pY5wMn3cv28HP0BbHSClkBRPxfrhPLXBPI0nnosQaysHEiwklQc"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "В ДТП с такси в Челябинской области погиб подросток - 8 декабря 2026 | 74.ру",
+                "content": "11 hours ago - В Уйском округе в ДТП с такси погиб 17-летний подросток. Об этом сообщили в ГАИ Челябинской области.",
+                "snippet": "11 hours ago - В Уйском округе в ДТП с такси погиб 17-летний подросток. Об этом сообщили в ГАИ Челябинской области.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-08T17:53:13.377701",
+                "tags": [],
+                "source_url": "/go/v1/AQ4_R7VX7PRmaxhD_AH7s61FSySA0--Dboy981hfgRBoRMHPytGfaA2f_V77pMnMMDn6g6-RXFyro5F5Y4Ur9M0XY519jHQMb3YbaB56qcZduxuFiQ-KnJ-vginBzrcTa8yTVIGaPyetiAXb9K9zKsJtt-1VSTDwrag2Yt98-JH6GhDpTNvdHmaXoyG1ivfMk-lYwrQEJjZoLO23x0Ijd2rg4go"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Водитель грузовика рассыпал трубы по проспекту Ленина в Челябинске — видео - 8 д",
+                "content": "7 hours ago - Водитель грузовика рассыпал трубы на проспекте Ленина. Утром 8 декабря произошло ДТП с участием тягача Volvo.",
+                "snippet": "7 hours ago - Водитель грузовика рассыпал трубы на проспекте Ленина. Утром 8 декабря произошло ДТП с участием тягача Volvo.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-08T17:53:13.377717",
+                "tags": [],
+                "source_url": "/go/v1/AQ4_R7VX7PRmaxhD_AH7s61FSySA0--Dboy981hfg55_xHMDA9LW8JlJOnTLYNB_FI9A80v9xZKHijasgg_ZTXQkwHRczh8k4Y3TWEeY2DljT3RwBknMnMUt6GQzBiaC01i_zLdYDq-8uWrCr1S3-l_1i9AXmW7DuJL97qH8JNoHW3Sh_zE9Ztv34bs5vY4YrkmL8LPQy6n_rIRNwyg2k-8Y9QI"
+              },
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Авария парализовала федеральную трассу - Газета | Новости",
+                "content": "Вот краткое саммари статьи с практическими инсайтами для водителей:\n\n* Учет дорожных условий: Гололед и сложные участки (склоны, трассы федерального значения) требуют максимальной концентрации и снижения скорости для предотвращения неуправляемых заносов.\n* Использование инфраструктуры: В экстренных ситуациях дорожные ограждения (отбойники) эффективно предотвращают вылет транспорта в кювет или встречную полосу, минимизируя тяжесть последствий.\n* Минимизация рисков: Избегайте резких маневров при столкновении с препятствиями (как в случае с автомобилем BYD) и своевременно оценивайте дорожную обстановку, чтобы не блокировать движение на ключевых магистралях.",
+                "snippet": "17 hours ago · В Челябинской области на трассе М-5 под Ашой авария серьезно затруднила проезд. Об этом сообщает Telegram-канал «Новости Челябинска». «Водитель BYD по дороге в Челябинск ...",
+                "summary": "Вот краткое саммари статьи с практическими инсайтами для водителей:\n\n* Учет дорожных условий: Гололед и сложные участки (склоны, трассы федерального значения) требуют максимальной концентрации и снижения скорости для предотвращения неуправляемых заносов.\n* Использование инфраструктуры: В экстренных ситуациях дорожные ограждения (отбойники) эффективно предотвращают вылет транспорта в кювет или встречную полосу, минимизируя тяжесть последствий.\n* Минимизация рисков: Избегайте резких маневров при столкновении с препятствиями (как в случае с автомобилем BYD) и своевременно оценивайте дорожную обстановку, чтобы не блокировать движение на ключевых магистралях.",
+                "source_published_at": "2026-12-08",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-08T17:54:28.280414",
+                "tags": [],
+                "source_url": "https://www.gazeta.press/auto/news/2026/12/08/29919001.shtml"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "В ДТП на трассе под Уйским погиб подросток | Новости ...",
+                "content": "**\n\n* Игнорирование правил безопасности (непристёгнутые ремни) в критической ситуации привело к смертельному исходу пассажира при вылете из салона.\n* Попытка маневра (объезд животного) на небезопасной скорости в сочетании с техническими неисправностями автомобиля спровоцировала неуправляемый занос и съезд с дороги.\n* Использование нелегального транспорта для перевозок влечет за собой жесткие административные санкции, включая штрафы за технические нарушения и ведение незарегистрированного бизнеса (ст. 14.1 КоАП РФ).",
+                "snippet": "17 hours ago · В ДТП на трассе под Уйским погиб подросток, Урал-пресс-информ Челябинск, новости Челябинская область",
+                "summary": "**\n\n* Игнорирование правил безопасности (непристёгнутые ремни) в критической ситуации привело к смертельному исходу пассажира при вылете из салона.\n* Попытка маневра (объезд животного) на небезопасной скорости в сочетании с техническими неисправностями автомобиля спровоцировала неуправляемый занос и съезд с дороги.\n* Использование нелегального транспорта для перевозок влечет за собой жесткие административные санкции, включая штрафы за технические нарушения и ведение незарегистрированного бизнеса (ст. 14.1 КоАП РФ).",
+                "source_published_at": "2026-12-08",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-08T17:54:28.280474",
+                "tags": [],
+                "source_url": "https://uralpress.ru/news/v-dtp-na-trasse-pod-uyskim-pogib-podrostok-2026-12-08"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "ДТП на Урале: погиб подросток из-за косули на дороге",
+                "content": "При освещении ЧП в digital-медиа наиболее эффективно работает структура «сильный локальный заголовок-триггер → детализация причин (дикая природа, превышение скорости) → юридические и социальные последствия». \n\nДля повышения практической ценности и виральности контента маркетологам важно смещать фокус с самой трагедии на наглядный разбор системных ошибок (нелегальный извоз, игнорирование ремней, неисправность авто). \n\nПубликации о происшествиях необходимо завершать официальным призывом к безопасности или памяткой - это снижает негативный эмоциональный шлейф и повышает экспертное доверие к площадке. \n\nРабота с чувствительным ЧП-контентом требует строгого фактологического тона без «желтизны», что критически важно для сохранения репутации бренда или СМИ.",
+                "snippet": "17 hours ago · В Челябинской области выясняют причины смертельного ДТП на трассе, в котором погиб 18-летний юноша. Как ...",
+                "summary": "При освещении ЧП в digital-медиа наиболее эффективно работает структура «сильный локальный заголовок-триггер → детализация причин (дикая природа, превышение скорости) → юридические и социальные последствия». \n\nДля повышения практической ценности и виральности контента маркетологам важно смещать фокус с самой трагедии на наглядный разбор системных ошибок (нелегальный извоз, игнорирование ремней, неисправность авто). \n\nПубликации о происшествиях необходимо завершать официальным призывом к безопасности или памяткой - это снижает негативный эмоциональный шлейф и повышает экспертное доверие к площадке. \n\nРабота с чувствительным ЧП-контентом требует строгого фактологического тона без «желтизны», что критически важно для сохранения репутации бренда или СМИ.",
+                "source_published_at": "2026-12-08T12:54",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-08T17:54:28.280494",
+                "tags": [],
+                "source_url": "https://rg.ru/2026/12/08/reg-urfo/na-urale-v-dtp-iz-za-vyskochivshej-na-dorogu-kosuli-pogib-18-letnij-podrostok.html"
+              }
+            ]
+          ],
+          [
+            "highlights",
+            [
+              {
+                "id": 7,
+                "platform": "Городские события",
+                "title": "Челябинский аэропорт закрыли из-за угрозы БПЛА - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - В понедельник, 7 декабряя, Росавиация закрыла челябинский аэропорт. Об этом сообщили в пресс-службе ведомства.",
+                "snippet": "1 day ago - В понедельник, 7 декабряя, Росавиация закрыла челябинский аэропорт. Об этом сообщили в пресс-службе ведомства.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:33.256579",
+                "tags": [],
+                "source_url": "/go/v1/AXkS5kDMIV0CaxhEOAGu4ofugsgczQQueHqTNIfSgvwBSZvv56y4apm3a_Fs2g4DSJjrUMp5I-Jfv6-oxVjFmBJKsM70vQSbP6slSjvurhsKUze4OGg_pcbvONi4F4RuyTPvv1TiqDF8jlUt0HWinARoz5SycWlKdN4moAGL2Q8xLpkXkZd6R5QY0GMVm_08k_DmY-TJIuqsASQqrK4d2tJReAE"
+              },
+              {
+                "id": 8,
+                "platform": "Городские события",
+                "title": "Беспилотная опасность в Челябинской области - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - «Закрыл двери перед носом». В Челябинске троллейбус увез ребенка, оставив на остановке родителей",
+                "snippet": "1 day ago - «Закрыл двери перед носом». В Челябинске троллейбус увез ребенка, оставив на остановке родителей",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:33.256627",
+                "tags": [],
+                "source_url": "/go/v1/AXkS5kDMIV0CaxhEOAGu4ofugsgczQQueHqTNIfShTwS3jlyBEaM1h5_GzTpXu0ReC2jcmO4IcuquHVTqnkMmNkefii22fCWhbZjgYjJYKN2s8AWWcfQL9j5BMnNsBuJjKoY2sBsyzX9TJx6tirrN5U7o1uuCcwxtokVeXFIOQPh0nMJKKngLxgUYeBZMRzLwjVgPeGg1UaYUYjZEhbHAQ"
+              },
+              {
+                "id": 9,
+                "platform": "Городские события",
+                "title": "Трасса М-5 в Челябинской области встала в пробку из-за ДТП - 8 декабря 2026 | 74",
+                "content": "9 hours ago - Трасса М-5 в Челябинской области встала в пробку из-за ДТП - Происшествия - 8 декабря 2026 | 74.ру",
+                "snippet": "9 hours ago - Трасса М-5 в Челябинской области встала в пробку из-за ДТП - Происшествия - 8 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:33.256644",
+                "tags": [],
+                "source_url": "/go/v1/AXkS5kDMIV0CaxhEOAGu4ofugsgczQQueHqTNIfShntrFQVBFBz_9GX0Fn4ZtCvxvIp34OeLN_x8CKPzNTTy7jdo9owsUpNoWhLqrqAosgn8rl964Ded0N2h5nMMbx7Oi3W2kgp9kmWipFsVbH_hZLHxQRJILO7m_HLISpmqZDR9VQwW9q1H_AHjG2qKhXEW4Exl11GHxxFWNWRsQdppCfWvdgU"
+              }
+            ]
+          ],
+          [
+            "government",
+            [
+              {
+                "id": 10,
+                "platform": "Городские события",
+                "title": "Мэрия опровергла засекреченные беременности пони и гибель жеребенка в зоопарке Ч",
+                "content": "10 hours ago - Власти Челябинска опровергли обвинения в ветеринарных нарушениях в зоопарке.",
+                "snippet": "10 hours ago - Власти Челябинска опровергли обвинения в ветеринарных нарушениях в зоопарке.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:34.443894",
+                "tags": [],
+                "source_url": "/go/v1/Aa7a74VN8y6SaxhEOAHwu5aObZRc9roXywd6thZ8gMiMw5KVaRtYBvN_pwgBaQkHkJVxAbooPIXze86ghsfE-acEbzxTGDVwG26lBr5Fdv1eAGpRv_ag58G_FTCGXKEdMTxCfIqicDUKzKnlENDBXmU_vUIzz09XMPWpc_OAKa9U3YZDPE55JFzcuiRWH6-3bIJgV2P2Url3Ec9ZVGf5z44F"
+              },
+              {
+                "id": 11,
+                "platform": "Городские события",
+                "title": "В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало про",
+                "content": "1 day ago - В администрации Челябинска заявили, что на Шершневском кольце улучшилась пропускная способность после реконструкции — транспортный узел…",
+                "snippet": "1 day ago - В администрации Челябинска заявили, что на Шершневском кольце улучшилась пропускная способность после реконструкции — транспортный узел…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:34.443938",
+                "tags": [],
+                "source_url": "/go/v1/Aa7a74VN8y6SaxhEOAHwu5aObZRc9roXywd6thZ8gqXIvyq8gmxvoBuBq7DtXJVpafsVbpw_MFhs87Iink02CfdkhEioK8MUMju01inptdqdCWbpAKYOXbwkzxZ3nTsljIrcTPX_uqPwDqorkfjY6uIsasMgghrVjyBuuXFbkqsduDGsHOJzSxrLeQBvpmJ3m_b_zwdYGxCfNLRzGN0A4XGFlQU"
+              },
+              {
+                "id": 12,
+                "platform": "Городские события",
+                "title": "Почему перекрыли улицу Морскую на ЧМЗ в Челябинске - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - Проехать по мосту через железнодорожные пути не получится как минимум до 1 декабря 2027 года, сообщили в администрации Челябинска.",
+                "snippet": "1 day ago - Проехать по мосту через железнодорожные пути не получится как минимум до 1 декабря 2027 года, сообщили в администрации Челябинска.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:34.443952",
+                "tags": [],
+                "source_url": "/go/v1/Aa7a74VN8y6SaxhEOAHwu5aObZRc9roXywd6thZ8hQrF_JNtWzKfIQxI2JejvaqCgJCZATdIIz8V3KCUgRFM7Oml4MHmnIjXChjS6HQdyM5a5SsLOrNqqT7wff8Enl_EcpSA5rAJF_LV6NA-LqggNg_ilUhO9renQN_rEyNCwZQ6iksYPtgcb2C1G3otUooNpZ6bo-RaM21qJwgf0rvIUDcgqAc"
+              }
+            ]
+          ],
+          [
+            "infrastructure",
+            [
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "Высотные башни и собственный парк на крыше: разбираемся, не станет ли проект нов",
+                "content": "2 days ago - Транспортная доступность здесь неплохая, но пробки на этом участке — не редкость.",
+                "snippet": "2 days ago - Транспортная доступность здесь неплохая, но пробки на этом участке — не редкость.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:35.749291",
+                "tags": [],
+                "source_url": "/go/v1/AUt9Yq193NYjaxhEOAHuq4uUVQmzHIkugAkY77RrgLhIAL-LCQy7mJh2flUtewmpcx32HO1LKZbCWaBYsu_HkSGHGmnFeOblb14-MhR-ZllJVrRTqAKR5l8YnstzDHsk_Ph9CLb0MFJwnSdg8Tfpx2cDp820Qe7MGspQ14e3FIe3ISL7-wsf8fVFGUfrFIFKsCX_RNPobAguWj7J-KMfxw8"
+              },
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "Когда продлят улицу Братьев Кашириных в Челябинске - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - Продление улицы Братьев Кашириных до улицы Лыжных Батальонов в Челябинске может занять три года.",
+                "snippet": "1 day ago - Продление улицы Братьев Кашириных до улицы Лыжных Батальонов в Челябинске может занять три года.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:35.749355",
+                "tags": [],
+                "source_url": "/go/v1/AUt9Yq193NYjaxhEOAHuq4uUVQmzHIkugAkY77RrgViAL-_bs_2kmg6fN_ttYVEQAbq0Af6ncdbbDfRb90FKlb8_edT2UXdjOjhWL9XvhhL51CqsO5ZfIdgU8Ua4ZHA0C5KVVQaxEioJdaCT5QOxytwq311A812MAiJiz4r7uH72HaJNNgULWqEcqCv_pgAqY7rEiZtGWqaDhKL01bjBmtxFIg4"
+              },
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "Почему перекрыли улицу Морскую на ЧМЗ в Челябинске - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - На ЧМЗ на год закроют движение по улице Морской из-за ремонта моста - Дороги и транспорт - 7 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - На ЧМЗ на год закроют движение по улице Морской из-за ремонта моста - Дороги и транспорт - 7 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:35.749372",
+                "tags": [],
+                "source_url": "/go/v1/AUt9Yq193NYjaxhEOAHuq4uUVQmzHIkugAkY77RrgjJ6PqzDDKRHz2Ktscxo_-S3p6lGsoA-dtiP56a81BhblERQCOlNwrFDxMFulhn-oFK1JI-86oKj3BRAbKmXhWPSQPVOqXA6qDdcBKLRAW92hxfQx34QH18UlHqQW3VdD2w8GKx0gSc0iWx6BcoGHRPtjbP26-mhodnpQNLzg5VKVDVDzw8"
+              }
+            ]
+          ],
+          [
+            "society",
+            [
+              {
+                "id": 16,
+                "platform": "Общество и жизнь",
+                "title": "Возле ТК Кольцо в Челябинске появится новый храм - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - Напомним, ранее в Челябинске поспорили из-за поклонных крестов на въездах.",
+                "snippet": "1 day ago - Напомним, ранее в Челябинске поспорили из-за поклонных крестов на въездах.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:38.681328",
+                "tags": [],
+                "source_url": "/go/v1/AR7onCHfdjQNaxhEOAEw4t39KD72tlbrbfhAOPKnidm6VRkaN8KFdqyLekxPTiXNuF__a0SO5XWlKC5W7i0oMiZSIVnX-ORk5fITllDM-WQwfXrM_BzHH795fBA0gdMfDy1qEnMnO6Yv_W52HPiR45ZeVa-DJdgiCnPLvlCnbnB99vMm6ez_e5P8abHv5dBG3rsg6Wr5DIJX3Hhdnzt2CA"
+              },
+              {
+                "id": 17,
+                "platform": "Общество и жизнь",
+                "title": "В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало про",
+                "content": "1 day ago - Дороги и транспорт В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало пропускать больше машин",
+                "snippet": "1 day ago - Дороги и транспорт В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало пропускать больше машин",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:38.681371",
+                "tags": [],
+                "source_url": "/go/v1/AR7onCHfdjQNaxhEOAEw4t39KD72tlbrbfhAOPKnjIkDZ6O736QpW0OabvWKtaMpJXA-lDOn8JEgPupdfUeYD-rj31MwYbAFYpk5Tf6DTu3AxsqkiA7PB1_oYdNcrExPSitsD2nZ42whmHCbxQ4NkcOPkV_ATVKuRaZeRAuKnmx_ErLDM9Wqrr0F_q943NmJO8FoPgQZSRxvgXRoGkB6DmC2zQs"
+              },
+              {
+                "id": 18,
+                "platform": "Общество и жизнь",
+                "title": "Беспилотная опасность в Челябинской области - 7 декабря 2026 | 74.ру",
+                "content": "1 day ago - Объявлен режим беспилотной опасности в Челябинской области - Город - 7 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - Объявлен режим беспилотной опасности в Челябинской области - Город - 7 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-08T17:54:38.681406",
+                "tags": [],
+                "source_url": "/go/v1/AR7onCHfdjQNaxhEOAEw4t39KD72tlbrbfhAOPKnj0O1exUCxCN2OHfevOcTpGDTU7QUV5M2sZsup7aQXaJDHBJ6kyDxBWT7f6NI7-LqlxDedLuqSq7KHd69ENrg63q3fNgq_-sQZV9M_uWnMePMJLy7M1SkjuJqm1kMPpt_KwsODMXNMAyip0FCK3M4wOfXMN19Ptoz0M_XIWGGRrbzBw"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Занесло на встречку. Два водителя погибли в лобовом ДТП на федеральной трассе в ",
+      "content": "1 day ago - Авария произошла в 14:15 7 декабря на 125-м километре.",
+      "snippet": "1 day ago - Авария произошла в 14:15 7 декабря на 125-м километре.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-08T17:53:13.377652",
+      "tags": [],
+      "source_url": "/go/v1/AQ4_R7VX7PRmaxhD_AH7s61FSySA0--Dboy981hfgOdX34km-C3Y7LKO3MMDL8vX2VfBtR_Xl3nw3Dg0W7z6bMYx5ICMkN6n9vmeL98gqKSHD86Zp-nHkcc7Pzm3He9z8P3CACA-DS8WVvoQkOUusNG9SpKehtTzFh8zrM70pY5wMn3cv28HP0BbHSClkBRPxfrhPLXBPI0nnosQaysHEiwklQc"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "В ДТП с такси в Челябинской области погиб подросток - 8 декабря 2026 | 74.ру",
+      "content": "11 hours ago - В Уйском округе в ДТП с такси погиб 17-летний подросток. Об этом сообщили в ГАИ Челябинской области.",
+      "snippet": "11 hours ago - В Уйском округе в ДТП с такси погиб 17-летний подросток. Об этом сообщили в ГАИ Челябинской области.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-08T17:53:13.377701",
+      "tags": [],
+      "source_url": "/go/v1/AQ4_R7VX7PRmaxhD_AH7s61FSySA0--Dboy981hfgRBoRMHPytGfaA2f_V77pMnMMDn6g6-RXFyro5F5Y4Ur9M0XY519jHQMb3YbaB56qcZduxuFiQ-KnJ-vginBzrcTa8yTVIGaPyetiAXb9K9zKsJtt-1VSTDwrag2Yt98-JH6GhDpTNvdHmaXoyG1ivfMk-lYwrQEJjZoLO23x0Ijd2rg4go"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Водитель грузовика рассыпал трубы по проспекту Ленина в Челябинске — видео - 8 д",
+      "content": "7 hours ago - Водитель грузовика рассыпал трубы на проспекте Ленина. Утром 8 декабря произошло ДТП с участием тягача Volvo.",
+      "snippet": "7 hours ago - Водитель грузовика рассыпал трубы на проспекте Ленина. Утром 8 декабря произошло ДТП с участием тягача Volvo.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-08T17:53:13.377717",
+      "tags": [],
+      "source_url": "/go/v1/AQ4_R7VX7PRmaxhD_AH7s61FSySA0--Dboy981hfg55_xHMDA9LW8JlJOnTLYNB_FI9A80v9xZKHijasgg_ZTXQkwHRczh8k4Y3TWEeY2DljT3RwBknMnMUt6GQzBiaC01i_zLdYDq-8uWrCr1S3-l_1i9AXmW7DuJL97qH8JNoHW3Sh_zE9Ztv34bs5vY4YrkmL8LPQy6n_rIRNwyg2k-8Y9QI"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Авария парализовала федеральную трассу - Газета | Новости",
+      "content": "Вот краткое саммари статьи с практическими инсайтами для водителей:\n\n* Учет дорожных условий: Гололед и сложные участки (склоны, трассы федерального значения) требуют максимальной концентрации и снижения скорости для предотвращения неуправляемых заносов.\n* Использование инфраструктуры: В экстренных ситуациях дорожные ограждения (отбойники) эффективно предотвращают вылет транспорта в кювет или встречную полосу, минимизируя тяжесть последствий.\n* Минимизация рисков: Избегайте резких маневров при столкновении с препятствиями (как в случае с автомобилем BYD) и своевременно оценивайте дорожную обстановку, чтобы не блокировать движение на ключевых магистралях.",
+      "snippet": "17 hours ago · В Челябинской области на трассе М-5 под Ашой авария серьезно затруднила проезд. Об этом сообщает Telegram-канал «Новости Челябинска». «Водитель BYD по дороге в Челябинск ...",
+      "summary": "Вот краткое саммари статьи с практическими инсайтами для водителей:\n\n* Учет дорожных условий: Гололед и сложные участки (склоны, трассы федерального значения) требуют максимальной концентрации и снижения скорости для предотвращения неуправляемых заносов.\n* Использование инфраструктуры: В экстренных ситуациях дорожные ограждения (отбойники) эффективно предотвращают вылет транспорта в кювет или встречную полосу, минимизируя тяжесть последствий.\n* Минимизация рисков: Избегайте резких маневров при столкновении с препятствиями (как в случае с автомобилем BYD) и своевременно оценивайте дорожную обстановку, чтобы не блокировать движение на ключевых магистралях.",
+      "source_published_at": "2026-12-08",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-08T17:54:28.280414",
+      "tags": [],
+      "source_url": "https://www.gazeta.press/auto/news/2026/12/08/29919001.shtml"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "В ДТП на трассе под Уйским погиб подросток | Новости ...",
+      "content": "**\n\n* Игнорирование правил безопасности (непристёгнутые ремни) в критической ситуации привело к смертельному исходу пассажира при вылете из салона.\n* Попытка маневра (объезд животного) на небезопасной скорости в сочетании с техническими неисправностями автомобиля спровоцировала неуправляемый занос и съезд с дороги.\n* Использование нелегального транспорта для перевозок влечет за собой жесткие административные санкции, включая штрафы за технические нарушения и ведение незарегистрированного бизнеса (ст. 14.1 КоАП РФ).",
+      "snippet": "17 hours ago · В ДТП на трассе под Уйским погиб подросток, Урал-пресс-информ Челябинск, новости Челябинская область",
+      "summary": "**\n\n* Игнорирование правил безопасности (непристёгнутые ремни) в критической ситуации привело к смертельному исходу пассажира при вылете из салона.\n* Попытка маневра (объезд животного) на небезопасной скорости в сочетании с техническими неисправностями автомобиля спровоцировала неуправляемый занос и съезд с дороги.\n* Использование нелегального транспорта для перевозок влечет за собой жесткие административные санкции, включая штрафы за технические нарушения и ведение незарегистрированного бизнеса (ст. 14.1 КоАП РФ).",
+      "source_published_at": "2026-12-08",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-08T17:54:28.280474",
+      "tags": [],
+      "source_url": "https://uralpress.ru/news/v-dtp-na-trasse-pod-uyskim-pogib-podrostok-2026-12-08"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "ДТП на Урале: погиб подросток из-за косули на дороге",
+      "content": "При освещении ЧП в digital-медиа наиболее эффективно работает структура «сильный локальный заголовок-триггер → детализация причин (дикая природа, превышение скорости) → юридические и социальные последствия». \n\nДля повышения практической ценности и виральности контента маркетологам важно смещать фокус с самой трагедии на наглядный разбор системных ошибок (нелегальный извоз, игнорирование ремней, неисправность авто). \n\nПубликации о происшествиях необходимо завершать официальным призывом к безопасности или памяткой - это снижает негативный эмоциональный шлейф и повышает экспертное доверие к площадке. \n\nРабота с чувствительным ЧП-контентом требует строгого фактологического тона без «желтизны», что критически важно для сохранения репутации бренда или СМИ.",
+      "snippet": "17 hours ago · В Челябинской области выясняют причины смертельного ДТП на трассе, в котором погиб 18-летний юноша. Как ...",
+      "summary": "При освещении ЧП в digital-медиа наиболее эффективно работает структура «сильный локальный заголовок-триггер → детализация причин (дикая природа, превышение скорости) → юридические и социальные последствия». \n\nДля повышения практической ценности и виральности контента маркетологам важно смещать фокус с самой трагедии на наглядный разбор системных ошибок (нелегальный извоз, игнорирование ремней, неисправность авто). \n\nПубликации о происшествиях необходимо завершать официальным призывом к безопасности или памяткой - это снижает негативный эмоциональный шлейф и повышает экспертное доверие к площадке. \n\nРабота с чувствительным ЧП-контентом требует строгого фактологического тона без «желтизны», что критически важно для сохранения репутации бренда или СМИ.",
+      "source_published_at": "2026-12-08T12:54",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-08T17:54:28.280494",
+      "tags": [],
+      "source_url": "https://rg.ru/2026/12/08/reg-urfo/na-urale-v-dtp-iz-za-vyskochivshej-na-dorogu-kosuli-pogib-18-letnij-podrostok.html"
+    },
+    {
+      "id": 7,
+      "platform": "Городские события",
+      "title": "Челябинский аэропорт закрыли из-за угрозы БПЛА - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - В понедельник, 7 декабряя, Росавиация закрыла челябинский аэропорт. Об этом сообщили в пресс-службе ведомства.",
+      "snippet": "1 day ago - В понедельник, 7 декабряя, Росавиация закрыла челябинский аэропорт. Об этом сообщили в пресс-службе ведомства.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:33.256579",
+      "tags": [],
+      "source_url": "/go/v1/AXkS5kDMIV0CaxhEOAGu4ofugsgczQQueHqTNIfSgvwBSZvv56y4apm3a_Fs2g4DSJjrUMp5I-Jfv6-oxVjFmBJKsM70vQSbP6slSjvurhsKUze4OGg_pcbvONi4F4RuyTPvv1TiqDF8jlUt0HWinARoz5SycWlKdN4moAGL2Q8xLpkXkZd6R5QY0GMVm_08k_DmY-TJIuqsASQqrK4d2tJReAE"
+    },
+    {
+      "id": 8,
+      "platform": "Городские события",
+      "title": "Беспилотная опасность в Челябинской области - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - «Закрыл двери перед носом». В Челябинске троллейбус увез ребенка, оставив на остановке родителей",
+      "snippet": "1 day ago - «Закрыл двери перед носом». В Челябинске троллейбус увез ребенка, оставив на остановке родителей",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:33.256627",
+      "tags": [],
+      "source_url": "/go/v1/AXkS5kDMIV0CaxhEOAGu4ofugsgczQQueHqTNIfShTwS3jlyBEaM1h5_GzTpXu0ReC2jcmO4IcuquHVTqnkMmNkefii22fCWhbZjgYjJYKN2s8AWWcfQL9j5BMnNsBuJjKoY2sBsyzX9TJx6tirrN5U7o1uuCcwxtokVeXFIOQPh0nMJKKngLxgUYeBZMRzLwjVgPeGg1UaYUYjZEhbHAQ"
+    },
+    {
+      "id": 9,
+      "platform": "Городские события",
+      "title": "Трасса М-5 в Челябинской области встала в пробку из-за ДТП - 8 декабря 2026 | 74",
+      "content": "9 hours ago - Трасса М-5 в Челябинской области встала в пробку из-за ДТП - Происшествия - 8 декабря 2026 | 74.ру",
+      "snippet": "9 hours ago - Трасса М-5 в Челябинской области встала в пробку из-за ДТП - Происшествия - 8 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:33.256644",
+      "tags": [],
+      "source_url": "/go/v1/AXkS5kDMIV0CaxhEOAGu4ofugsgczQQueHqTNIfShntrFQVBFBz_9GX0Fn4ZtCvxvIp34OeLN_x8CKPzNTTy7jdo9owsUpNoWhLqrqAosgn8rl964Ded0N2h5nMMbx7Oi3W2kgp9kmWipFsVbH_hZLHxQRJILO7m_HLISpmqZDR9VQwW9q1H_AHjG2qKhXEW4Exl11GHxxFWNWRsQdppCfWvdgU"
+    },
+    {
+      "id": 10,
+      "platform": "Городские события",
+      "title": "Мэрия опровергла засекреченные беременности пони и гибель жеребенка в зоопарке Ч",
+      "content": "10 hours ago - Власти Челябинска опровергли обвинения в ветеринарных нарушениях в зоопарке.",
+      "snippet": "10 hours ago - Власти Челябинска опровергли обвинения в ветеринарных нарушениях в зоопарке.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:34.443894",
+      "tags": [],
+      "source_url": "/go/v1/Aa7a74VN8y6SaxhEOAHwu5aObZRc9roXywd6thZ8gMiMw5KVaRtYBvN_pwgBaQkHkJVxAbooPIXze86ghsfE-acEbzxTGDVwG26lBr5Fdv1eAGpRv_ag58G_FTCGXKEdMTxCfIqicDUKzKnlENDBXmU_vUIzz09XMPWpc_OAKa9U3YZDPE55JFzcuiRWH6-3bIJgV2P2Url3Ec9ZVGf5z44F"
+    },
+    {
+      "id": 11,
+      "platform": "Городские события",
+      "title": "В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало про",
+      "content": "1 day ago - В администрации Челябинска заявили, что на Шершневском кольце улучшилась пропускная способность после реконструкции — транспортный узел…",
+      "snippet": "1 day ago - В администрации Челябинска заявили, что на Шершневском кольце улучшилась пропускная способность после реконструкции — транспортный узел…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:34.443938",
+      "tags": [],
+      "source_url": "/go/v1/Aa7a74VN8y6SaxhEOAHwu5aObZRc9roXywd6thZ8gqXIvyq8gmxvoBuBq7DtXJVpafsVbpw_MFhs87Iink02CfdkhEioK8MUMju01inptdqdCWbpAKYOXbwkzxZ3nTsljIrcTPX_uqPwDqorkfjY6uIsasMgghrVjyBuuXFbkqsduDGsHOJzSxrLeQBvpmJ3m_b_zwdYGxCfNLRzGN0A4XGFlQU"
+    },
+    {
+      "id": 12,
+      "platform": "Городские события",
+      "title": "Почему перекрыли улицу Морскую на ЧМЗ в Челябинске - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - Проехать по мосту через железнодорожные пути не получится как минимум до 1 декабря 2027 года, сообщили в администрации Челябинска.",
+      "snippet": "1 day ago - Проехать по мосту через железнодорожные пути не получится как минимум до 1 декабря 2027 года, сообщили в администрации Челябинска.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:34.443952",
+      "tags": [],
+      "source_url": "/go/v1/Aa7a74VN8y6SaxhEOAHwu5aObZRc9roXywd6thZ8hQrF_JNtWzKfIQxI2JejvaqCgJCZATdIIz8V3KCUgRFM7Oml4MHmnIjXChjS6HQdyM5a5SsLOrNqqT7wff8Enl_EcpSA5rAJF_LV6NA-LqggNg_ilUhO9renQN_rEyNCwZQ6iksYPtgcb2C1G3otUooNpZ6bo-RaM21qJwgf0rvIUDcgqAc"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "Высотные башни и собственный парк на крыше: разбираемся, не станет ли проект нов",
+      "content": "2 days ago - Транспортная доступность здесь неплохая, но пробки на этом участке — не редкость.",
+      "snippet": "2 days ago - Транспортная доступность здесь неплохая, но пробки на этом участке — не редкость.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:35.749291",
+      "tags": [],
+      "source_url": "/go/v1/AUt9Yq193NYjaxhEOAHuq4uUVQmzHIkugAkY77RrgLhIAL-LCQy7mJh2flUtewmpcx32HO1LKZbCWaBYsu_HkSGHGmnFeOblb14-MhR-ZllJVrRTqAKR5l8YnstzDHsk_Ph9CLb0MFJwnSdg8Tfpx2cDp820Qe7MGspQ14e3FIe3ISL7-wsf8fVFGUfrFIFKsCX_RNPobAguWj7J-KMfxw8"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "Когда продлят улицу Братьев Кашириных в Челябинске - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - Продление улицы Братьев Кашириных до улицы Лыжных Батальонов в Челябинске может занять три года.",
+      "snippet": "1 day ago - Продление улицы Братьев Кашириных до улицы Лыжных Батальонов в Челябинске может занять три года.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:35.749355",
+      "tags": [],
+      "source_url": "/go/v1/AUt9Yq193NYjaxhEOAHuq4uUVQmzHIkugAkY77RrgViAL-_bs_2kmg6fN_ttYVEQAbq0Af6ncdbbDfRb90FKlb8_edT2UXdjOjhWL9XvhhL51CqsO5ZfIdgU8Ua4ZHA0C5KVVQaxEioJdaCT5QOxytwq311A812MAiJiz4r7uH72HaJNNgULWqEcqCv_pgAqY7rEiZtGWqaDhKL01bjBmtxFIg4"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "Почему перекрыли улицу Морскую на ЧМЗ в Челябинске - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - На ЧМЗ на год закроют движение по улице Морской из-за ремонта моста - Дороги и транспорт - 7 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - На ЧМЗ на год закроют движение по улице Морской из-за ремонта моста - Дороги и транспорт - 7 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:35.749372",
+      "tags": [],
+      "source_url": "/go/v1/AUt9Yq193NYjaxhEOAHuq4uUVQmzHIkugAkY77RrgjJ6PqzDDKRHz2Ktscxo_-S3p6lGsoA-dtiP56a81BhblERQCOlNwrFDxMFulhn-oFK1JI-86oKj3BRAbKmXhWPSQPVOqXA6qDdcBKLRAW92hxfQx34QH18UlHqQW3VdD2w8GKx0gSc0iWx6BcoGHRPtjbP26-mhodnpQNLzg5VKVDVDzw8"
+    },
+    {
+      "id": 16,
+      "platform": "Общество и жизнь",
+      "title": "Возле ТК Кольцо в Челябинске появится новый храм - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - Напомним, ранее в Челябинске поспорили из-за поклонных крестов на въездах.",
+      "snippet": "1 day ago - Напомним, ранее в Челябинске поспорили из-за поклонных крестов на въездах.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:38.681328",
+      "tags": [],
+      "source_url": "/go/v1/AR7onCHfdjQNaxhEOAEw4t39KD72tlbrbfhAOPKnidm6VRkaN8KFdqyLekxPTiXNuF__a0SO5XWlKC5W7i0oMiZSIVnX-ORk5fITllDM-WQwfXrM_BzHH795fBA0gdMfDy1qEnMnO6Yv_W52HPiR45ZeVa-DJdgiCnPLvlCnbnB99vMm6ez_e5P8abHv5dBG3rsg6Wr5DIJX3Hhdnzt2CA"
+    },
+    {
+      "id": 17,
+      "platform": "Общество и жизнь",
+      "title": "В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало про",
+      "content": "1 day ago - Дороги и транспорт В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало пропускать больше машин",
+      "snippet": "1 day ago - Дороги и транспорт В мэрии Челябинска заявили, что Шершневское кольцо после реконструкции стало пропускать больше машин",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:38.681371",
+      "tags": [],
+      "source_url": "/go/v1/AR7onCHfdjQNaxhEOAEw4t39KD72tlbrbfhAOPKnjIkDZ6O736QpW0OabvWKtaMpJXA-lDOn8JEgPupdfUeYD-rj31MwYbAFYpk5Tf6DTu3AxsqkiA7PB1_oYdNcrExPSitsD2nZ42whmHCbxQ4NkcOPkV_ATVKuRaZeRAuKnmx_ErLDM9Wqrr0F_q943NmJO8FoPgQZSRxvgXRoGkB6DmC2zQs"
+    },
+    {
+      "id": 18,
+      "platform": "Общество и жизнь",
+      "title": "Беспилотная опасность в Челябинской области - 7 декабря 2026 | 74.ру",
+      "content": "1 day ago - Объявлен режим беспилотной опасности в Челябинской области - Город - 7 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Объявлен режим беспилотной опасности в Челябинской области - Город - 7 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:38.681406",
+      "tags": [],
+      "source_url": "/go/v1/AR7onCHfdjQNaxhEOAEw4t39KD72tlbrbfhAOPKnj0O1exUCxCN2OHfevOcTpGDTU7QUV5M2sZsup7aQXaJDHBJ6kyDxBWT7f6NI7-LqlxDedLuqSq7KHd69ENrg63q3fNgq_-sQZV9M_uWnMePMJLy7M1SkjuJqm1kMPpt_KwsODMXNMAyip0FCK3M4wOfXMN19Ptoz0M_XIWGGRrbzBw"
+    },
+    {
+      "id": 19,
+      "platform": "Общество и жизнь",
+      "title": "Новости науки: разработки и технологии в Челябинской области",
+      "content": "Вот краткое саммари статьи с фокусом на практические инсайты и технологии для общества:\n\n* В Челябинской области созданы инновационные углеродные материалы, которые эффективно защищают электронику от микроволнового излучения и скрывают людей и технику от тепловизоров.\n* Южно-Уральский аграрный университет разработал безотходную технологию переработки местных овощей в натуральные цукаты с использованием даже семечек и остатков сиропа.\n* Новая цифровая платформа «Хелт О.С.» объединяет данные анализов и фитнес-браслетов, а встроенные ИИ-агенты анализируют их для составления персонального маршрута заботы о здоровье.\n* На Белоярской АЭС впервые запустили реактор на рециклированном уран-плутониевом топливе, что повышает экономическую эффективность переработки и снижает сложность замыкания топливного цикла.",
+      "snippet": "17 hours ago · 08.12.2026 18:11 ФОТО: pxhere О новых технологиях и достижениях в области науки в регионе, расскажет корреспондент ГТРК \"Южный Урал\" Ирина Ржендинская.",
+      "summary": "Вот краткое саммари статьи с фокусом на практические инсайты и технологии для общества:\n\n* В Челябинской области созданы инновационные углеродные материалы, которые эффективно защищают электронику от микроволнового излучения и скрывают людей и технику от тепловизоров.\n* Южно-Уральский аграрный университет разработал безотходную технологию переработки местных овощей в натуральные цукаты с использованием даже семечек и остатков сиропа.\n* Новая цифровая платформа «Хелт О.С.» объединяет данные анализов и фитнес-браслетов, а встроенные ИИ-агенты анализируют их для составления персонального маршрута заботы о здоровье.\n* На Белоярской АЭС впервые запустили реактор на рециклированном уран-плутониевом топливе, что повышает экономическую эффективность переработки и снижает сложность замыкания топливного цикла.",
+      "source_published_at": "2026-12-08T18:11",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-08T17:54:50.215009",
+      "tags": [],
+      "source_url": "https://www.cheltv.ru/novosti-nauki-razrabotki-i-tehnologii-v-chelyabinskoj-oblasti/"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 33,
+    "insights_found": 19
+  },
+  "ended_at": "2026-12-08T17:54:50.215472"
+}
