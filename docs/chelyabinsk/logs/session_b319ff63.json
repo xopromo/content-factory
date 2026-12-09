@@ -1,0 +1,596 @@
+{
+  "session_id": "b319ff63",
+  "started_at": "2026-12-09T03:26:42.832672",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-09T03:26:42.832693",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "b319ff63",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:42.832750",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:42.832767",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:48.028443",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:51.289958",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:52.660337",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:54.742881",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Проект «Минута в минуту» восстановил хронику трагедии в пермском клубе «Хромая л",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:26:54.742917",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:02.903271",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:09.169546",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Видео: в Челябинске трубы высыпались на оживленную трассу из ...",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:09.169594",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "️Под Челнами произошло смертельное ДТП Как сообщает ...",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:09.169613",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:09.169633",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:09.169649",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:12.810210",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:16.753193",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:18.760372",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:19.940773",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Чище (не) станет? Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:19.940853",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Трасса М-5 в Челябинской области встала в пробку из-за ДТП - 8 декабря 2026 | 74",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:19.940891",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Водитель грузовика рассыпал трубы по проспекту Ленина в Челябинске — видео - 8 д",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:19.940914",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:26.896314",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:26.896352",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:26.896368",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:29.704820",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Почему закрыли дело о гибели семьи с дочкой в ДТП с фурой на М-5 в Челябинской о",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:29.704861",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Освободить от торговцев оживленный перекресток попросили Путина жители Челябинск",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:29.704879",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:31.053301",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:32.736947",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:38.138269",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Навстречу Культурной столице: выбираем главное событие 2026 ...",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:38.138303",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-09T03:27:38.138319",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-09T03:27:38.138341",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 9,
+        "insights_by_platform": {
+          "ЧП и происшествия": 3,
+          "Городские события": 3,
+          "Общество и жизнь": 3
+        },
+        "insights_by_category": {
+          "emergency": 1,
+          "accidents": 2,
+          "infrastructure": 3,
+          "society": 2,
+          "regional": 1
+        },
+        "top_categories": [
+          [
+            "infrastructure",
+            [
+              {
+                "id": 4,
+                "platform": "Городские события",
+                "title": "Чище (не) станет? Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в",
+                "content": "1 day ago - Ключевые дорожные подрядчики Челябинска — «ГК Автодор» и «Стройтех» — сменили владельцев.",
+                "snippet": "1 day ago - Ключевые дорожные подрядчики Челябинска — «ГК Автодор» и «Стройтех» — сменили владельцев.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-09T03:27:19.940748",
+                "tags": [],
+                "source_url": "/go/v1/AY1CW4U247cDaxjKhAGFNkvX7HtXur5NOFkeBjqRgLPIDnfmDR5fQaUvd4wY_fqXdY4t9heYWx8OLi3Wirwz6JsWs6wAbBv6a-P1GS19FN6P1pZ8MOjKdk1qPqLsnist4bQ0LRYe-Bgh5kIoOKfSST49ub2s1ZvDsCZSAD00bbThvv2uhSbpJNOP8ze_NKCoLVbT5XYRgGLTHIEq72igta9TDw"
+              },
+              {
+                "id": 5,
+                "platform": "Городские события",
+                "title": "Трасса М-5 в Челябинской области встала в пробку из-за ДТП - 8 декабря 2026 | 74",
+                "content": "19 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+                "snippet": "19 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-09T03:27:19.940838",
+                "tags": [],
+                "source_url": "/go/v1/AY1CW4U247cDaxjKhAGFNkvX7HtXur5NOFkeBjqRgyfwpW6ohFoz2I-21xY5Hjo2lwOuaFv4VNcJFViXF_CZbjB7SYroXfq3b5jwckmMFuJQ22S7CtVEtwlUZonIgfOtNcQ_JGkLBYCG5pYNfevNua2FQwal_VAuzpaaJ7c4ZhQykCqNNXPd5ND6MD_3-lZ6i4iF2-x3YudPZDwNt-1ikjx18gA"
+              },
+              {
+                "id": 6,
+                "platform": "Городские события",
+                "title": "Водитель грузовика рассыпал трубы по проспекту Ленина в Челябинске — видео - 8 д",
+                "content": "17 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+                "snippet": "17 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-09T03:27:19.940879",
+                "tags": [],
+                "source_url": "/go/v1/AY1CW4U247cDaxjKhAGFNkvX7HtXur5NOFkeBjqRhIwyf4HvKXcJq_02V98AKuCq7iuB_TMDGHqytoFKjW0IWXcuOyzW1CdHXjjM90zpDzGD7xx39UhUKigTIyE_CqjcNiTQ6wdH0lxvCvNYQQAcCPvhz3e6wb7IKLYsHjsISPI493oP36exzsNVSLco67Okq1wFqmgRgEKroIPldsHCQR0LCgY"
+              }
+            ]
+          ],
+          [
+            "accidents",
+            [
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Видео: в Челябинске трубы высыпались на оживленную трассу из ...",
+                "content": "1 day ago · В Челябинске на видео попало, как из трубы вывалились на дорогу из едущего грузовика",
+                "snippet": "1 day ago · В Челябинске на видео попало, как из трубы вывалились на дорогу из едущего грузовика",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-09T03:27:09.169526",
+                "tags": [],
+                "source_url": "https://www.gazeta.ru/auto/news/2026/12/08/29921239.shtml"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "️Под Челнами произошло смертельное ДТП Как сообщает ...",
+                "content": "**\n\n8 декабря в Тукаевском районе произошло смертельное ДТП из-за выезда водителя «Лады Гранты» на встречную полосу.\nПричиной аварии стало несоблюдение дорожных и метеорологических условий (водитель не учел погоду).\nГосавтоинспекция напоминает о критической важности строгого соблюдения ПДД и адаптации стиля вождения под сложные погодные условия.",
+                "snippet": "1 day ago · ️Под Челнами произошло смертельное ДТП Как сообщает Госавтоинспекция РТ, авария случилась 8 декабря в Тукаевском районе.",
+                "summary": "**\n\n8 декабря в Тукаевском районе произошло смертельное ДТП из-за выезда водителя «Лады Гранты» на встречную полосу.\nПричиной аварии стало несоблюдение дорожных и метеорологических условий (водитель не учел погоду).\nГосавтоинспекция напоминает о критической важности строгого соблюдения ПДД и адаптации стиля вождения под сложные погодные условия.",
+                "source_published_at": "2026-12-08",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-09T03:27:09.169582",
+                "tags": [],
+                "source_url": "https://max.ru/tvchelny/AaJVzZ5AUYk"
+              }
+            ]
+          ],
+          [
+            "society",
+            [
+              {
+                "id": 7,
+                "platform": "Общество и жизнь",
+                "title": "Почему закрыли дело о гибели семьи с дочкой в ДТП с фурой на М-5 в Челябинской о",
+                "content": "1 day ago - Водитель КАМАЗа, столкнувшийся с BMW, получил иск на 5 млн рублей.",
+                "snippet": "1 day ago - Водитель КАМАЗа, столкнувшийся с BMW, получил иск на 5 млн рублей.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-09T03:27:29.704804",
+                "tags": [],
+                "source_url": "/go/v1/ARrfAg5-5T3JaxjKhAGvoTpiThAsg6AP2UJbQv_3gL45zuiEid0FYhQcVpmIMV1_STOn8-IVXd-xY_I8lZp6fXFTVcM_AkmRbwPMEPnQ7B_vd6orUUXZxza0IDPrJ8aq-iC9q0dato7UMa4WaYdluJlIEYBwpfwOmg8ti4GwpOzsM2xDPKqF04FLMGFrGo99tuGdmuduWxTwX4bDnHoG"
+              },
+              {
+                "id": 8,
+                "platform": "Общество и жизнь",
+                "title": "Освободить от торговцев оживленный перекресток попросили Путина жители Челябинск",
+                "content": "1 day ago - Город Проблема «Местные власти справиться не в силах»: челябинцы попросили Путина освободить от торговцев оживленный перекресток",
+                "snippet": "1 day ago - Город Проблема «Местные власти справиться не в силах»: челябинцы попросили Путина освободить от торговцев оживленный перекресток",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-09T03:27:29.704851",
+                "tags": [],
+                "source_url": "/go/v1/ARrfAg5-5T3JaxjKhAGvoTpiThAsg6AP2UJbQv_3gWJro7Qz2djGL_lS9Swr27oJVJjIlT8AIFHHOaTzkXqY97SCpOgTaHtiunWIi8kyHMEUjZIajBIM8IzIMyo5Xqvnyzhk1YbhqZT7u40qk_4tH7nbQBN8LdAGl8gglUFVenK0ZyFDyGuGVPs8IDAfUjpkNsVrS7gjeqg-3CcDiPwcCA"
+              }
+            ]
+          ],
+          [
+            "emergency",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Проект «Минута в минуту» восстановил хронику трагедии в пермском клубе «Хромая л",
+                "content": "19 hours ago - Алексей Новоселов рассказал, что после ликвидации пожара экстренные службы проверили все помещения, убедились, что людей там больше не…",
+                "snippet": "19 hours ago - Алексей Новоселов рассказал, что после ликвидации пожара экстренные службы проверили все помещения, убедились, что людей там больше не…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-09T03:26:54.742861",
+                "tags": [],
+                "source_url": "/go/v1/ARh93MItyubraxjKSAHOWjNg8jS9JgXuH5ZG1GmwgOgqe4qOk9RxdMR1vzwxl6B9fMskDNEyrKHb7STp1lymu4wm6LRD1JuNMB_NQ4L2yef9k8bDfuuMfnJkulh7uFlVJd8EefJmP5ZtoAtx-SF_Jpm0zvRbd0_ZibR0qXAj7pS1wMsNvKpC3huBmxelTkqqcydz44Ljg__jHHA35aLjwVhX6gI"
+              }
+            ]
+          ],
+          [
+            "regional",
+            [
+              {
+                "id": 9,
+                "platform": "Общество и жизнь",
+                "title": "Навстречу Культурной столице: выбираем главное событие 2026 ...",
+                "content": "* Челябинская область масштабно готовится к официальному получению статуса «Культурной столицы 2026», развивая инфраструктуру и обновляя знаковые культурные объекты региона.\n* В рамках подготовки заключены стратегические партнерства с ведущими федеральными музеями (Третьяковка, Эрмитаж, Пушкинский музей) и запущены новые креативные проекты, включая гастрономические и медийные инициативы.\n* Издание «КП-Челябинск» запустило народное голосование в соцсетях для выбора главного культурного события года, итоги которого будут подведены 23 декабря с участием экспертов и власти.",
+                "snippet": "1 day ago · Весь 2026 год Южный Урал жил под девизом «Навстречу Культурной столице» — право носить это почетное звание Челябинск выиграл во всероссийском конкурсе год назад, официально оно будет ...",
+                "summary": "* Челябинская область масштабно готовится к официальному получению статуса «Культурной столицы 2026», развивая инфраструктуру и обновляя знаковые культурные объекты региона.\n* В рамках подготовки заключены стратегические партнерства с ведущими федеральными музеями (Третьяковка, Эрмитаж, Пушкинский музей) и запущены новые креативные проекты, включая гастрономические и медийные инициативы.\n* Издание «КП-Челябинск» запустило народное голосование в соцсетях для выбора главного культурного события года, итоги которого будут подведены 23 декабря с участием экспертов и власти.",
+                "source_published_at": "2026-12-09T02:00",
+                "category": "regional",
+                "confidence": 7,
+                "discovered_at": "2026-12-09T03:27:38.138245",
+                "tags": [],
+                "source_url": "https://www.chel.kp.ru/daily/277839/5338725/"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Проект «Минута в минуту» восстановил хронику трагедии в пермском клубе «Хромая л",
+      "content": "19 hours ago - Алексей Новоселов рассказал, что после ликвидации пожара экстренные службы проверили все помещения, убедились, что людей там больше не…",
+      "snippet": "19 hours ago - Алексей Новоселов рассказал, что после ликвидации пожара экстренные службы проверили все помещения, убедились, что людей там больше не…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-09T03:26:54.742861",
+      "tags": [],
+      "source_url": "/go/v1/ARh93MItyubraxjKSAHOWjNg8jS9JgXuH5ZG1GmwgOgqe4qOk9RxdMR1vzwxl6B9fMskDNEyrKHb7STp1lymu4wm6LRD1JuNMB_NQ4L2yef9k8bDfuuMfnJkulh7uFlVJd8EefJmP5ZtoAtx-SF_Jpm0zvRbd0_ZibR0qXAj7pS1wMsNvKpC3huBmxelTkqqcydz44Ljg__jHHA35aLjwVhX6gI"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Видео: в Челябинске трубы высыпались на оживленную трассу из ...",
+      "content": "1 day ago · В Челябинске на видео попало, как из трубы вывалились на дорогу из едущего грузовика",
+      "snippet": "1 day ago · В Челябинске на видео попало, как из трубы вывалились на дорогу из едущего грузовика",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-09T03:27:09.169526",
+      "tags": [],
+      "source_url": "https://www.gazeta.ru/auto/news/2026/12/08/29921239.shtml"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "️Под Челнами произошло смертельное ДТП Как сообщает ...",
+      "content": "**\n\n8 декабря в Тукаевском районе произошло смертельное ДТП из-за выезда водителя «Лады Гранты» на встречную полосу.\nПричиной аварии стало несоблюдение дорожных и метеорологических условий (водитель не учел погоду).\nГосавтоинспекция напоминает о критической важности строгого соблюдения ПДД и адаптации стиля вождения под сложные погодные условия.",
+      "snippet": "1 day ago · ️Под Челнами произошло смертельное ДТП Как сообщает Госавтоинспекция РТ, авария случилась 8 декабря в Тукаевском районе.",
+      "summary": "**\n\n8 декабря в Тукаевском районе произошло смертельное ДТП из-за выезда водителя «Лады Гранты» на встречную полосу.\nПричиной аварии стало несоблюдение дорожных и метеорологических условий (водитель не учел погоду).\nГосавтоинспекция напоминает о критической важности строгого соблюдения ПДД и адаптации стиля вождения под сложные погодные условия.",
+      "source_published_at": "2026-12-08",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-09T03:27:09.169582",
+      "tags": [],
+      "source_url": "https://max.ru/tvchelny/AaJVzZ5AUYk"
+    },
+    {
+      "id": 4,
+      "platform": "Городские события",
+      "title": "Чище (не) станет? Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в",
+      "content": "1 day ago - Ключевые дорожные подрядчики Челябинска — «ГК Автодор» и «Стройтех» — сменили владельцев.",
+      "snippet": "1 day ago - Ключевые дорожные подрядчики Челябинска — «ГК Автодор» и «Стройтех» — сменили владельцев.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-09T03:27:19.940748",
+      "tags": [],
+      "source_url": "/go/v1/AY1CW4U247cDaxjKhAGFNkvX7HtXur5NOFkeBjqRgLPIDnfmDR5fQaUvd4wY_fqXdY4t9heYWx8OLi3Wirwz6JsWs6wAbBv6a-P1GS19FN6P1pZ8MOjKdk1qPqLsnist4bQ0LRYe-Bgh5kIoOKfSST49ub2s1ZvDsCZSAD00bbThvv2uhSbpJNOP8ze_NKCoLVbT5XYRgGLTHIEq72igta9TDw"
+    },
+    {
+      "id": 5,
+      "platform": "Городские события",
+      "title": "Трасса М-5 в Челябинской области встала в пробку из-за ДТП - 8 декабря 2026 | 74",
+      "content": "19 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+      "snippet": "19 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-09T03:27:19.940838",
+      "tags": [],
+      "source_url": "/go/v1/AY1CW4U247cDaxjKhAGFNkvX7HtXur5NOFkeBjqRgyfwpW6ohFoz2I-21xY5Hjo2lwOuaFv4VNcJFViXF_CZbjB7SYroXfq3b5jwckmMFuJQ22S7CtVEtwlUZonIgfOtNcQ_JGkLBYCG5pYNfevNua2FQwal_VAuzpaaJ7c4ZhQykCqNNXPd5ND6MD_3-lZ6i4iF2-x3YudPZDwNt-1ikjx18gA"
+    },
+    {
+      "id": 6,
+      "platform": "Городские события",
+      "title": "Водитель грузовика рассыпал трубы по проспекту Ленина в Челябинске — видео - 8 д",
+      "content": "17 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+      "snippet": "17 hours ago - Крупные подрядчики, зарабатывающие миллиарды на уборке дорог в Челябинске, сменили собственников",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-09T03:27:19.940879",
+      "tags": [],
+      "source_url": "/go/v1/AY1CW4U247cDaxjKhAGFNkvX7HtXur5NOFkeBjqRhIwyf4HvKXcJq_02V98AKuCq7iuB_TMDGHqytoFKjW0IWXcuOyzW1CdHXjjM90zpDzGD7xx39UhUKigTIyE_CqjcNiTQ6wdH0lxvCvNYQQAcCPvhz3e6wb7IKLYsHjsISPI493oP36exzsNVSLco67Okq1wFqmgRgEKroIPldsHCQR0LCgY"
+    },
+    {
+      "id": 7,
+      "platform": "Общество и жизнь",
+      "title": "Почему закрыли дело о гибели семьи с дочкой в ДТП с фурой на М-5 в Челябинской о",
+      "content": "1 day ago - Водитель КАМАЗа, столкнувшийся с BMW, получил иск на 5 млн рублей.",
+      "snippet": "1 day ago - Водитель КАМАЗа, столкнувшийся с BMW, получил иск на 5 млн рублей.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-09T03:27:29.704804",
+      "tags": [],
+      "source_url": "/go/v1/ARrfAg5-5T3JaxjKhAGvoTpiThAsg6AP2UJbQv_3gL45zuiEid0FYhQcVpmIMV1_STOn8-IVXd-xY_I8lZp6fXFTVcM_AkmRbwPMEPnQ7B_vd6orUUXZxza0IDPrJ8aq-iC9q0dato7UMa4WaYdluJlIEYBwpfwOmg8ti4GwpOzsM2xDPKqF04FLMGFrGo99tuGdmuduWxTwX4bDnHoG"
+    },
+    {
+      "id": 8,
+      "platform": "Общество и жизнь",
+      "title": "Освободить от торговцев оживленный перекресток попросили Путина жители Челябинск",
+      "content": "1 day ago - Город Проблема «Местные власти справиться не в силах»: челябинцы попросили Путина освободить от торговцев оживленный перекресток",
+      "snippet": "1 day ago - Город Проблема «Местные власти справиться не в силах»: челябинцы попросили Путина освободить от торговцев оживленный перекресток",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-09T03:27:29.704851",
+      "tags": [],
+      "source_url": "/go/v1/ARrfAg5-5T3JaxjKhAGvoTpiThAsg6AP2UJbQv_3gWJro7Qz2djGL_lS9Swr27oJVJjIlT8AIFHHOaTzkXqY97SCpOgTaHtiunWIi8kyHMEUjZIajBIM8IzIMyo5Xqvnyzhk1YbhqZT7u40qk_4tH7nbQBN8LdAGl8gglUFVenK0ZyFDyGuGVPs8IDAfUjpkNsVrS7gjeqg-3CcDiPwcCA"
+    },
+    {
+      "id": 9,
+      "platform": "Общество и жизнь",
+      "title": "Навстречу Культурной столице: выбираем главное событие 2026 ...",
+      "content": "* Челябинская область масштабно готовится к официальному получению статуса «Культурной столицы 2026», развивая инфраструктуру и обновляя знаковые культурные объекты региона.\n* В рамках подготовки заключены стратегические партнерства с ведущими федеральными музеями (Третьяковка, Эрмитаж, Пушкинский музей) и запущены новые креативные проекты, включая гастрономические и медийные инициативы.\n* Издание «КП-Челябинск» запустило народное голосование в соцсетях для выбора главного культурного события года, итоги которого будут подведены 23 декабря с участием экспертов и власти.",
+      "snippet": "1 day ago · Весь 2026 год Южный Урал жил под девизом «Навстречу Культурной столице» — право носить это почетное звание Челябинск выиграл во всероссийском конкурсе год назад, официально оно будет ...",
+      "summary": "* Челябинская область масштабно готовится к официальному получению статуса «Культурной столицы 2026», развивая инфраструктуру и обновляя знаковые культурные объекты региона.\n* В рамках подготовки заключены стратегические партнерства с ведущими федеральными музеями (Третьяковка, Эрмитаж, Пушкинский музей) и запущены новые креативные проекты, включая гастрономические и медийные инициативы.\n* Издание «КП-Челябинск» запустило народное голосование в соцсетях для выбора главного культурного события года, итоги которого будут подведены 23 декабря с участием экспертов и власти.",
+      "source_published_at": "2026-12-09T02:00",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-09T03:27:38.138245",
+      "tags": [],
+      "source_url": "https://www.chel.kp.ru/daily/277839/5338725/"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 34,
+    "insights_found": 9
+  },
+  "ended_at": "2026-12-09T03:27:38.138639"
+}
