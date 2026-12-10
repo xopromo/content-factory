@@ -1,0 +1,786 @@
+{
+  "session_id": "9e8f9399",
+  "started_at": "2026-12-10T13:44:49.582211",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-10T13:44:49.582226",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "9e8f9399",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:49.582263",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:49.582274",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:53.925162",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:56.711882",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:56.711915",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области объявили беспилотную опасность - 9 декабря 2026 | 74.ру",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:56.711929",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Уличных торговцев выгнали с перекрестка в Челябинске после обращения к Путину - ",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:56.711940",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:58.581865",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:59.481144",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Отменили режим угрозы БПЛА в Челябинске - 9 декабря 2026 | 74.ру",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:59.481178",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:59.481192",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Какой приговор вынесли матери за сожжение новорожденного в печи в Челябинской об",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:44:59.481201",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:07.907835",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:10.110438",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 6
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:10.110481",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:10.110491",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:11.277454",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:12.852460",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:15.574946",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:17.170455",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:18.544599",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "При участии ДОМ.РФ в Челябинске построят жилье и восстановят исторические здания",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:18.544632",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "«Лед на крыльях размером с кулак»: семь молодых лебедей спасли под Челябинском —",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:18.544647",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Владимир Путин ответил жительнице Челябинска на вопрос о росте цен — Новости Чел",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:18.544655",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:18.544663",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:18.544669",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:19.995588",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Уличных торговцев выгнали с перекрестка в Челябинске после обращения к Путину - ",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:19.995639",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Нашли ли подростка, выстрелившего из ракетницы в школьника в Челябинске - 9 дека",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:19.995657",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "За грубость воспитателей засудили детсад в Челябинске - 10 декабря 2026 | 74.ру",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:19.995669",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:21.511141",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:24.463316",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:38.068878",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Образовательные программы вузов-резидентов кампуса «Южный ...",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:38.068914",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Путин назвал Южный Урал местом зарождения древнейшей религии",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:38.068927",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 5
+      }
+    },
+    {
+      "timestamp": "2026-12-10T13:45:38.068936",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-10T13:45:38.068956",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 14,
+        "insights_by_platform": {
+          "ЧП и происшествия": 6,
+          "Городские события": 3,
+          "Общество и жизнь": 5
+        },
+        "insights_by_category": {
+          "accidents": 3,
+          "emergency": 3,
+          "news": 3,
+          "society": 3,
+          "regional": 2
+        },
+        "top_categories": [
+          [
+            "accidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+                "content": "7 hours ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+                "snippet": "7 hours ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-10T13:44:56.711865",
+                "tags": [],
+                "source_url": "/go/v1/AWQoMrhi0swXaxqsoAHbZPaVloM3PmtutDd6jCEVgBmgF1zQ9WTs4gXTUfatGTOaHRgr1zQg4QkbaB7oeSnERjHoLHjHBXSDXF83Ijkm5zF89tE3TylL0zq6F2n1YwY1VBLptTNKzTktGexhsvJ6b0PGb2Ufo0Zqpu-WSNrSNvMzDHI8Azm7dfSnzi6sM7HJESBcAbAXQbdRLzMyRXTMZrRdzAI"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинской области объявили беспилотную опасность - 9 декабря 2026 | 74.ру",
+                "content": "1 day ago - В Челябинской области в среду, 9 декабря, объявили режим беспилотной опасности. Об этом сообщили в региональном правительстве и МЧС.",
+                "snippet": "1 day ago - В Челябинской области в среду, 9 декабря, объявили режим беспилотной опасности. Об этом сообщили в региональном правительстве и МЧС.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-10T13:44:56.711910",
+                "tags": [],
+                "source_url": "/go/v1/AWQoMrhi0swXaxqsoAHbZPaVloM3PmtutDd6jCEVgeEggQIfYUKpJ04zcMnvLDizovmgOvyFzDg8gvpQH-6BIEYAlxfGncBSzQNanWkVNsKha7LNoVTwF5sUayXPQQA-x5SQfV-Nxpc_syYu7NxYNaOoYPbLzam0LZRGYFL95-yAFedvtvBkcgKiUBKWZD8lEP61QYkDenRCvCGJFxpJDA"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Уличных торговцев выгнали с перекрестка в Челябинске после обращения к Путину - ",
+                "content": "1 day ago - Прекратили дело о ДТП с 4 жертвами на М-5 · Таким пустым это место вы (и мы) точно еще не видели",
+                "snippet": "1 day ago - Прекратили дело о ДТП с 4 жертвами на М-5 · Таким пустым это место вы (и мы) точно еще не видели",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-10T13:44:56.711925",
+                "tags": [],
+                "source_url": "/go/v1/AWQoMrhi0swXaxqsoAHbZPaVloM3PmtutDd6jCEVhZlk0XJEyz8gQOmEGo82amgHK1S196_u3BVHc6jB8seiD9ipj-qCXG9-8DYqu7yW2MYbAJy1799yy9BcckXwq_FMPKJMcdGQxCxo9N2woxEHVL4w62cI0UxT1Hh10mhI1jXFuMHLaYP-dLy_DwLXjXYiATzGvHj5htRdk9QL_uHFCg"
+              }
+            ]
+          ],
+          [
+            "emergency",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Отменили режим угрозы БПЛА в Челябинске - 9 декабря 2026 | 74.ру",
+                "content": "1 day ago - Об этом сообщили в правительстве и МЧС региона.",
+                "snippet": "1 day ago - Об этом сообщили в правительстве и МЧС региона.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-10T13:44:59.481126",
+                "tags": [],
+                "source_url": "/go/v1/AYqSJab9NQIUaxqsoAE6X7s6JfKfNXqesQwFHnkZgC0xF0e3bGtPARjTfRRiSt-54A6dFrvgDd17iZr_SWPyFGwO_kA_noDi7mFK8-BYgciEnb-yTgmsripGX6jtDGQxqhXHaj129R0Ou61PAivzOaOeF4T46hNEYnJw1ZjCgYD9A5ApD0K6ylspldpBn2EGxqp2lSykRer5oVNsWr3cAA"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+                "content": "7 hours ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные…",
+                "snippet": "7 hours ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-10T13:44:59.481172",
+                "tags": [],
+                "source_url": "/go/v1/AYqSJab9NQIUaxqsoAE6X7s6JfKfNXqesQwFHnkZgRoez8_zELA-XTg5Twx8Zsa7RknfQnF-_MnLrPKCXYAoyTJ3ayGP5PxkfL9Re07YfMkGNbL46YpbxtP09uhRJTUUk_Kmc3eeclWedFQFrCZSpV32xWD-iSG_OCagygZqnGw2jkTPI_pr9lt6-lr0f-nfTXIvnvd_b13_tsFsGTLaINxrjAM"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "Какой приговор вынесли матери за сожжение новорожденного в печи в Челябинской об",
+                "content": "1 day ago - Многодетную мать из Верхнеуральска приговорили к двум годам колонии-поселения за сожжение новорожденного.",
+                "snippet": "1 day ago - Многодетную мать из Верхнеуральска приговорили к двум годам колонии-поселения за сожжение новорожденного.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-10T13:44:59.481187",
+                "tags": [],
+                "source_url": "/go/v1/AYqSJab9NQIUaxqsoAE6X7s6JfKfNXqesQwFHnkZgvWBaCevousGN9-NCp9pd2cl8Ppejr6A9ymnD0XODWYN6uV5csM9OnhsQ9NN9vTy7z3JupvnR1VRuoqSsoOHAms9O0FhI-MPl05qtburkqF6IhfmL2GECMqaoV9QyfHiaQS2GOAR5QH-rNqQWgq4hVf5_OlS7JLdYJVNC3JeCyYyRCEPDQ"
+              }
+            ]
+          ],
+          [
+            "news",
+            [
+              {
+                "id": 7,
+                "platform": "Городские события",
+                "title": "При участии ДОМ.РФ в Челябинске построят жилье и восстановят исторические здания",
+                "content": "5 hours ago - В Челябинске при участии ДОМ.РФ планируется построить не менее 190 тыс.",
+                "snippet": "5 hours ago - В Челябинске при участии ДОМ.РФ планируется построить не менее 190 тыс.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:18.544586",
+                "tags": [],
+                "source_url": "/go/v1/Act0R5n9Fl8Haxqs3AHoQ216wYArED4dzwW1x5UZgHh7aoIw2Pa7eGhTf0SPYzKxKd4GC6rKmfGC-8BmTb0b3WonpK1vWjO9HHcvlxqnjXIleZrU6XnFp3GktiKH9OZFYxPNBJB1i8v9JCIOvDrYpxHmm17VJVj--JVCSasgpbxLz99e-vu7W1GHfmnelTuyiBmenufCKG1SW7g_7E5Stq3VFbENirs2SHJrRVs3eBsIuOH6gs6fOjAE_oSKIWIWhaGy_sTWQlfMmsYiio_1mQBYopH0skZYfA4Dq0SBklpHVsWRkrtvoacK"
+              },
+              {
+                "id": 8,
+                "platform": "Городские события",
+                "title": "«Лед на крыльях размером с кулак»: семь молодых лебедей спасли под Челябинском —",
+                "content": "7 hours ago - Семь молодых лебедей спасли на озере Селезян в Еткульском округе, сообщает «КП-Челябинск».",
+                "snippet": "7 hours ago - Семь молодых лебедей спасли на озере Селезян в Еткульском округе, сообщает «КП-Челябинск».",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:18.544626",
+                "tags": [],
+                "source_url": "/go/v1/Act0R5n9Fl8Haxqs3AHoQ216wYArED4dzwW1x5UZgduBSkjLzM30UA-HxQf5E77j2NMXkldNomWzXtPGR_wC_Mbi6haLX8gUQZGOfKMdBu0sSTMBw7klb-MRvahtLwm8_crmizdmzST6sMLkMqw8qnGTGZoIhmjv9VijiKhyAMWorfdFlefPT7p7JCvL94-VJjT1ytJCErLl38CltxHV87GskMpkwR0XT9WFoYPM-TBP-nADHQDvAZMT6gF-4pacv64NjuTP3lbh2wZCAMvlrbdYQnrDur3y4ZhziYy_jlM6F6X7HuuQSIzGDQY"
+              },
+              {
+                "id": 9,
+                "platform": "Городские события",
+                "title": "Владимир Путин ответил жительнице Челябинска на вопрос о росте цен — Новости Чел",
+                "content": "3 hours ago - Жительница Челябинска Ирина Щербакова спросила президента, какие меры планируются для сдерживания роста цен на базовые…",
+                "snippet": "3 hours ago - Жительница Челябинска Ирина Щербакова спросила президента, какие меры планируются для сдерживания роста цен на базовые…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:18.544642",
+                "tags": [],
+                "source_url": "/go/v1/Act0R5n9Fl8Haxqs3AHoQ216wYArED4dzwW1x5UZg5rIWlQQoMgrg0QTa4lqE1EvSQz7fK0w_Bq_p9GDYjfmB6PzeVp6AXWSeEm3txoazhTBZnQjGNF5uCyBPAFCMwSCXWIKmC9Jt_adAlqrNxqPEcTaQtTwzKop0VHrJQv4aNjlCVmFHcM-9p35pRo3rrZt9eHWVnjpy1N6jukAXF2bPJ26q32rQWIL0B1N4-4c2jLCvV1Z9Fdqdcffzg3pilsDAGHCWok3NSKljJ2Ur2XZlD9qJnxxDZjMTsm0jF0s-or0bpCsEQs"
+              }
+            ]
+          ],
+          [
+            "society",
+            [
+              {
+                "id": 10,
+                "platform": "Общество и жизнь",
+                "title": "Уличных торговцев выгнали с перекрестка в Челябинске после обращения к Путину - ",
+                "content": "1 day ago - На этой неделе жители Челябинска записали видеообращение на прямую линию Владимира Путина с перекрестка, где уже много лет…",
+                "snippet": "1 day ago - На этой неделе жители Челябинска записали видеообращение на прямую линию Владимира Путина с перекрестка, где уже много лет…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:19.995572",
+                "tags": [],
+                "source_url": "/go/v1/AXW9SjD6C1X6axqs3AFhpio265TH9QJFEo8lpWWrgczalYv4oe4clC94bCAOuMkfsxYJ4WVRzr_k8lgdyOB6HWIJyEV9ppeZ8HwWxSGQF-d-qkLlPKa3c283opXVREiwM7laLFIaJRiMnFyCEaFoYdytXhGRxEm0YoYiBled4dkaGyIoAqkUfFRx6qWunsjBlRrhEu_jh8tq-Xtvo06aAg"
+              },
+              {
+                "id": 11,
+                "platform": "Общество и жизнь",
+                "title": "Нашли ли подростка, выстрелившего из ракетницы в школьника в Челябинске - 9 дека",
+                "content": "1 day ago - В Челябинске силовики разыскали подростка, стрелявшего из ракетницы в школьника.",
+                "snippet": "1 day ago - В Челябинске силовики разыскали подростка, стрелявшего из ракетницы в школьника.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:19.995633",
+                "tags": [],
+                "source_url": "/go/v1/AXW9SjD6C1X6axqs3AFhpio265TH9QJFEo8lpWWrgrxSkRtckuqQCH-bM4iZ8QnNLMvjjAqm9zU3sOHkTvFY8p3alTgpy94v1EVLrl7PgycAMOcW90jdzNFO5ciaij29vqPGqSv5SUCxOOE3uclq_-idb8VuqYbBBzjLFy9v1Mq21d9musbbly7_8gpIU-TkhcapzNm8U4wjqUWq2gJU1agpXQQ"
+              },
+              {
+                "id": 12,
+                "platform": "Общество и жизнь",
+                "title": "За грубость воспитателей засудили детсад в Челябинске - 10 декабря 2026 | 74.ру",
+                "content": "5 hours ago - С челябинского детсада отсудили 750 тысяч за грубость воспитателей",
+                "snippet": "5 hours ago - С челябинского детсада отсудили 750 тысяч за грубость воспитателей",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:19.995652",
+                "tags": [],
+                "source_url": "/go/v1/AXW9SjD6C1X6axqs3AFhpio265TH9QJFEo8lpWWrgzuYirce8lvRaIIMoOJOUueH9AQD5ZscTd_4P01hHY0JmbHoA4Hsmk__zXQCFCaw1K9ulLLzLH3VO8L8mZIoEPAeCkZpxRPdaHijfBG5Va-ZoI-nvrMCr7Pa7Tt8OWHRfnflKi8c8iL1gg_VmZdHmnYbx4w1aEQW93LL_V0enleU0hAAZAI"
+              }
+            ]
+          ],
+          [
+            "regional",
+            [
+              {
+                "id": 13,
+                "platform": "Общество и жизнь",
+                "title": "Образовательные программы вузов-резидентов кампуса «Южный ...",
+                "content": "Образовательные программы шести вузов-резидентов челябинского кампуса «Южный Урал» вошли в престижный рейтинг «Лучшие образовательные программы инновационной России» за 2026 год. Экспертную оценку прошли востребованные направления подготовки: от IT, инженерии и медицины до педагогики, агротехнологий и гуманитарных наук. Успех региональных вузов подтверждает высокий уровень подготовки кадров и эффективность межвузовской кооперации. Данный кейс демонстрирует потенциал региональных образовательных центров как ключевых точек притяжения для талантливой молодежи. Абитуриентам и работодателям стоит учитывать этот пул университетов при выборе качественных образовательных траекторий и партнерских программ.",
+                "snippet": "13 hours ago · Образовательные программы вузов-резидентов кампуса «Южный Урал» стали одними из лучших в России, Урал-пресс-информ Челябинск, новости Челябинск",
+                "summary": "Образовательные программы шести вузов-резидентов челябинского кампуса «Южный Урал» вошли в престижный рейтинг «Лучшие образовательные программы инновационной России» за 2026 год. Экспертную оценку прошли востребованные направления подготовки: от IT, инженерии и медицины до педагогики, агротехнологий и гуманитарных наук. Успех региональных вузов подтверждает высокий уровень подготовки кадров и эффективность межвузовской кооперации. Данный кейс демонстрирует потенциал региональных образовательных центров как ключевых точек притяжения для талантливой молодежи. Абитуриентам и работодателям стоит учитывать этот пул университетов при выборе качественных образовательных траекторий и партнерских программ.",
+                "source_published_at": "2026-12-10",
+                "category": "regional",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:38.068858",
+                "tags": [],
+                "source_url": "https://uralpress.ru/news/obrazovatelnye-programmy-vuzov-rezidentov-kampusa-yuzhnyy-ural-stali-odnimi-iz-luchshikh-v"
+              },
+              {
+                "id": 14,
+                "platform": "Общество и жизнь",
+                "title": "Путин назвал Южный Урал местом зарождения древнейшей религии",
+                "content": "Вот краткое саммари статьи:\n\nПрезидент России Владимир Путин в ходе прямой линии заявил, что Южный Урал является родиной зороастризма - древнейшей «прарелигии», ставшей основой для всех мировых конфессий. Данное заявление формирует мощный историко-культурный контекст для региона, который можно использовать в сфере внутреннего туризма и краеведческого маркетинга. Подобные тезисы повышают интерес к культурному наследию России и открывают возможности для создания новых тематических туристических маршрутов.",
+                "snippet": "13 hours ago · Президент России Владимир Путин назвал Южный Урал местом зарождения древнейшей религии. Об этом он заявил ...",
+                "summary": "Вот краткое саммари статьи:\n\nПрезидент России Владимир Путин в ходе прямой линии заявил, что Южный Урал является родиной зороастризма - древнейшей «прарелигии», ставшей основой для всех мировых конфессий. Данное заявление формирует мощный историко-культурный контекст для региона, который можно использовать в сфере внутреннего туризма и краеведческого маркетинга. Подобные тезисы повышают интерес к культурному наследию России и открывают возможности для создания новых тематических туристических маршрутов.",
+                "source_published_at": "2026-12-10T13:30",
+                "category": "regional",
+                "confidence": 7,
+                "discovered_at": "2026-12-10T13:45:38.068908",
+                "tags": [],
+                "source_url": "https://lenta.ru/news/2026/12/10/putin-nazval-yuzhnyy-ural-mestom-zarozhdeniya-drevneyshey-religii/"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+      "content": "7 hours ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+      "snippet": "7 hours ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-10T13:44:56.711865",
+      "tags": [],
+      "source_url": "/go/v1/AWQoMrhi0swXaxqsoAHbZPaVloM3PmtutDd6jCEVgBmgF1zQ9WTs4gXTUfatGTOaHRgr1zQg4QkbaB7oeSnERjHoLHjHBXSDXF83Ijkm5zF89tE3TylL0zq6F2n1YwY1VBLptTNKzTktGexhsvJ6b0PGb2Ufo0Zqpu-WSNrSNvMzDHI8Azm7dfSnzi6sM7HJESBcAbAXQbdRLzMyRXTMZrRdzAI"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинской области объявили беспилотную опасность - 9 декабря 2026 | 74.ру",
+      "content": "1 day ago - В Челябинской области в среду, 9 декабря, объявили режим беспилотной опасности. Об этом сообщили в региональном правительстве и МЧС.",
+      "snippet": "1 day ago - В Челябинской области в среду, 9 декабря, объявили режим беспилотной опасности. Об этом сообщили в региональном правительстве и МЧС.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-10T13:44:56.711910",
+      "tags": [],
+      "source_url": "/go/v1/AWQoMrhi0swXaxqsoAHbZPaVloM3PmtutDd6jCEVgeEggQIfYUKpJ04zcMnvLDizovmgOvyFzDg8gvpQH-6BIEYAlxfGncBSzQNanWkVNsKha7LNoVTwF5sUayXPQQA-x5SQfV-Nxpc_syYu7NxYNaOoYPbLzam0LZRGYFL95-yAFedvtvBkcgKiUBKWZD8lEP61QYkDenRCvCGJFxpJDA"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Уличных торговцев выгнали с перекрестка в Челябинске после обращения к Путину - ",
+      "content": "1 day ago - Прекратили дело о ДТП с 4 жертвами на М-5 · Таким пустым это место вы (и мы) точно еще не видели",
+      "snippet": "1 day ago - Прекратили дело о ДТП с 4 жертвами на М-5 · Таким пустым это место вы (и мы) точно еще не видели",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-10T13:44:56.711925",
+      "tags": [],
+      "source_url": "/go/v1/AWQoMrhi0swXaxqsoAHbZPaVloM3PmtutDd6jCEVhZlk0XJEyz8gQOmEGo82amgHK1S196_u3BVHc6jB8seiD9ipj-qCXG9-8DYqu7yW2MYbAJy1799yy9BcckXwq_FMPKJMcdGQxCxo9N2woxEHVL4w62cI0UxT1Hh10mhI1jXFuMHLaYP-dLy_DwLXjXYiATzGvHj5htRdk9QL_uHFCg"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Отменили режим угрозы БПЛА в Челябинске - 9 декабря 2026 | 74.ру",
+      "content": "1 day ago - Об этом сообщили в правительстве и МЧС региона.",
+      "snippet": "1 day ago - Об этом сообщили в правительстве и МЧС региона.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-10T13:44:59.481126",
+      "tags": [],
+      "source_url": "/go/v1/AYqSJab9NQIUaxqsoAE6X7s6JfKfNXqesQwFHnkZgC0xF0e3bGtPARjTfRRiSt-54A6dFrvgDd17iZr_SWPyFGwO_kA_noDi7mFK8-BYgciEnb-yTgmsripGX6jtDGQxqhXHaj129R0Ou61PAivzOaOeF4T46hNEYnJw1ZjCgYD9A5ApD0K6ylspldpBn2EGxqp2lSykRer5oVNsWr3cAA"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+      "content": "7 hours ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные…",
+      "snippet": "7 hours ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-10T13:44:59.481172",
+      "tags": [],
+      "source_url": "/go/v1/AYqSJab9NQIUaxqsoAE6X7s6JfKfNXqesQwFHnkZgRoez8_zELA-XTg5Twx8Zsa7RknfQnF-_MnLrPKCXYAoyTJ3ayGP5PxkfL9Re07YfMkGNbL46YpbxtP09uhRJTUUk_Kmc3eeclWedFQFrCZSpV32xWD-iSG_OCagygZqnGw2jkTPI_pr9lt6-lr0f-nfTXIvnvd_b13_tsFsGTLaINxrjAM"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "Какой приговор вынесли матери за сожжение новорожденного в печи в Челябинской об",
+      "content": "1 day ago - Многодетную мать из Верхнеуральска приговорили к двум годам колонии-поселения за сожжение новорожденного.",
+      "snippet": "1 day ago - Многодетную мать из Верхнеуральска приговорили к двум годам колонии-поселения за сожжение новорожденного.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-10T13:44:59.481187",
+      "tags": [],
+      "source_url": "/go/v1/AYqSJab9NQIUaxqsoAE6X7s6JfKfNXqesQwFHnkZgvWBaCevousGN9-NCp9pd2cl8Ppejr6A9ymnD0XODWYN6uV5csM9OnhsQ9NN9vTy7z3JupvnR1VRuoqSsoOHAms9O0FhI-MPl05qtburkqF6IhfmL2GECMqaoV9QyfHiaQS2GOAR5QH-rNqQWgq4hVf5_OlS7JLdYJVNC3JeCyYyRCEPDQ"
+    },
+    {
+      "id": 7,
+      "platform": "Городские события",
+      "title": "При участии ДОМ.РФ в Челябинске построят жилье и восстановят исторические здания",
+      "content": "5 hours ago - В Челябинске при участии ДОМ.РФ планируется построить не менее 190 тыс.",
+      "snippet": "5 hours ago - В Челябинске при участии ДОМ.РФ планируется построить не менее 190 тыс.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:18.544586",
+      "tags": [],
+      "source_url": "/go/v1/Act0R5n9Fl8Haxqs3AHoQ216wYArED4dzwW1x5UZgHh7aoIw2Pa7eGhTf0SPYzKxKd4GC6rKmfGC-8BmTb0b3WonpK1vWjO9HHcvlxqnjXIleZrU6XnFp3GktiKH9OZFYxPNBJB1i8v9JCIOvDrYpxHmm17VJVj--JVCSasgpbxLz99e-vu7W1GHfmnelTuyiBmenufCKG1SW7g_7E5Stq3VFbENirs2SHJrRVs3eBsIuOH6gs6fOjAE_oSKIWIWhaGy_sTWQlfMmsYiio_1mQBYopH0skZYfA4Dq0SBklpHVsWRkrtvoacK"
+    },
+    {
+      "id": 8,
+      "platform": "Городские события",
+      "title": "«Лед на крыльях размером с кулак»: семь молодых лебедей спасли под Челябинском —",
+      "content": "7 hours ago - Семь молодых лебедей спасли на озере Селезян в Еткульском округе, сообщает «КП-Челябинск».",
+      "snippet": "7 hours ago - Семь молодых лебедей спасли на озере Селезян в Еткульском округе, сообщает «КП-Челябинск».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:18.544626",
+      "tags": [],
+      "source_url": "/go/v1/Act0R5n9Fl8Haxqs3AHoQ216wYArED4dzwW1x5UZgduBSkjLzM30UA-HxQf5E77j2NMXkldNomWzXtPGR_wC_Mbi6haLX8gUQZGOfKMdBu0sSTMBw7klb-MRvahtLwm8_crmizdmzST6sMLkMqw8qnGTGZoIhmjv9VijiKhyAMWorfdFlefPT7p7JCvL94-VJjT1ytJCErLl38CltxHV87GskMpkwR0XT9WFoYPM-TBP-nADHQDvAZMT6gF-4pacv64NjuTP3lbh2wZCAMvlrbdYQnrDur3y4ZhziYy_jlM6F6X7HuuQSIzGDQY"
+    },
+    {
+      "id": 9,
+      "platform": "Городские события",
+      "title": "Владимир Путин ответил жительнице Челябинска на вопрос о росте цен — Новости Чел",
+      "content": "3 hours ago - Жительница Челябинска Ирина Щербакова спросила президента, какие меры планируются для сдерживания роста цен на базовые…",
+      "snippet": "3 hours ago - Жительница Челябинска Ирина Щербакова спросила президента, какие меры планируются для сдерживания роста цен на базовые…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:18.544642",
+      "tags": [],
+      "source_url": "/go/v1/Act0R5n9Fl8Haxqs3AHoQ216wYArED4dzwW1x5UZg5rIWlQQoMgrg0QTa4lqE1EvSQz7fK0w_Bq_p9GDYjfmB6PzeVp6AXWSeEm3txoazhTBZnQjGNF5uCyBPAFCMwSCXWIKmC9Jt_adAlqrNxqPEcTaQtTwzKop0VHrJQv4aNjlCVmFHcM-9p35pRo3rrZt9eHWVnjpy1N6jukAXF2bPJ26q32rQWIL0B1N4-4c2jLCvV1Z9Fdqdcffzg3pilsDAGHCWok3NSKljJ2Ur2XZlD9qJnxxDZjMTsm0jF0s-or0bpCsEQs"
+    },
+    {
+      "id": 10,
+      "platform": "Общество и жизнь",
+      "title": "Уличных торговцев выгнали с перекрестка в Челябинске после обращения к Путину - ",
+      "content": "1 day ago - На этой неделе жители Челябинска записали видеообращение на прямую линию Владимира Путина с перекрестка, где уже много лет…",
+      "snippet": "1 day ago - На этой неделе жители Челябинска записали видеообращение на прямую линию Владимира Путина с перекрестка, где уже много лет…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:19.995572",
+      "tags": [],
+      "source_url": "/go/v1/AXW9SjD6C1X6axqs3AFhpio265TH9QJFEo8lpWWrgczalYv4oe4clC94bCAOuMkfsxYJ4WVRzr_k8lgdyOB6HWIJyEV9ppeZ8HwWxSGQF-d-qkLlPKa3c283opXVREiwM7laLFIaJRiMnFyCEaFoYdytXhGRxEm0YoYiBled4dkaGyIoAqkUfFRx6qWunsjBlRrhEu_jh8tq-Xtvo06aAg"
+    },
+    {
+      "id": 11,
+      "platform": "Общество и жизнь",
+      "title": "Нашли ли подростка, выстрелившего из ракетницы в школьника в Челябинске - 9 дека",
+      "content": "1 day ago - В Челябинске силовики разыскали подростка, стрелявшего из ракетницы в школьника.",
+      "snippet": "1 day ago - В Челябинске силовики разыскали подростка, стрелявшего из ракетницы в школьника.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:19.995633",
+      "tags": [],
+      "source_url": "/go/v1/AXW9SjD6C1X6axqs3AFhpio265TH9QJFEo8lpWWrgrxSkRtckuqQCH-bM4iZ8QnNLMvjjAqm9zU3sOHkTvFY8p3alTgpy94v1EVLrl7PgycAMOcW90jdzNFO5ciaij29vqPGqSv5SUCxOOE3uclq_-idb8VuqYbBBzjLFy9v1Mq21d9musbbly7_8gpIU-TkhcapzNm8U4wjqUWq2gJU1agpXQQ"
+    },
+    {
+      "id": 12,
+      "platform": "Общество и жизнь",
+      "title": "За грубость воспитателей засудили детсад в Челябинске - 10 декабря 2026 | 74.ру",
+      "content": "5 hours ago - С челябинского детсада отсудили 750 тысяч за грубость воспитателей",
+      "snippet": "5 hours ago - С челябинского детсада отсудили 750 тысяч за грубость воспитателей",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:19.995652",
+      "tags": [],
+      "source_url": "/go/v1/AXW9SjD6C1X6axqs3AFhpio265TH9QJFEo8lpWWrgzuYirce8lvRaIIMoOJOUueH9AQD5ZscTd_4P01hHY0JmbHoA4Hsmk__zXQCFCaw1K9ulLLzLH3VO8L8mZIoEPAeCkZpxRPdaHijfBG5Va-ZoI-nvrMCr7Pa7Tt8OWHRfnflKi8c8iL1gg_VmZdHmnYbx4w1aEQW93LL_V0enleU0hAAZAI"
+    },
+    {
+      "id": 13,
+      "platform": "Общество и жизнь",
+      "title": "Образовательные программы вузов-резидентов кампуса «Южный ...",
+      "content": "Образовательные программы шести вузов-резидентов челябинского кампуса «Южный Урал» вошли в престижный рейтинг «Лучшие образовательные программы инновационной России» за 2026 год. Экспертную оценку прошли востребованные направления подготовки: от IT, инженерии и медицины до педагогики, агротехнологий и гуманитарных наук. Успех региональных вузов подтверждает высокий уровень подготовки кадров и эффективность межвузовской кооперации. Данный кейс демонстрирует потенциал региональных образовательных центров как ключевых точек притяжения для талантливой молодежи. Абитуриентам и работодателям стоит учитывать этот пул университетов при выборе качественных образовательных траекторий и партнерских программ.",
+      "snippet": "13 hours ago · Образовательные программы вузов-резидентов кампуса «Южный Урал» стали одними из лучших в России, Урал-пресс-информ Челябинск, новости Челябинск",
+      "summary": "Образовательные программы шести вузов-резидентов челябинского кампуса «Южный Урал» вошли в престижный рейтинг «Лучшие образовательные программы инновационной России» за 2026 год. Экспертную оценку прошли востребованные направления подготовки: от IT, инженерии и медицины до педагогики, агротехнологий и гуманитарных наук. Успех региональных вузов подтверждает высокий уровень подготовки кадров и эффективность межвузовской кооперации. Данный кейс демонстрирует потенциал региональных образовательных центров как ключевых точек притяжения для талантливой молодежи. Абитуриентам и работодателям стоит учитывать этот пул университетов при выборе качественных образовательных траекторий и партнерских программ.",
+      "source_published_at": "2026-12-10",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:38.068858",
+      "tags": [],
+      "source_url": "https://uralpress.ru/news/obrazovatelnye-programmy-vuzov-rezidentov-kampusa-yuzhnyy-ural-stali-odnimi-iz-luchshikh-v"
+    },
+    {
+      "id": 14,
+      "platform": "Общество и жизнь",
+      "title": "Путин назвал Южный Урал местом зарождения древнейшей религии",
+      "content": "Вот краткое саммари статьи:\n\nПрезидент России Владимир Путин в ходе прямой линии заявил, что Южный Урал является родиной зороастризма - древнейшей «прарелигии», ставшей основой для всех мировых конфессий. Данное заявление формирует мощный историко-культурный контекст для региона, который можно использовать в сфере внутреннего туризма и краеведческого маркетинга. Подобные тезисы повышают интерес к культурному наследию России и открывают возможности для создания новых тематических туристических маршрутов.",
+      "snippet": "13 hours ago · Президент России Владимир Путин назвал Южный Урал местом зарождения древнейшей религии. Об этом он заявил ...",
+      "summary": "Вот краткое саммари статьи:\n\nПрезидент России Владимир Путин в ходе прямой линии заявил, что Южный Урал является родиной зороастризма - древнейшей «прарелигии», ставшей основой для всех мировых конфессий. Данное заявление формирует мощный историко-культурный контекст для региона, который можно использовать в сфере внутреннего туризма и краеведческого маркетинга. Подобные тезисы повышают интерес к культурному наследию России и открывают возможности для создания новых тематических туристических маршрутов.",
+      "source_published_at": "2026-12-10T13:30",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-10T13:45:38.068908",
+      "tags": [],
+      "source_url": "https://lenta.ru/news/2026/12/10/putin-nazval-yuzhnyy-ural-mestom-zarozhdeniya-drevneyshey-religii/"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 22,
+    "insights_found": 14
+  },
+  "ended_at": "2026-12-10T13:45:38.069197"
+}
