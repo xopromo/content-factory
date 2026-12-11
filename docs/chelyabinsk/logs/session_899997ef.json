@@ -1,0 +1,893 @@
+{
+  "session_id": "899997ef",
+  "started_at": "2026-12-11T08:59:39.942588",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-11T08:59:39.942603",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "899997ef",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:39.942635",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:39.942646",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:41.468444",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:41.468475",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:41.468491",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Как изменились цены на продукты в Челябинске — про них спросили Владимира Путина",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:41.468501",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:47.629097",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:47.629130",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:47.629143",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:49.631586",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T08:59:51.527903",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:01.541172",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:02.839024",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:02.839065",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Водитель без прав погиб в ДТП в Магнитогорске — Новости Челябинска и Челябинской",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:02.839087",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Мужчина погиб в ДТП в Нижнесергиснском районе",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:02.839100",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 8
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:02.839113",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:02.839124",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:03.545300",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Власти Челябинской области дополнили ответ президента про инфляцию - 10 декабря ",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:03.545333",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:03.545347",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В частной клинике Челябинска после пластической операции скончалась пациентка",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:03.545355",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:07.874813",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:09.720153",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:11.543989",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "За оплату проездным выгнали пассажирку из автобуса в Челябинске - 9 декабря 2026",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:11.544027",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:11.544046",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Когда и где построят зал для занятий гандболом в Челябинске - 10 декабря 2026 | ",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:11.544058",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:13.824769",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Мэрия Челябинска определит специальные места для запуска фейерверков — Новости Ч",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:13.824802",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Власти Челябинской области дополнили ответ президента про инфляцию - 10 декабря ",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:13.824818",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске заново расследуют инцидент с выпрыгнувшей из окна 5 этажа женщиной ",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:13.824827",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 9
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:13.824837",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:13.824844",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:18.318155",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:20.276995",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:22.008555",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:23.824993",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-11T09:00:23.825038",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-11T09:00:23.825064",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 17,
+        "insights_by_platform": {
+          "ЧП и происшествия": 8,
+          "Городские события": 9
+        },
+        "insights_by_category": {
+          "incidents": 3,
+          "accidents": 5,
+          "news": 6,
+          "infrastructure": 3
+        },
+        "top_categories": [
+          [
+            "news",
+            [
+              {
+                "id": 9,
+                "platform": "Городские события",
+                "title": "Власти Челябинской области дополнили ответ президента про инфляцию - 10 декабря ",
+                "content": "19 hours ago - В Челябинской области инфляция ниже средней по стране. За год цены на некоторые товары снизились.",
+                "snippet": "19 hours ago - В Челябинской области инфляция ниже средней по стране. За год цены на некоторые товары снизились.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:03.545281",
+                "tags": [],
+                "source_url": "/go/v1/ASg2c625TAmqaxu7kAF-VdCgT0BBRBery4lMb8IDgXBx03QTrSSoLeiPQDZBXl5nCDhxfGuuprebz4XUnCHguMY_P5_4acuDH-4rgAxIGPknNEImy3YbmzgnExyMXa9q-I-PKb3xO7aax1GomdlCSDTEcyFCsOKBlMkKEn0EqwYosIYsOyyZ788jgARU1w4aJbfDcIIim1Hzwx0v4ly0UJb7Fw8"
+              },
+              {
+                "id": 10,
+                "platform": "Городские события",
+                "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+                "content": "1 day ago - В челябинском аэропорту имени Курчатова прошли антитеррористические учения. Просим пассажиров следовать указаниям сотрудников.",
+                "snippet": "1 day ago - В челябинском аэропорту имени Курчатова прошли антитеррористические учения. Просим пассажиров следовать указаниям сотрудников.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:03.545327",
+                "tags": [],
+                "source_url": "/go/v1/ASg2c625TAmqaxu7kAF-VdCgT0BBRBery4lMb8IDgvVSDMea3sTzNfKxR6bMv3U3Ki2DSU-dPKpZODjb_9DoQ2ep2LKnQMG4_6BjEWhmsrMdo2OWXJ-jYGsd0KLpU6m28Vu855JciPsxhROtqQIGrl4wlnWutC-FqyTuOsOYJrIsmJSJhhib2eoTyocPtN1MOKTT8St_Eh988oydqdU6q1F45wg"
+              },
+              {
+                "id": 11,
+                "platform": "Городские события",
+                "title": "В частной клинике Челябинска после пластической операции скончалась пациентка",
+                "content": "33 minutes ago - В одной из частных клиник Челябинска в ночь на пятницу, 11 декабря, скончалась пациентка.",
+                "snippet": "33 minutes ago - В одной из частных клиник Челябинска в ночь на пятницу, 11 декабря, скончалась пациентка.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:03.545343",
+                "tags": [],
+                "source_url": "/go/v1/ASg2c625TAmqaxu7kAF-VdCgT0BBRBery4lMb8IDg8Dp64L1A_TzSBzXuviaEph_7_eNMTjVcqDKXj-B4iFXbL6eF6QE3es81nYdweJ_ZDz_4qMKMiGiYfMoVTq6DB2OImD_iTdYomg34_9-FtwRZd_AER4W3PY3kGPYo5MXg9mKC9dgaWqhqxCc-SV7IW9xgYX86L8DE1uvuNB3EoJZhh2pPww"
+              },
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "Мэрия Челябинска определит специальные места для запуска фейерверков — Новости Ч",
+                "content": "3 hours ago - Мэрия Челябинска в ближайшее время утвердит зоны, где можно запускать фейерверки",
+                "snippet": "3 hours ago - Мэрия Челябинска в ближайшее время утвердит зоны, где можно запускать фейерверки",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:13.824751",
+                "tags": [],
+                "source_url": "/go/v1/AZTRhCidwPH3axu7kAE6XUsZbHH8eY4QTLZJ-8SVglLGQae9SySRM9XyPwMG7YrQlsDpx4NvqQPWG6XEKCWpLK_KeOY-DucK8hW88FTqoYSe6HffiVxfy1ePjSzKR5uyle5z-ymR9sgtLx5bDqSNQ03S0ajRi13i0h-f3GUhAK5rkO7NPJ56RQdpQqvvVEZcKoPw8u-KZiFy4ALHjJYYJoCl_4aWYWrAnw-SGZBTn2J5Xzxv4XPHinkconBg1JO46J7VlduXEZrv8aRjE6a-r5AM6FgcEJGf6Ow7djb4ACSW9ZmL255aBA"
+              },
+              {
+                "id": 16,
+                "platform": "Городские события",
+                "title": "Власти Челябинской области дополнили ответ президента про инфляцию - 10 декабря ",
+                "content": "20 hours ago - Мониторят и цены на топливо, и, по данным правительства, средняя цена на литр топлива в Челябинской области на 9,4% ниже, чем в…",
+                "snippet": "20 hours ago - Мониторят и цены на топливо, и, по данным правительства, средняя цена на литр топлива в Челябинской области на 9,4% ниже, чем в…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:13.824796",
+                "tags": [],
+                "source_url": "/go/v1/AZTRhCidwPH3axu7kAE6XUsZbHH8eY4QTLZJ-8SVhQgkSAVGLaYFvEe95ukU8qA8FBXhTR-yZcWfDpFGULJMD-3bZyJbL-BjvpkLacELLc2J2ymX7LDEpwEcTbMhYIwjNjcPpmYB2idC7Z2IOZW3q4P4QBUnAwLKCV9FGu3L9DVagwuCOdM5jYpbZ-L_f62ymWIbfNEBfgV432vJzdaDAVUEwqWVpv4N"
+              },
+              {
+                "id": 17,
+                "platform": "Городские события",
+                "title": "В Челябинске заново расследуют инцидент с выпрыгнувшей из окна 5 этажа женщиной ",
+                "content": "2 hours ago - В Челябинске после обращения местной жительницы возобновили расследование в отношении ее сожителя, сообщает уполномоченный по…",
+                "snippet": "2 hours ago - В Челябинске после обращения местной жительницы возобновили расследование в отношении ее сожителя, сообщает уполномоченный по…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:13.824813",
+                "tags": [],
+                "source_url": "/go/v1/AZTRhCidwPH3axu7kAE6XUsZbHH8eY4QTLZJ-8SVhutyTeNkTy0BhrjZjbTXea_6m38E9RMi5pqjMhrEEzIRByP0g75jvEzmTPlg_whIz-0jdD1bef8MKNM132sc7aeBHPuB5GtYH7Q-g5qgat1-IuiE7Hf5-yeAwX4BPilPqT2vn9BQa3daduFKbXl__9Lc6bsUO6hb_le517-U4SLd_s2Gj1FbtDVRG3j40f6-7lzyHF6OY92wzLX0fCYhEprKfDQMRTiHcIufyUgwhMLaOXImMLnxRcLgIpetNmy58O4q51ILQXyNa8DoIbnln9unXboRM18qtAw"
+              }
+            ]
+          ],
+          [
+            "accidents",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+                "content": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+                "snippet": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T08:59:47.629079",
+                "tags": [],
+                "source_url": "/go/v1/AdfLfhTOzvDbaxu7VAF_IdUg1BacUoi-IfSJpHVegG0GdJI8wmqLE0eH5ft_lkVR_gbi0u5vcIKvSqs4xaJxpyXQgehxkUJMMkjm6H53RWhSkLtDVXT41q2l783cZNTE-hIaJrEqHjQ8v8DRLJoP-lVMIkLLstrNtX-4Dd99a0AZ8cC9233Od2K-JPpHulm_3EQeFSSLdXhAnI6wtbE5PbyalwI"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+                "content": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+                "snippet": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T08:59:47.629125",
+                "tags": [],
+                "source_url": "/go/v1/AdfLfhTOzvDbaxu7VAF_IdUg1BacUoi-IfSJpHVegfOGjxz-zJ6ABvlkrbglUvLQtjheITwsjh-fplEyq4FE4htoAt6xSetaVdutrFkHEqNy2fF9GTdf10V-zU2_mTMEVliynzJlZayZyZrUX7yEMvnEu73Ac7OPygvcurlMNguQA2GkpmqfYPIlSW9wymUKArg7tpY2og9gl-R25LlBMPNm7gs"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+                "content": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+                "snippet": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T09:00:02.839001",
+                "tags": [],
+                "source_url": "/go/v1/Aag06tqSLm9iaxu7kAEp7LCnuuVBhjgPMwLXdVDqgIR3jvu4TXM0cWYEwjPzHNEbjA36eStshjfLSNwzECkZnTD8orieNJsJ-vjnByHoCgNG49YagoDPsI_IqYDCAv4MF0WbNaA8qaQHgRC-DC6EVWjhQwi186zWFeHZGF3mhHQtCW2VQ8rWwqCtnmytsr3Oezfje6nWGPw8jucXA_GMIcJZ5w8"
+              },
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "Водитель без прав погиб в ДТП в Магнитогорске — Новости Челябинска и Челябинской",
+                "content": "1 day ago - В Магнитогорске произошло ДТП с погибшим, сообщает городская Госавтоинспекция.",
+                "snippet": "1 day ago - В Магнитогорске произошло ДТП с погибшим, сообщает городская Госавтоинспекция.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T09:00:02.839058",
+                "tags": [],
+                "source_url": "/go/v1/Aag06tqSLm9iaxu7kAEp7LCnuuVBhjgPMwLXdVDqgUfRu6G9JcDIreTdUz2pDJ28etvjpZoAD47qBdeQLJbD3djPpXX1zOkbUyd7HabvGWwNxHlTRZFt-n0W67-KVpeXhT7au8wBH-tu6fRLaKLG6dIufluNbgbhd2e24xN0bGm3L3QcqHhby7_99FXkZ4CUOTKMTOca9hkapMCptht7P3F0NQUssho1v-tX1CwF3gG8l46AUqaDegDbYZrO-kiQ1GkXxkYkCZuqxTEE"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "Мужчина погиб в ДТП в Нижнесергиснском районе",
+                "content": "9 hours ago - Как рассказали в пресс-службе Госавтоинспекции, авария произошла 10 декабря в 16:10 на 39-м километре дороги Нижние Серги – Михайловск –…",
+                "snippet": "9 hours ago - Как рассказали в пресс-службе Госавтоинспекции, авария произошла 10 декабря в 16:10 на 39-м километре дороги Нижние Серги – Михайловск –…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T09:00:02.839080",
+                "tags": [],
+                "source_url": "/go/v1/Aag06tqSLm9iaxu7kAEp7LCnuuVBhjgPMwLXdVDqggylYxzF0cp31xgXPgQWypAsS03XryIpWb8AW27FFjQiJwl6CKf1Y4GJ7pP-_lKbT8lkVvf-wE8wkmp4zegsE0Exfuu9QPaXGdHocu2X2BxGKlu_woQOOPBZ0iaK8DARb7QNN3Rpb9SgdSWVy9cfl3RMZW2beKkTOfoYJOhLTyQFjf6YqGO7KqXToVY4srMrfxC0pfUA"
+              }
+            ]
+          ],
+          [
+            "incidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+                "content": "1 day ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные ограничения…",
+                "snippet": "1 day ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные ограничения…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T08:59:41.468431",
+                "tags": [],
+                "source_url": "/go/v1/AZL95x-UbtJWaxu7VAFyeebRjB32JZDudpGNMK-dgHwP9CYq9T_Gb7EyIf-0YWJwTqIVbv0NpKZF9rN_aLBkOmbcr5ZXGyQXv4NAaFJy9vJmL-7jO6AGGbuLUKRhw0-Vf7u5Ljzl31AygWTvPo6YRq7aWyvCGep-yYPoCEU6xiUDLFVum-8rXaVVxWEc1ow0Q5z74IivVDGeTCOIwaZv42mn8g8"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+                "content": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+                "snippet": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T08:59:41.468470",
+                "tags": [],
+                "source_url": "/go/v1/AZL95x-UbtJWaxu7VAFyeebRjB32JZDudpGNMK-dgT49hz2CMkBkHnLZfqegkPGTkdBzfgs93dOCz8KuhqkM7bzf_QI8jQNnRraePNK8mptC3Cl5kVDqGf-x_K9Ix2AsUQXieLXqEWzcBs92fEL592qwWeanPjHMkYe607G0E5lHOWCudeQ2XecJx7t49jQjBWwZehYF_exNlZkW2i1-3BICuQg"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Как изменились цены на продукты в Челябинске — про них спросили Владимира Путина",
+                "content": "20 hours ago - Жители Челябинска заметили изменение среднего чека. В статье анализируются цены на продукты после Прямой линии с Путиным.",
+                "snippet": "20 hours ago - Жители Челябинска заметили изменение среднего чека. В статье анализируются цены на продукты после Прямой линии с Путиным.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-11T08:59:41.468487",
+                "tags": [],
+                "source_url": "/go/v1/AZL95x-UbtJWaxu7VAFyeebRjB32JZDudpGNMK-dhWCMjeakf9MpO7D5Ssj3_gMbwCXn6huDOPTZNUy-A1ACu-TuRn88AxixM-s0K5cQlQSY8bga-0rLnGIBz-EskNqgxwk5TeAN-brqSzfnU8RdTgdjt03pTM677M3Z5eJtzeN6GsN15JAufd-P1G-Ll2umuqmzyfP1YWUmOO_moZoY-S9vNww"
+              }
+            ]
+          ],
+          [
+            "infrastructure",
+            [
+              {
+                "id": 12,
+                "platform": "Городские события",
+                "title": "За оплату проездным выгнали пассажирку из автобуса в Челябинске - 9 декабря 2026",
+                "content": "1 day ago - Они отвечают за маршруты № 3, 5, 17а, 19, 30, 33, 47, 53, 66, 72, 78, 85, 91, 95, 125, 128, 136к, 483 в Челябинске и № 26 в…",
+                "snippet": "1 day ago - Они отвечают за маршруты № 3, 5, 17а, 19, 30, 33, 47, 53, 66, 72, 78, 85, 91, 95, 125, 128, 136к, 483 в Челябинске и № 26 в…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:11.543970",
+                "tags": [],
+                "source_url": "/go/v1/AZtR_Ye7XHykaxu7kAGXRNPT_PyNcusshx8m5WM4gO4vhKY2rSnmpFUe2P6ek6Iv639JGin-DNOgPkR5ByFqP2kIKugtEYLapiw9fJKnnVC7IV6ld5V7row4KRlfW6Zrg2pcbjLNP67Lqg5dQwKGaxjA6ZMcw5ToxjsJR85mE89ljEoNK7ajGj6a7CbAmGVuDW2VcRiZlWlYMj6emxa_5dtlMAI"
+              },
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+                "content": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+                "snippet": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:11.544020",
+                "tags": [],
+                "source_url": "/go/v1/AZtR_Ye7XHykaxu7kAGXRNPT_PyNcusshx8m5WM4gcVIMbXFZdI-8Bu9q_3PaCYrg6xEjCdXtC-zrynoGw6_SqzyTyHnKxT6weIwBzvOIQL6tFjy29QH37k89vQbhE-Uc9ezYu_pfMdTJBnJZ6xtM5K5kgKPWH8uQyS6z2rUUawLUNTEnTbOzAbNC_CsTvc5zgBvoicbU1bhFMwaMc_w2v_xJwA"
+              },
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "Когда и где построят зал для занятий гандболом в Челябинске - 10 декабря 2026 | ",
+                "content": "1 day ago - …шагом в решении дефицита специализированных гандбольных залов в Челябинске станет открытие „РМК‑Арены“ в следующем году.",
+                "snippet": "1 day ago - …шагом в решении дефицита специализированных гандбольных залов в Челябинске станет открытие „РМК‑Арены“ в следующем году.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-11T09:00:11.544040",
+                "tags": [],
+                "source_url": "/go/v1/AZtR_Ye7XHykaxu7kAGXRNPT_PyNcusshx8m5WM4gsMp8jT7Ga5t8W162OyVPkiXZX9O7u4jmuoG2hSTCV-IyUwbcg65XwsRSz-D2qPgWGH1juKROU4FohBw3D2UYkFkfPGJ1BO6ODfvQmc2LmYHh4Y9Ge730dVk5mlKlmFldBaGA-3WLoxdEEWukSFbYo3GPrq7oF9N0C2HgxOpaqSjDg"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+      "content": "1 day ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные ограничения…",
+      "snippet": "1 day ago - В четверг, 10 декабря, в челябинском аэропорту проводят антитеррористические учения, из-за них могут быть введены временные ограничения…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T08:59:41.468431",
+      "tags": [],
+      "source_url": "/go/v1/AZL95x-UbtJWaxu7VAFyeebRjB32JZDudpGNMK-dgHwP9CYq9T_Gb7EyIf-0YWJwTqIVbv0NpKZF9rN_aLBkOmbcr5ZXGyQXv4NAaFJy9vJmL-7jO6AGGbuLUKRhw0-Vf7u5Ljzl31AygWTvPo6YRq7aWyvCGep-yYPoCEU6xiUDLFVum-8rXaVVxWEc1ow0Q5z74IivVDGeTCOIwaZv42mn8g8"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+      "content": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+      "snippet": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T08:59:41.468470",
+      "tags": [],
+      "source_url": "/go/v1/AZL95x-UbtJWaxu7VAFyeebRjB32JZDudpGNMK-dgT49hz2CMkBkHnLZfqegkPGTkdBzfgs93dOCz8KuhqkM7bzf_QI8jQNnRraePNK8mptC3Cl5kVDqGf-x_K9Ix2AsUQXieLXqEWzcBs92fEL592qwWeanPjHMkYe607G0E5lHOWCudeQ2XecJx7t49jQjBWwZehYF_exNlZkW2i1-3BICuQg"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Как изменились цены на продукты в Челябинске — про них спросили Владимира Путина",
+      "content": "20 hours ago - Жители Челябинска заметили изменение среднего чека. В статье анализируются цены на продукты после Прямой линии с Путиным.",
+      "snippet": "20 hours ago - Жители Челябинска заметили изменение среднего чека. В статье анализируются цены на продукты после Прямой линии с Путиным.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T08:59:41.468487",
+      "tags": [],
+      "source_url": "/go/v1/AZL95x-UbtJWaxu7VAFyeebRjB32JZDudpGNMK-dhWCMjeakf9MpO7D5Ssj3_gMbwCXn6huDOPTZNUy-A1ACu-TuRn88AxixM-s0K5cQlQSY8bga-0rLnGIBz-EskNqgxwk5TeAN-brqSzfnU8RdTgdjt03pTM677M3Z5eJtzeN6GsN15JAufd-P1G-Ll2umuqmzyfP1YWUmOO_moZoY-S9vNww"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+      "content": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+      "snippet": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T08:59:47.629079",
+      "tags": [],
+      "source_url": "/go/v1/AdfLfhTOzvDbaxu7VAF_IdUg1BacUoi-IfSJpHVegG0GdJI8wmqLE0eH5ft_lkVR_gbi0u5vcIKvSqs4xaJxpyXQgehxkUJMMkjm6H53RWhSkLtDVXT41q2l783cZNTE-hIaJrEqHjQ8v8DRLJoP-lVMIkLLstrNtX-4Dd99a0AZ8cC9233Od2K-JPpHulm_3EQeFSSLdXhAnI6wtbE5PbyalwI"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+      "content": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+      "snippet": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T08:59:47.629125",
+      "tags": [],
+      "source_url": "/go/v1/AdfLfhTOzvDbaxu7VAF_IdUg1BacUoi-IfSJpHVegfOGjxz-zJ6ABvlkrbglUvLQtjheITwsjh-fplEyq4FE4htoAt6xSetaVdutrFkHEqNy2fF9GTdf10V-zU2_mTMEVliynzJlZayZyZrUX7yEMvnEu73Ac7OPygvcurlMNguQA2GkpmqfYPIlSW9wymUKArg7tpY2og9gl-R25LlBMPNm7gs"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+      "content": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+      "snippet": "1 day ago - В аэропорту Челябинска предупредили пассажиров об антитеррористических учениях",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T09:00:02.839001",
+      "tags": [],
+      "source_url": "/go/v1/Aag06tqSLm9iaxu7kAEp7LCnuuVBhjgPMwLXdVDqgIR3jvu4TXM0cWYEwjPzHNEbjA36eStshjfLSNwzECkZnTD8orieNJsJ-vjnByHoCgNG49YagoDPsI_IqYDCAv4MF0WbNaA8qaQHgRC-DC6EVWjhQwi186zWFeHZGF3mhHQtCW2VQ8rWwqCtnmytsr3Oezfje6nWGPw8jucXA_GMIcJZ5w8"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "Водитель без прав погиб в ДТП в Магнитогорске — Новости Челябинска и Челябинской",
+      "content": "1 day ago - В Магнитогорске произошло ДТП с погибшим, сообщает городская Госавтоинспекция.",
+      "snippet": "1 day ago - В Магнитогорске произошло ДТП с погибшим, сообщает городская Госавтоинспекция.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T09:00:02.839058",
+      "tags": [],
+      "source_url": "/go/v1/Aag06tqSLm9iaxu7kAEp7LCnuuVBhjgPMwLXdVDqgUfRu6G9JcDIreTdUz2pDJ28etvjpZoAD47qBdeQLJbD3djPpXX1zOkbUyd7HabvGWwNxHlTRZFt-n0W67-KVpeXhT7au8wBH-tu6fRLaKLG6dIufluNbgbhd2e24xN0bGm3L3QcqHhby7_99FXkZ4CUOTKMTOca9hkapMCptht7P3F0NQUssho1v-tX1CwF3gG8l46AUqaDegDbYZrO-kiQ1GkXxkYkCZuqxTEE"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "Мужчина погиб в ДТП в Нижнесергиснском районе",
+      "content": "9 hours ago - Как рассказали в пресс-службе Госавтоинспекции, авария произошла 10 декабря в 16:10 на 39-м километре дороги Нижние Серги – Михайловск –…",
+      "snippet": "9 hours ago - Как рассказали в пресс-службе Госавтоинспекции, авария произошла 10 декабря в 16:10 на 39-м километре дороги Нижние Серги – Михайловск –…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-11T09:00:02.839080",
+      "tags": [],
+      "source_url": "/go/v1/Aag06tqSLm9iaxu7kAEp7LCnuuVBhjgPMwLXdVDqggylYxzF0cp31xgXPgQWypAsS03XryIpWb8AW27FFjQiJwl6CKf1Y4GJ7pP-_lKbT8lkVvf-wE8wkmp4zegsE0Exfuu9QPaXGdHocu2X2BxGKlu_woQOOPBZ0iaK8DARb7QNN3Rpb9SgdSWVy9cfl3RMZW2beKkTOfoYJOhLTyQFjf6YqGO7KqXToVY4srMrfxC0pfUA"
+    },
+    {
+      "id": 9,
+      "platform": "Городские события",
+      "title": "Власти Челябинской области дополнили ответ президента про инфляцию - 10 декабря ",
+      "content": "19 hours ago - В Челябинской области инфляция ниже средней по стране. За год цены на некоторые товары снизились.",
+      "snippet": "19 hours ago - В Челябинской области инфляция ниже средней по стране. За год цены на некоторые товары снизились.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:03.545281",
+      "tags": [],
+      "source_url": "/go/v1/ASg2c625TAmqaxu7kAF-VdCgT0BBRBery4lMb8IDgXBx03QTrSSoLeiPQDZBXl5nCDhxfGuuprebz4XUnCHguMY_P5_4acuDH-4rgAxIGPknNEImy3YbmzgnExyMXa9q-I-PKb3xO7aax1GomdlCSDTEcyFCsOKBlMkKEn0EqwYosIYsOyyZ788jgARU1w4aJbfDcIIim1Hzwx0v4ly0UJb7Fw8"
+    },
+    {
+      "id": 10,
+      "platform": "Городские события",
+      "title": "Что случилось в аэропорту Челябинска 10 декабря 2026 года, проводят антитеррорис",
+      "content": "1 day ago - В челябинском аэропорту имени Курчатова прошли антитеррористические учения. Просим пассажиров следовать указаниям сотрудников.",
+      "snippet": "1 day ago - В челябинском аэропорту имени Курчатова прошли антитеррористические учения. Просим пассажиров следовать указаниям сотрудников.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:03.545327",
+      "tags": [],
+      "source_url": "/go/v1/ASg2c625TAmqaxu7kAF-VdCgT0BBRBery4lMb8IDgvVSDMea3sTzNfKxR6bMv3U3Ki2DSU-dPKpZODjb_9DoQ2ep2LKnQMG4_6BjEWhmsrMdo2OWXJ-jYGsd0KLpU6m28Vu855JciPsxhROtqQIGrl4wlnWutC-FqyTuOsOYJrIsmJSJhhib2eoTyocPtN1MOKTT8St_Eh988oydqdU6q1F45wg"
+    },
+    {
+      "id": 11,
+      "platform": "Городские события",
+      "title": "В частной клинике Челябинска после пластической операции скончалась пациентка",
+      "content": "33 minutes ago - В одной из частных клиник Челябинска в ночь на пятницу, 11 декабря, скончалась пациентка.",
+      "snippet": "33 minutes ago - В одной из частных клиник Челябинска в ночь на пятницу, 11 декабря, скончалась пациентка.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:03.545343",
+      "tags": [],
+      "source_url": "/go/v1/ASg2c625TAmqaxu7kAF-VdCgT0BBRBery4lMb8IDg8Dp64L1A_TzSBzXuviaEph_7_eNMTjVcqDKXj-B4iFXbL6eF6QE3es81nYdweJ_ZDz_4qMKMiGiYfMoVTq6DB2OImD_iTdYomg34_9-FtwRZd_AER4W3PY3kGPYo5MXg9mKC9dgaWqhqxCc-SV7IW9xgYX86L8DE1uvuNB3EoJZhh2pPww"
+    },
+    {
+      "id": 12,
+      "platform": "Городские события",
+      "title": "За оплату проездным выгнали пассажирку из автобуса в Челябинске - 9 декабря 2026",
+      "content": "1 day ago - Они отвечают за маршруты № 3, 5, 17а, 19, 30, 33, 47, 53, 66, 72, 78, 85, 91, 95, 125, 128, 136к, 483 в Челябинске и № 26 в…",
+      "snippet": "1 day ago - Они отвечают за маршруты № 3, 5, 17а, 19, 30, 33, 47, 53, 66, 72, 78, 85, 91, 95, 125, 128, 136к, 483 в Челябинске и № 26 в…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:11.543970",
+      "tags": [],
+      "source_url": "/go/v1/AZtR_Ye7XHykaxu7kAGXRNPT_PyNcusshx8m5WM4gO4vhKY2rSnmpFUe2P6ek6Iv639JGin-DNOgPkR5ByFqP2kIKugtEYLapiw9fJKnnVC7IV6ld5V7row4KRlfW6Zrg2pcbjLNP67Lqg5dQwKGaxjA6ZMcw5ToxjsJR85mE89ljEoNK7ajGj6a7CbAmGVuDW2VcRiZlWlYMj6emxa_5dtlMAI"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "Горожане пожаловались на коллапс из-за неработающего светофора в Челябинске - 11",
+      "content": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+      "snippet": "1 hour ago - На Северо-Западе Челябинска транспортный коллапс из-за сломанного светофора.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:11.544020",
+      "tags": [],
+      "source_url": "/go/v1/AZtR_Ye7XHykaxu7kAGXRNPT_PyNcusshx8m5WM4gcVIMbXFZdI-8Bu9q_3PaCYrg6xEjCdXtC-zrynoGw6_SqzyTyHnKxT6weIwBzvOIQL6tFjy29QH37k89vQbhE-Uc9ezYu_pfMdTJBnJZ6xtM5K5kgKPWH8uQyS6z2rUUawLUNTEnTbOzAbNC_CsTvc5zgBvoicbU1bhFMwaMc_w2v_xJwA"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "Когда и где построят зал для занятий гандболом в Челябинске - 10 декабря 2026 | ",
+      "content": "1 day ago - …шагом в решении дефицита специализированных гандбольных залов в Челябинске станет открытие „РМК‑Арены“ в следующем году.",
+      "snippet": "1 day ago - …шагом в решении дефицита специализированных гандбольных залов в Челябинске станет открытие „РМК‑Арены“ в следующем году.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:11.544040",
+      "tags": [],
+      "source_url": "/go/v1/AZtR_Ye7XHykaxu7kAGXRNPT_PyNcusshx8m5WM4gsMp8jT7Ga5t8W162OyVPkiXZX9O7u4jmuoG2hSTCV-IyUwbcg65XwsRSz-D2qPgWGH1juKROU4FohBw3D2UYkFkfPGJ1BO6ODfvQmc2LmYHh4Y9Ge730dVk5mlKlmFldBaGA-3WLoxdEEWukSFbYo3GPrq7oF9N0C2HgxOpaqSjDg"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "Мэрия Челябинска определит специальные места для запуска фейерверков — Новости Ч",
+      "content": "3 hours ago - Мэрия Челябинска в ближайшее время утвердит зоны, где можно запускать фейерверки",
+      "snippet": "3 hours ago - Мэрия Челябинска в ближайшее время утвердит зоны, где можно запускать фейерверки",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:13.824751",
+      "tags": [],
+      "source_url": "/go/v1/AZTRhCidwPH3axu7kAE6XUsZbHH8eY4QTLZJ-8SVglLGQae9SySRM9XyPwMG7YrQlsDpx4NvqQPWG6XEKCWpLK_KeOY-DucK8hW88FTqoYSe6HffiVxfy1ePjSzKR5uyle5z-ymR9sgtLx5bDqSNQ03S0ajRi13i0h-f3GUhAK5rkO7NPJ56RQdpQqvvVEZcKoPw8u-KZiFy4ALHjJYYJoCl_4aWYWrAnw-SGZBTn2J5Xzxv4XPHinkconBg1JO46J7VlduXEZrv8aRjE6a-r5AM6FgcEJGf6Ow7djb4ACSW9ZmL255aBA"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "Власти Челябинской области дополнили ответ президента про инфляцию - 10 декабря ",
+      "content": "20 hours ago - Мониторят и цены на топливо, и, по данным правительства, средняя цена на литр топлива в Челябинской области на 9,4% ниже, чем в…",
+      "snippet": "20 hours ago - Мониторят и цены на топливо, и, по данным правительства, средняя цена на литр топлива в Челябинской области на 9,4% ниже, чем в…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:13.824796",
+      "tags": [],
+      "source_url": "/go/v1/AZTRhCidwPH3axu7kAE6XUsZbHH8eY4QTLZJ-8SVhQgkSAVGLaYFvEe95ukU8qA8FBXhTR-yZcWfDpFGULJMD-3bZyJbL-BjvpkLacELLc2J2ymX7LDEpwEcTbMhYIwjNjcPpmYB2idC7Z2IOZW3q4P4QBUnAwLKCV9FGu3L9DVagwuCOdM5jYpbZ-L_f62ymWIbfNEBfgV432vJzdaDAVUEwqWVpv4N"
+    },
+    {
+      "id": 17,
+      "platform": "Городские события",
+      "title": "В Челябинске заново расследуют инцидент с выпрыгнувшей из окна 5 этажа женщиной ",
+      "content": "2 hours ago - В Челябинске после обращения местной жительницы возобновили расследование в отношении ее сожителя, сообщает уполномоченный по…",
+      "snippet": "2 hours ago - В Челябинске после обращения местной жительницы возобновили расследование в отношении ее сожителя, сообщает уполномоченный по…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-11T09:00:13.824813",
+      "tags": [],
+      "source_url": "/go/v1/AZTRhCidwPH3axu7kAE6XUsZbHH8eY4QTLZJ-8SVhutyTeNkTy0BhrjZjbTXea_6m38E9RMi5pqjMhrEEzIRByP0g75jvEzmTPlg_whIz-0jdD1bef8MKNM132sc7aeBHPuB5GtYH7Q-g5qgat1-IuiE7Hf5-yeAwX4BPilPqT2vn9BQa3daduFKbXl__9Lc6bsUO6hb_le517-U4SLd_s2Gj1FbtDVRG3j40f6-7lzyHF6OY92wzLX0fCYhEprKfDQMRTiHcIufyUgwhMLaOXImMLnxRcLgIpetNmy58O4q51ILQXyNa8DoIbnln9unXboRM18qtAw"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 25,
+    "insights_found": 17
+  },
+  "ended_at": "2026-12-11T09:00:23.825403"
+}
