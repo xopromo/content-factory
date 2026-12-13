@@ -1,0 +1,849 @@
+{
+  "session_id": "0bc21366",
+  "started_at": "2026-12-13T12:26:08.276711",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-13T12:26:08.276727",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "0bc21366",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:08.276759",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:08.276769",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:10.483982",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:22.352596",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:23.697229",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Передал 22 миллиона рублей мошенникам в Челябинской области - 13 декабря 2026 | ",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:23.697263",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Второй за день пожар вспыхнул в Сербии: горит еще одна оборонная фабрика - 12 де",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:23.697282",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:23.697294",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:27.668423",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дома разрушены, есть риск повторных взрывов: что известно о трагедии под Белград",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:27.668451",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.055211",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.864055",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "ДТП под Челябинском: Opel с прицепом вылетел под фуру, пятеро погибли",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.864086",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Пять человек погибли в ДТП с грузовиком на Западном обходе Челябинска | АиФ Челя",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.864101",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области пять человек погибли в ДТП - РИА Новости, 12.12.2026",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.864112",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 7
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.864122",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:35.864130",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:37.212251",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:39.038016",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:39.887314",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:39.887347",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Термальный комплекс откроют вместо школы бокса Сергея Ковалева в Челябинске - 12",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:39.887361",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Зеленый базар. На улицах Челябинска начали продавать новогодние елки — что почем",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:39.887370",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:41.648318",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Минстрое России посчитали, сколько километров челябинского метротрама вырыли в",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:41.648368",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Термальный комплекс откроют вместо школы бокса Сергея Ковалева в Челябинске - 12",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:41.648383",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:41.648392",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:50.190127",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 6
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:50.190165",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:50.190177",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:52.241526",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Под Челябинском после столкновения с фурой погиб водитель Opel и его четыре пасс",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:52.241557",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Передал 22 миллиона рублей мошенникам в Челябинской области - 13 декабря 2026 | ",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:52.241573",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Когда покажут коллекцию Андрея Малахова в Челябинске - 12 декабря 2026 | 74.ру",
+        "category": "society",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:52.241583",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:53.914363",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:55.830123",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:57.639659",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-13T12:26:57.639704",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-13T12:26:57.639731",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 16,
+        "insights_by_platform": {
+          "ЧП и происшествия": 7,
+          "Городские события": 6,
+          "Общество и жизнь": 3
+        },
+        "insights_by_category": {
+          "crime": 3,
+          "emergency": 1,
+          "accidents": 3,
+          "government": 3,
+          "infrastructure": 3,
+          "society": 3
+        },
+        "top_categories": [
+          [
+            "crime",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Передал 22 миллиона рублей мошенникам в Челябинской области - 13 декабря 2026 | ",
+                "content": "1 hour ago - «На улице -20 °C». Пожар на подстанции оставил без электричества и тепла десятки домов в пригороде Челябинска",
+                "snippet": "1 hour ago - «На улице -20 °C». Пожар на подстанции оставил без электричества и тепла десятки домов в пригороде Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-13T12:26:23.697210",
+                "tags": [],
+                "source_url": "/go/v1/AZe8pnuXVaFGax6O2AFtGOuE2i7H4WdOVn0TzibtgHYWM7asWIw9czMh4bx-qVk6J5ma_CGAIlUOlqqS8PxcG6vR_q-dLjx2jmQ2BJ6KODkwjn9yI0oy0ZGEwLL9uypmS6WzooatnvjMm2rXkdU5K4IcZ6SdXxxcWoqJUHAwTonkcHySJXZI3WA7sa6juoB7ZmHxD2vBXzNPi7EVerAeLBsyNw4"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Второй за день пожар вспыхнул в Сербии: горит еще одна оборонная фабрика - 12 де",
+                "content": "1 day ago - В Сербии произошёл пожар на оборонной фабрике «Застава Терво».",
+                "snippet": "1 day ago - В Сербии произошёл пожар на оборонной фабрике «Застава Терво».",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-13T12:26:23.697258",
+                "tags": [],
+                "source_url": "/go/v1/AZe8pnuXVaFGax6O2AFtGOuE2i7H4WdOVn0Tzibth3-XDBBEOCv-1yWt8pNfDBrzHvn7ZNHbS3hUxZ-Voc9CxPiiUI4-UjxyJ73OFnTB5-by48LkUHtxbEnnbt22KghXRVryqGUHaKnCnpvf4vOQzHOQ4IPBI1ENs2cb08yzZbXtsxVMNQpjIPVgHZ3vprDMsNHs9zbvaSaytqKlziIdRbZwVgw"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+                "content": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+                "snippet": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-13T12:26:23.697277",
+                "tags": [],
+                "source_url": "/go/v1/AZe8pnuXVaFGax6O2AFtGOuE2i7H4WdOVn0TzibtiJf4UogrCDBZ2XOUsaFN4P8VHr9WOw5paWtDwoAXBgn_FDH_RRkC4PieU3VLt6xs8dU-6eAgiusjMpHSQ_sd_z4LnsvV0IQ2O3IR8kKjlbVw0TP5YRylGSUjNgXFaWHfCW9fe1rN_YmaOnRDkX6iqMWFQOEYsM8O5aavwJjxpE4_Cw"
+              }
+            ]
+          ],
+          [
+            "accidents",
+            [
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "ДТП под Челябинском: Opel с прицепом вылетел под фуру, пятеро погибли",
+                "content": "20 hours ago - На Западном обходе Челябинска Opel с прицепом вылетел на встречку и врезался в фуру Volvo.",
+                "snippet": "20 hours ago - На Западном обходе Челябинска Opel с прицепом вылетел на встречку и врезался в фуру Volvo.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-13T12:26:35.864038",
+                "tags": [],
+                "source_url": "/go/v1/AS5nBR0vLWN1ax6O2AGQ6xC8bzS694svX50-ipzlgDBFsvxHRpuFjwvezdNmX-A8t2sJY3ICB3RebC6UMO8TI7ixEnP0bGhYEpkz8MS4cS_vhL4E-UCT0XVsAsDyFcWXJw9LKjHPYkztA5JKc3NzsCWzLQJuLrFvXMH256ndvsHtmjWXn0aX4v7y8dcFHINoxQh5yTRDp1B7IIfvs7qm0lOrpEJViZl7bkQBp-vNWoOANvSDe13QrH9EJrUG"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "Пять человек погибли в ДТП с грузовиком на Западном обходе Челябинска | АиФ Челя",
+                "content": "1 day ago - 12.12.2026 14:24 · Парамон Зимоуказатель. Что можно и чего нельзя делать 12 декабря 2026 года · В Челябинске появилась на свет…",
+                "snippet": "1 day ago - 12.12.2026 14:24 · Парамон Зимоуказатель. Что можно и чего нельзя делать 12 декабря 2026 года · В Челябинске появилась на свет…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-13T12:26:35.864080",
+                "tags": [],
+                "source_url": "/go/v1/AS5nBR0vLWN1ax6O2AGQ6xC8bzS694svX50-ipzlgjh4-5gA2urucarp1NcFOvI4c4cIYwuRcP-Fu8ypYuI40rq914QRibt7iNQvHla7orLPJTbQNqC7xOHzOsx50lxctrYQiGGIBMPZCMnNhLc5UDwWUpq91mzzBVw92hBYJ0QiD82x1Z4TWhv--JQPMCecvZDENdn_v3lmRcVgZorD715oCKkxCs_PWtpnt7X7l92SeHyxrwWPMfXI6iKzEbIkfgfRXa3fL9WiDzc3RSfkl8UAiM-U6ATrMymqc_XLPREB"
+              },
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинской области пять человек погибли в ДТП - РИА Новости, 12.12.2026",
+                "content": "1 day ago - …Челябинска\", по предварительной информации, произошло столкновение легкового автомобиля Opel и грузового автомобиля Volvo.",
+                "snippet": "1 day ago - …Челябинска\", по предварительной информации, произошло столкновение легкового автомобиля Opel и грузового автомобиля Volvo.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-13T12:26:35.864097",
+                "tags": [],
+                "source_url": "/go/v1/AS5nBR0vLWN1ax6O2AGQ6xC8bzS694svX50-ipzlg7f2cLbTQaZA0M2AjD32EVArHUYFr_YiE8qtGELfZlzYvmTLWPb0HevtuZOjXkl2BoFAIaSWSq1Ol6q5TfcBXSxkNKEAfHIAyD2IHoiy4DyDvdXKZkFrU4HCqr3gdPt5CestB8QYy2Qn8UMdRroD8xnZl491C828WGT3QrFfzQU"
+              }
+            ]
+          ],
+          [
+            "government",
+            [
+              {
+                "id": 8,
+                "platform": "Городские события",
+                "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+                "content": "1 day ago - В администрации Челябинска объяснили, что это временное решение. «Вывели трубы над землей, теперь не подойти к офисам, которые находятся…",
+                "snippet": "1 day ago - В администрации Челябинска объяснили, что это временное решение. «Вывели трубы над землей, теперь не подойти к офисам, которые находятся…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:39.887295",
+                "tags": [],
+                "source_url": "/go/v1/AT1afGs8nolKax6O2AFBSIX1SmBm61R2no2EhyEPgO5fv7orAjDqdWpGtl6iSgkui_b-PCaj9NZFuQr_wcaQr2C-aH2d9ZxyVfZdpnPYUfTA_1R-luL1b-K_8f3RI4a7c7KgE4OZ8RwrQDy7kDRax6KpdIUJq1RVQV6e6-IYPxJhugHKJ88ie8OWAOnFLfldSjh5EZobThHA4wQKkbnMBQ"
+              },
+              {
+                "id": 9,
+                "platform": "Городские события",
+                "title": "Термальный комплекс откроют вместо школы бокса Сергея Ковалева в Челябинске - 12",
+                "content": "1 day ago - В марте 2017 года совет по улучшению инвестиционного климата при администрации Челябинска (мэром на тот момент был Евгений Тефтелев)…",
+                "snippet": "1 day ago - В марте 2017 года совет по улучшению инвестиционного климата при администрации Челябинска (мэром на тот момент был Евгений Тефтелев)…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:39.887341",
+                "tags": [],
+                "source_url": "/go/v1/AT1afGs8nolKax6O2AFBSIX1SmBm61R2no2EhyEPgl3oDkLeL_JFW9Q57HoIrWagbHtfoNO10BN8odxIAhAx3IuQWZ4z1QuUIVpXEiJSaQG_Pcxb2IKj9ygHiWoiwTuTOXYPc-7ma-cAF1sFuQRotwvAU8umrrYH5fUvr_2_yxpTcyCppzytz4TYQunXW0bA2483msd7q9UR-l8xeg9669TJDA"
+              },
+              {
+                "id": 10,
+                "platform": "Городские события",
+                "title": "Зеленый базар. На улицах Челябинска начали продавать новогодние елки — что почем",
+                "content": "4 hours ago - Напомним, 11 декабря администрация Челябинска опубликовала список адресов елочных базаров.",
+                "snippet": "4 hours ago - Напомним, 11 декабря администрация Челябинска опубликовала список адресов елочных базаров.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:39.887356",
+                "tags": [],
+                "source_url": "/go/v1/AT1afGs8nolKax6O2AFBSIX1SmBm61R2no2EhyEPhGUQnGKh9GhFax3v7WLgdoZQo3QeQ1irVxwS5cTVkC6y_YjwmwwbBDGu0NwaAGagEEkc-UzR--ernp9pwPcSY3NEk2LteCigJOzESyHI2-3zM0HXBB_sfZMRMsZxCrkxN9IQKmCwoD7jz-SoyKXJ_KwaI4UI9A41HcjQfeC4IfZcAA"
+              }
+            ]
+          ],
+          [
+            "infrastructure",
+            [
+              {
+                "id": 11,
+                "platform": "Городские события",
+                "title": "В Минстрое России посчитали, сколько километров челябинского метротрама вырыли в",
+                "content": "1 day ago - В Минстрое России сообщили о готовности двух километров тоннелей челябинского метротрама к 2026 году.",
+                "snippet": "1 day ago - В Минстрое России сообщили о готовности двух километров тоннелей челябинского метротрама к 2026 году.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:41.648302",
+                "tags": [],
+                "source_url": "/go/v1/AWdXr7aLAWp9ax6O2AEcqgojURqeBwhpQXsmxauqgNYC33KxS27jkYW8u2pUFfScv67iZKakwU7-a0SlvWtbrx_OjIYT9a7WKpE3MBeszgy7-7d6fIwZBn1X7AkIYJdCsQSRbBCFAX3LPl-K5nFmpFpFpeVjR1Y-tLy_nuagCCsDwYiwTeu2LrE6hDKqitjfyyZ-qQv-NXt7BIu_XEEnqdzFPg8"
+              },
+              {
+                "id": 12,
+                "platform": "Городские события",
+                "title": "Термальный комплекс откроют вместо школы бокса Сергея Ковалева в Челябинске - 12",
+                "content": "1 day ago - В Челябинске вместо школы бокса откроют термальный комплекс. Новый объект появится рядом с Центральным стадионом.",
+                "snippet": "1 day ago - В Челябинске вместо школы бокса откроют термальный комплекс. Новый объект появится рядом с Центральным стадионом.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:41.648363",
+                "tags": [],
+                "source_url": "/go/v1/AWdXr7aLAWp9ax6O2AEcqgojURqeBwhpQXsmxauqgfBapoOe2Irtv7wZJvzCKxJ87gYcNg0kWMZMb6WVga0CLsYtFY3-A_yXggkdmSSH-3j5CZvauqGbJLV_7xeU6jLBZyYNAQYJKk2RTo6P3P1W9kRn_AK2ztO53dnnol6BROr0G1GcLqxodThLRLLXBrVzozme4eon48SAWti4a-OrirNxAA"
+              },
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+                "content": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+                "snippet": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "infrastructure",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:41.648378",
+                "tags": [],
+                "source_url": "/go/v1/AWdXr7aLAWp9ax6O2AEcqgojURqeBwhpQXsmxauqgkvypV0DzI3Sf8Qw74-3Ub6RvfxWsVZrNhF2NIPOIljy8_sAnkwicAmMf5Evc9t6LXR6HKBZmHCROB1HGJ2pZX0RWzlYZTKcHWcfHuUiTwtzR1HCIrPjF7EG-KqBNtJExftftwhCrvDcLV9rHsu22mTKZ9r6nzW8mrj4FgZ6FOShCA"
+              }
+            ]
+          ],
+          [
+            "society",
+            [
+              {
+                "id": 14,
+                "platform": "Общество и жизнь",
+                "title": "Под Челябинском после столкновения с фурой погиб водитель Opel и его четыре пасс",
+                "content": "1 day ago - Три человека погибли в массовой аварии с грузовиком возле стадиона в Челябинской области",
+                "snippet": "1 day ago - Три человека погибли в массовой аварии с грузовиком возле стадиона в Челябинской области",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:52.241510",
+                "tags": [],
+                "source_url": "/go/v1/AfBgHnufzSV5ax6O2AHrJB-JZkcyKM9Ov33ZIy0igeSLbbhTGpK56EeCSJPJxGSuDZHd4-6svKwcAiv-Kenkw_Hv2aYptDOdppefIcU3fRvnSYSEKpYqAV-MlZ1gGNSs9it1cTU7pCkFZLeVw1yHqbiQ1RagH29QqpkijoIWvGjC9f7jP729tnlF3gSE7XLfHWRdVBJ6paq4lsY2w7voTJw6vws"
+              },
+              {
+                "id": 15,
+                "platform": "Общество и жизнь",
+                "title": "Передал 22 миллиона рублей мошенникам в Челябинской области - 13 декабря 2026 | ",
+                "content": "1 hour ago - Напомним, ранее жертвой мошенников стал студент из Челябинска, ответив на звонок от «ректора».",
+                "snippet": "1 hour ago - Напомним, ранее жертвой мошенников стал студент из Челябинска, ответив на звонок от «ректора».",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:52.241552",
+                "tags": [],
+                "source_url": "/go/v1/AfBgHnufzSV5ax6O2AHrJB-JZkcyKM9Ov33ZIy0igg2OnagAAjYqM5gSi0zaO9tCOyQFCLGQjqDsGpuLv8FvaXhsAPjZKXnz32cCR3Ntgc5A2FzVl49_FNrqhkuxC8v9MxYtbWHp0pQQ2_SfN361PKSVrF-iM5cOTIB76XS8nO7xaF7RSUzCfHBh1qhPKdECa6rNL6egQccsGCkLZZKT3kz4swk"
+              },
+              {
+                "id": 16,
+                "platform": "Общество и жизнь",
+                "title": "Когда покажут коллекцию Андрея Малахова в Челябинске - 12 декабря 2026 | 74.ру",
+                "content": "1 day ago - Когда покажут коллекцию Андрея Малахова в Челябинске - Культура - 12 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - Когда покажут коллекцию Андрея Малахова в Челябинске - Культура - 12 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "society",
+                "confidence": 7,
+                "discovered_at": "2026-12-13T12:26:52.241569",
+                "tags": [],
+                "source_url": "/go/v1/AfBgHnufzSV5ax6O2AHrJB-JZkcyKM9Ov33ZIy0ihI8pGRjgI9mHOkj05aeQOwWVjBl3tXzFjcxWSsTcTwYMdSjQdNR8HCWTbE68e3NcHDvq1e-3HGSx4FWGhKaQ2j7SxkDIPiVDkPTCQG4sozkSuK-e5n-C1bcvOE-UGr-F4BbTa1l8QP2qki6lc7yzMMrt91L9htSL0Cb135PU1gbXT-0P"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Передал 22 миллиона рублей мошенникам в Челябинской области - 13 декабря 2026 | ",
+      "content": "1 hour ago - «На улице -20 °C». Пожар на подстанции оставил без электричества и тепла десятки домов в пригороде Челябинска",
+      "snippet": "1 hour ago - «На улице -20 °C». Пожар на подстанции оставил без электричества и тепла десятки домов в пригороде Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:23.697210",
+      "tags": [],
+      "source_url": "/go/v1/AZe8pnuXVaFGax6O2AFtGOuE2i7H4WdOVn0TzibtgHYWM7asWIw9czMh4bx-qVk6J5ma_CGAIlUOlqqS8PxcG6vR_q-dLjx2jmQ2BJ6KODkwjn9yI0oy0ZGEwLL9uypmS6WzooatnvjMm2rXkdU5K4IcZ6SdXxxcWoqJUHAwTonkcHySJXZI3WA7sa6juoB7ZmHxD2vBXzNPi7EVerAeLBsyNw4"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Второй за день пожар вспыхнул в Сербии: горит еще одна оборонная фабрика - 12 де",
+      "content": "1 day ago - В Сербии произошёл пожар на оборонной фабрике «Застава Терво».",
+      "snippet": "1 day ago - В Сербии произошёл пожар на оборонной фабрике «Застава Терво».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:23.697258",
+      "tags": [],
+      "source_url": "/go/v1/AZe8pnuXVaFGax6O2AFtGOuE2i7H4WdOVn0Tzibth3-XDBBEOCv-1yWt8pNfDBrzHvn7ZNHbS3hUxZ-Voc9CxPiiUI4-UjxyJ73OFnTB5-by48LkUHtxbEnnbt22KghXRVryqGUHaKnCnpvf4vOQzHOQ4IPBI1ENs2cb08yzZbXtsxVMNQpjIPVgHZ3vprDMsNHs9zbvaSaytqKlziIdRbZwVgw"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+      "content": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+      "snippet": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:23.697277",
+      "tags": [],
+      "source_url": "/go/v1/AZe8pnuXVaFGax6O2AFtGOuE2i7H4WdOVn0TzibtiJf4UogrCDBZ2XOUsaFN4P8VHr9WOw5paWtDwoAXBgn_FDH_RRkC4PieU3VLt6xs8dU-6eAgiusjMpHSQ_sd_z4LnsvV0IQ2O3IR8kKjlbVw0TP5YRylGSUjNgXFaWHfCW9fe1rN_YmaOnRDkX6iqMWFQOEYsM8O5aavwJjxpE4_Cw"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Дома разрушены, есть риск повторных взрывов: что известно о трагедии под Белград",
+      "content": "1 day ago - Три человека погибли в массовой аварии с грузовиком возле стадиона в Челябинской области",
+      "snippet": "1 day ago - Три человека погибли в массовой аварии с грузовиком возле стадиона в Челябинской области",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:27.668404",
+      "tags": [],
+      "source_url": "/go/v1/ATkkZpinIHSqax6O2AHMCXdu2fXlZ3bScMkGFgS_gBRltpAvr5H0T_ZE2O9oreIpKB2UlBbceBFopKllprnsXb1pob0MsF4I1dp-RqK4xnaa9aUPioLtvJBEOZL3kl1L5DS5bCVqU9niClK7yw_03cINxzMMdKXBJ2PH_I2VPlEm18gkFerXWrg5ccEkVZLjKEiJ1siMKksrxMwanJGQL20Pygk"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "ДТП под Челябинском: Opel с прицепом вылетел под фуру, пятеро погибли",
+      "content": "20 hours ago - На Западном обходе Челябинска Opel с прицепом вылетел на встречку и врезался в фуру Volvo.",
+      "snippet": "20 hours ago - На Западном обходе Челябинска Opel с прицепом вылетел на встречку и врезался в фуру Volvo.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:35.864038",
+      "tags": [],
+      "source_url": "/go/v1/AS5nBR0vLWN1ax6O2AGQ6xC8bzS694svX50-ipzlgDBFsvxHRpuFjwvezdNmX-A8t2sJY3ICB3RebC6UMO8TI7ixEnP0bGhYEpkz8MS4cS_vhL4E-UCT0XVsAsDyFcWXJw9LKjHPYkztA5JKc3NzsCWzLQJuLrFvXMH256ndvsHtmjWXn0aX4v7y8dcFHINoxQh5yTRDp1B7IIfvs7qm0lOrpEJViZl7bkQBp-vNWoOANvSDe13QrH9EJrUG"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "Пять человек погибли в ДТП с грузовиком на Западном обходе Челябинска | АиФ Челя",
+      "content": "1 day ago - 12.12.2026 14:24 · Парамон Зимоуказатель. Что можно и чего нельзя делать 12 декабря 2026 года · В Челябинске появилась на свет…",
+      "snippet": "1 day ago - 12.12.2026 14:24 · Парамон Зимоуказатель. Что можно и чего нельзя делать 12 декабря 2026 года · В Челябинске появилась на свет…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:35.864080",
+      "tags": [],
+      "source_url": "/go/v1/AS5nBR0vLWN1ax6O2AGQ6xC8bzS694svX50-ipzlgjh4-5gA2urucarp1NcFOvI4c4cIYwuRcP-Fu8ypYuI40rq914QRibt7iNQvHla7orLPJTbQNqC7xOHzOsx50lxctrYQiGGIBMPZCMnNhLc5UDwWUpq91mzzBVw92hBYJ0QiD82x1Z4TWhv--JQPMCecvZDENdn_v3lmRcVgZorD715oCKkxCs_PWtpnt7X7l92SeHyxrwWPMfXI6iKzEbIkfgfRXa3fL9WiDzc3RSfkl8UAiM-U6ATrMymqc_XLPREB"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинской области пять человек погибли в ДТП - РИА Новости, 12.12.2026",
+      "content": "1 day ago - …Челябинска\", по предварительной информации, произошло столкновение легкового автомобиля Opel и грузового автомобиля Volvo.",
+      "snippet": "1 day ago - …Челябинска\", по предварительной информации, произошло столкновение легкового автомобиля Opel и грузового автомобиля Volvo.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-13T12:26:35.864097",
+      "tags": [],
+      "source_url": "/go/v1/AS5nBR0vLWN1ax6O2AGQ6xC8bzS694svX50-ipzlg7f2cLbTQaZA0M2AjD32EVArHUYFr_YiE8qtGELfZlzYvmTLWPb0HevtuZOjXkl2BoFAIaSWSq1Ol6q5TfcBXSxkNKEAfHIAyD2IHoiy4DyDvdXKZkFrU4HCqr3gdPt5CestB8QYy2Qn8UMdRroD8xnZl491C828WGT3QrFfzQU"
+    },
+    {
+      "id": 8,
+      "platform": "Городские события",
+      "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+      "content": "1 day ago - В администрации Челябинска объяснили, что это временное решение. «Вывели трубы над землей, теперь не подойти к офисам, которые находятся…",
+      "snippet": "1 day ago - В администрации Челябинска объяснили, что это временное решение. «Вывели трубы над землей, теперь не подойти к офисам, которые находятся…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:39.887295",
+      "tags": [],
+      "source_url": "/go/v1/AT1afGs8nolKax6O2AFBSIX1SmBm61R2no2EhyEPgO5fv7orAjDqdWpGtl6iSgkui_b-PCaj9NZFuQr_wcaQr2C-aH2d9ZxyVfZdpnPYUfTA_1R-luL1b-K_8f3RI4a7c7KgE4OZ8RwrQDy7kDRax6KpdIUJq1RVQV6e6-IYPxJhugHKJ88ie8OWAOnFLfldSjh5EZobThHA4wQKkbnMBQ"
+    },
+    {
+      "id": 9,
+      "platform": "Городские события",
+      "title": "Термальный комплекс откроют вместо школы бокса Сергея Ковалева в Челябинске - 12",
+      "content": "1 day ago - В марте 2017 года совет по улучшению инвестиционного климата при администрации Челябинска (мэром на тот момент был Евгений Тефтелев)…",
+      "snippet": "1 day ago - В марте 2017 года совет по улучшению инвестиционного климата при администрации Челябинска (мэром на тот момент был Евгений Тефтелев)…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:39.887341",
+      "tags": [],
+      "source_url": "/go/v1/AT1afGs8nolKax6O2AFBSIX1SmBm61R2no2EhyEPgl3oDkLeL_JFW9Q57HoIrWagbHtfoNO10BN8odxIAhAx3IuQWZ4z1QuUIVpXEiJSaQG_Pcxb2IKj9ygHiWoiwTuTOXYPc-7ma-cAF1sFuQRotwvAU8umrrYH5fUvr_2_yxpTcyCppzytz4TYQunXW0bA2483msd7q9UR-l8xeg9669TJDA"
+    },
+    {
+      "id": 10,
+      "platform": "Городские события",
+      "title": "Зеленый базар. На улицах Челябинска начали продавать новогодние елки — что почем",
+      "content": "4 hours ago - Напомним, 11 декабря администрация Челябинска опубликовала список адресов елочных базаров.",
+      "snippet": "4 hours ago - Напомним, 11 декабря администрация Челябинска опубликовала список адресов елочных базаров.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:39.887356",
+      "tags": [],
+      "source_url": "/go/v1/AT1afGs8nolKax6O2AFBSIX1SmBm61R2no2EhyEPhGUQnGKh9GhFax3v7WLgdoZQo3QeQ1irVxwS5cTVkC6y_YjwmwwbBDGu0NwaAGagEEkc-UzR--ernp9pwPcSY3NEk2LteCigJOzESyHI2-3zM0HXBB_sfZMRMsZxCrkxN9IQKmCwoD7jz-SoyKXJ_KwaI4UI9A41HcjQfeC4IfZcAA"
+    },
+    {
+      "id": 11,
+      "platform": "Городские события",
+      "title": "В Минстрое России посчитали, сколько километров челябинского метротрама вырыли в",
+      "content": "1 day ago - В Минстрое России сообщили о готовности двух километров тоннелей челябинского метротрама к 2026 году.",
+      "snippet": "1 day ago - В Минстрое России сообщили о готовности двух километров тоннелей челябинского метротрама к 2026 году.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:41.648302",
+      "tags": [],
+      "source_url": "/go/v1/AWdXr7aLAWp9ax6O2AEcqgojURqeBwhpQXsmxauqgNYC33KxS27jkYW8u2pUFfScv67iZKakwU7-a0SlvWtbrx_OjIYT9a7WKpE3MBeszgy7-7d6fIwZBn1X7AkIYJdCsQSRbBCFAX3LPl-K5nFmpFpFpeVjR1Y-tLy_nuagCCsDwYiwTeu2LrE6hDKqitjfyyZ-qQv-NXt7BIu_XEEnqdzFPg8"
+    },
+    {
+      "id": 12,
+      "platform": "Городские события",
+      "title": "Термальный комплекс откроют вместо школы бокса Сергея Ковалева в Челябинске - 12",
+      "content": "1 day ago - В Челябинске вместо школы бокса откроют термальный комплекс. Новый объект появится рядом с Центральным стадионом.",
+      "snippet": "1 day ago - В Челябинске вместо школы бокса откроют термальный комплекс. Новый объект появится рядом с Центральным стадионом.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:41.648363",
+      "tags": [],
+      "source_url": "/go/v1/AWdXr7aLAWp9ax6O2AEcqgojURqeBwhpQXsmxauqgfBapoOe2Irtv7wZJvzCKxJ87gYcNg0kWMZMb6WVga0CLsYtFY3-A_yXggkdmSSH-3j5CZvauqGbJLV_7xeU6jLBZyYNAQYJKk2RTo6P3P1W9kRn_AK2ztO53dnnol6BROr0G1GcLqxodThLRLLXBrVzozme4eon48SAWti4a-OrirNxAA"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "На Северо-Западе Челябинска теплотрассу вывели наружу вдоль домов - 12 декабря 2",
+      "content": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+      "snippet": "1 day ago - В Челябинске на улице Братьев Кашириных вывели теплотрассу наружу прямо вдоль домов, перегородив все подходы к офисным входам.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:41.648378",
+      "tags": [],
+      "source_url": "/go/v1/AWdXr7aLAWp9ax6O2AEcqgojURqeBwhpQXsmxauqgkvypV0DzI3Sf8Qw74-3Ub6RvfxWsVZrNhF2NIPOIljy8_sAnkwicAmMf5Evc9t6LXR6HKBZmHCROB1HGJ2pZX0RWzlYZTKcHWcfHuUiTwtzR1HCIrPjF7EG-KqBNtJExftftwhCrvDcLV9rHsu22mTKZ9r6nzW8mrj4FgZ6FOShCA"
+    },
+    {
+      "id": 14,
+      "platform": "Общество и жизнь",
+      "title": "Под Челябинском после столкновения с фурой погиб водитель Opel и его четыре пасс",
+      "content": "1 day ago - Три человека погибли в массовой аварии с грузовиком возле стадиона в Челябинской области",
+      "snippet": "1 day ago - Три человека погибли в массовой аварии с грузовиком возле стадиона в Челябинской области",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:52.241510",
+      "tags": [],
+      "source_url": "/go/v1/AfBgHnufzSV5ax6O2AHrJB-JZkcyKM9Ov33ZIy0igeSLbbhTGpK56EeCSJPJxGSuDZHd4-6svKwcAiv-Kenkw_Hv2aYptDOdppefIcU3fRvnSYSEKpYqAV-MlZ1gGNSs9it1cTU7pCkFZLeVw1yHqbiQ1RagH29QqpkijoIWvGjC9f7jP729tnlF3gSE7XLfHWRdVBJ6paq4lsY2w7voTJw6vws"
+    },
+    {
+      "id": 15,
+      "platform": "Общество и жизнь",
+      "title": "Передал 22 миллиона рублей мошенникам в Челябинской области - 13 декабря 2026 | ",
+      "content": "1 hour ago - Напомним, ранее жертвой мошенников стал студент из Челябинска, ответив на звонок от «ректора».",
+      "snippet": "1 hour ago - Напомним, ранее жертвой мошенников стал студент из Челябинска, ответив на звонок от «ректора».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:52.241552",
+      "tags": [],
+      "source_url": "/go/v1/AfBgHnufzSV5ax6O2AHrJB-JZkcyKM9Ov33ZIy0igg2OnagAAjYqM5gSi0zaO9tCOyQFCLGQjqDsGpuLv8FvaXhsAPjZKXnz32cCR3Ntgc5A2FzVl49_FNrqhkuxC8v9MxYtbWHp0pQQ2_SfN361PKSVrF-iM5cOTIB76XS8nO7xaF7RSUzCfHBh1qhPKdECa6rNL6egQccsGCkLZZKT3kz4swk"
+    },
+    {
+      "id": 16,
+      "platform": "Общество и жизнь",
+      "title": "Когда покажут коллекцию Андрея Малахова в Челябинске - 12 декабря 2026 | 74.ру",
+      "content": "1 day ago - Когда покажут коллекцию Андрея Малахова в Челябинске - Культура - 12 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Когда покажут коллекцию Андрея Малахова в Челябинске - Культура - 12 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "society",
+      "confidence": 7,
+      "discovered_at": "2026-12-13T12:26:52.241569",
+      "tags": [],
+      "source_url": "/go/v1/AfBgHnufzSV5ax6O2AHrJB-JZkcyKM9Ov33ZIy0ihI8pGRjgI9mHOkj05aeQOwWVjBl3tXzFjcxWSsTcTwYMdSjQdNR8HCWTbE68e3NcHDvq1e-3HGSx4FWGhKaQ2j7SxkDIPiVDkPTCQG4sozkSuK-e5n-C1bcvOE-UGr-F4BbTa1l8QP2qki6lc7yzMMrt91L9htSL0Cb135PU1gbXT-0P"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 27,
+    "insights_found": 16
+  },
+  "ended_at": "2026-12-13T12:26:57.640044"
+}
