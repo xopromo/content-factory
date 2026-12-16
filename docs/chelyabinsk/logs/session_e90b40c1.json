@@ -1,0 +1,1007 @@
+{
+  "session_id": "e90b40c1",
+  "started_at": "2026-12-16T05:42:50.397993",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-16T05:42:50.398013",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "e90b40c1",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:50.398051",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:50.398063",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:51.507975",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:51.508004",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:51.508021",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:51.508030",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:52.330422",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:52.330460",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "С водителя Haval, сбившего насмерть 18-летнего курьера в Челябинске, потребовали",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:52.330478",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Теперь официально: в Челябинске подписали документы о возвращении популярной мар",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:52.330488",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:53.854955",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:53.854992",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Москве эвакуировали 400 человек из гостиницы из-за сильного пожара - 16 декабр",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:53.855015",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Более 600 человек эвакуировали из школы в Санкт-Петербурге: в задании вспыхнул п",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:53.855025",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:54.617430",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "От верхних этажей почти ничего не осталось: в жилом доме в Свердловской области ",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:54.617453",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:54.617468",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Что за пробка на Меридиане - 15 декабря 2026 | 74.ру",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:42:54.617476",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:08.027396",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:18.871033",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "video_0 (1).mp4 — Видео от ЧП и ДТП | Регион 74 | Челябинск и ...",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:18.871060",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 13
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:18.871072",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:18.871082",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:19.925673",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:21.681012",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:21.681051",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:21.681073",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске открылась выставка Андрея Малахова - 15 декабря 2026 | 74.ру",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:21.681085",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:22.505770",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:22.505800",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:22.505818",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Убрали киоски в подземном переходе на Теплотехе в Челябинске - 15 декабря 2026 |",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:22.505827",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:24.241228",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Что делают на стройке метротрама на улице Калинина в Челябинске - 16 декабря 202",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:24.241261",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Теперь официально: в Челябинске подписали документы о возвращении популярной мар",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:24.241277",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Убрали киоски в подземном переходе на Теплотехе в Челябинске - 15 декабря 2026 |",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:24.241287",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:47.167928",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 9
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:47.167971",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:47.167982",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:48.627000",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:52.667933",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:54.219569",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:55.764430",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-16T05:43:55.764461",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-16T05:43:55.764489",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 22,
+        "insights_by_platform": {
+          "ЧП и происшествия": 13,
+          "Городские события": 9
+        },
+        "insights_by_category": {
+          "incidents": 3,
+          "accidents": 4,
+          "crime": 3,
+          "emergency": 3,
+          "highlights": 3,
+          "government": 3,
+          "infrastructure": 3
+        },
+        "top_categories": [
+          [
+            "accidents",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+                "content": "1 day ago - За рулем фуры был 51-летний мужчина, а легковушки — водитель 45 лет. В обеих авариях никто не пострадал.",
+                "snippet": "1 day ago - За рулем фуры был 51-летний мужчина, а легковушки — водитель 45 лет. В обеих авариях никто не пострадал.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:52.330406",
+                "tags": [],
+                "source_url": "/go/v1/Ab0len2c0MKnayIkqAHu3RyUUSDeHny9F91jHFOKgHsAL6hivsjwwqttys317W--SLWxz7j1GxBeZJRYn2P6Ape0AaVIISwyKRXlp36vxmG_l_qT9RBe-Buh_2-F8ir9h8Y1-Mmg6FsZEP0fBOF1OQUf1JwW8Y_VGYSyVtbpXn3877Kod4SrFnJH9OKJNsUJG22MMVHWf9bdX72xrahCt6FfDAo"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "С водителя Haval, сбившего насмерть 18-летнего курьера в Челябинске, потребовали",
+                "content": "20 hours ago - Уголовное дело о смертельном ДТП уже передали для рассмотрения в суд Ленинского района Челябинска, водителя обвиняют в нарушении ПДД…",
+                "snippet": "20 hours ago - Уголовное дело о смертельном ДТП уже передали для рассмотрения в суд Ленинского района Челябинска, водителя обвиняют в нарушении ПДД…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:52.330454",
+                "tags": [],
+                "source_url": "/go/v1/Ab0len2c0MKnayIkqAHu3RyUUSDeHny9F91jHFOKgiK1ETJMtgOrcLop6OefcdUk3uksebK2BraVNUKoRep0YxGTgB5gZ1uSGgonz3BqKZqAkhCpF3EufqSdQZMB_aDP7-acHjmzp2JxVSaXabLfm7M4crr08LQRQQJSlcXvN36OmBq66TDOlN65Rc6aMD73EmhPLg3q9QeeNx-5DfJaPlwKVQ8"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "Теперь официально: в Челябинске подписали документы о возвращении популярной мар",
+                "content": "18 hours ago - Популярная маршрутка № 92, которую отменили в ноябре, вернется на улицы Челябинска, но уже на регулируемый тариф.",
+                "snippet": "18 hours ago - Популярная маршрутка № 92, которую отменили в ноябре, вернется на улицы Челябинска, но уже на регулируемый тариф.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:52.330472",
+                "tags": [],
+                "source_url": "/go/v1/Ab0len2c0MKnayIkqAHu3RyUUSDeHny9F91jHFOKhK7jNFUB6Nqa3QSmpDre292xf14IW66qIGUn2pCkZRiO5za2rMT9r0zJJCstlNQmHxHMwwdxiKkHmxTyFgMd6HnT5PiF47DR7QNvnApxHIWbJOZUOtwgf7dyEpzG4IGgzLlIe6jRFpl3sr2kAPYs5RdnBuwm7TITAyLgbxD-8Dh0zf9d9Ak"
+              },
+              {
+                "id": 13,
+                "platform": "ЧП и происшествия",
+                "title": "video_0 (1).mp4 — Видео от ЧП и ДТП | Регион 74 | Челябинск и ...",
+                "content": "К сожалению, вы не прикрепили текст самой статьи (в сообщении указано только «Загружается...»). \n\nПожалуйста, отправьте текст статьи или скопируйте его содержимое в ответное сообщение, и я с радостью подготовлю для вас четкое и полезное саммари без воды в формате 3-5 предложений.",
+                "snippet": "1 day ago · Смотрите онлайн video_0 (1).mp4 44 с. Видео от 15 декабря 2026 в хорошем качестве, без регистрации в бесплатном видеокаталоге ВКонтакте! 411 — просмотрели. 1 — оценили.",
+                "summary": "К сожалению, вы не прикрепили текст самой статьи (в сообщении указано только «Загружается...»). \n\nПожалуйста, отправьте текст статьи или скопируйте его содержимое в ответное сообщение, и я с радостью подготовлю для вас четкое и полезное саммари без воды в формате 3-5 предложений.",
+                "source_published_at": "2025-09-22",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:43:18.871017",
+                "tags": [],
+                "source_url": "https://vkvideo.ru/video-212257544_456248045"
+              }
+            ]
+          ],
+          [
+            "incidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+                "content": "1 day ago - Заслуженный артист Валерий Ярушин отменил концерт в Челябинске, запланированный на 3 февраля.",
+                "snippet": "1 day ago - Заслуженный артист Валерий Ярушин отменил концерт в Челябинске, запланированный на 3 февраля.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:51.507961",
+                "tags": [],
+                "source_url": "/go/v1/AbEe2M8xTfrLayIkqAH7nHxCYspxJ7pWE2tmgrm4htsQX9Ebe3WZvjf6VFJZ6sBlzvMvgkzk4WLTvhPeNMqi_sfN3HDaqHklDmy6ey7kAxi82j271LBZaWw7IVA3M9noReHZD5ag-sAgHsKU5V6tFcCBJfDV-_a0uNUPz6x5xnrciPyI_ARPdicb0RtcGnIpdeyLogWPepyYp6pNFIJVONrIckJoH44A"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+                "content": "1 day ago - Голосование за лучшие компании Челябинска в Народной премии 74.RU завершается: остался один день - Город - 15 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - Голосование за лучшие компании Челябинска в Народной премии 74.RU завершается: остался один день - Город - 15 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:51.507997",
+                "tags": [],
+                "source_url": "/go/v1/AbEe2M8xTfrLayIkqAH7nHxCYspxJ7pWE2tmgrm4h-GVaKyNL7qCFLzrQ0KmgILCEmtLYXpniUAKfq8uETiiiML-tjvi7ksCPiPaDzT4aM7TDiPXS7-VYvmw9TFfEZf4of5b2-Y0AkEN3wvgQPeaX2ZqroJTHsi8jNceCLaV_xMnxNH1rKL0pntM2jIMJy07m1fh2R0n8pZeNYHv3LwNCA"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+                "content": "1 day ago - Пробку на Меридиане вызвали две аварии - Происшествия - 15 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - Пробку на Меридиане вызвали две аварии - Происшествия - 15 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:51.508017",
+                "tags": [],
+                "source_url": "/go/v1/AbEe2M8xTfrLayIkqAH7nHxCYspxJ7pWE2tmgrm4iJCzgi-_0gV03K2fXQDxtZhPsA7BFiIwO0iIq4gRiZSNUhV0hrafIwALnWKPhJLc4snW4SAfkvojZz8BCRl96P1mLN1pVZIAIHzo0kL5uQ9l5ei3e9xhNRMuHiDcUXaeXBqvzx6VPXskJmIC2fx9fN-NtmPOZqfGRToXv2663lCHjj-D4Ao"
+              }
+            ]
+          ],
+          [
+            "crime",
+            [
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+                "content": "10 minutes ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+                "snippet": "10 minutes ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:53.854939",
+                "tags": [],
+                "source_url": "/go/v1/Af7gXeUCA2d7ayIkqAHsZsOBw6cXelXqFMdRyDRNgLjGURiIP8IOfe22U5YShDuZSPFrCa9_kvH827ohrgHqbmFhHRJA1kIn7XXrzUZUgatAzSkrImqbqRV_Pf6WMg0UhIzFdmoRyYk9ENDMr7xxsZw8tcsKSur3kxmm-wP6Vea8BOW7hL_swoRidR5h7hOP74tyKXHwgqIL6jYaDXXpRFdcAQ"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "В Москве эвакуировали 400 человек из гостиницы из-за сильного пожара - 16 декабр",
+                "content": "9 hours ago - Пожар произошел на територии в гостиници «Севастополь» в Москве. Из здания эвакуировали 400 человек. Подробности трагедии.",
+                "snippet": "9 hours ago - Пожар произошел на територии в гостиници «Севастополь» в Москве. Из здания эвакуировали 400 человек. Подробности трагедии.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:53.854983",
+                "tags": [],
+                "source_url": "/go/v1/Af7gXeUCA2d7ayIkqAHsZsOBw6cXelXqFMdRyDRNglMrQqUFO0Re1-Ut8XsuoqqmR7Gpm2EFmjnj8LANQTdqjSUFuvfWEdZfn88_nyRiSmHdZYwlClyo0-bz8awHy_GcqstI3SXsvSybvviGo6mYYp1EJtn9XqB2GZCldJBzaYhh0WLQJfkFa5jGKqtRdhuFyu-k-dBMZgyPgIwJ3kZMzKSBcQg"
+              },
+              {
+                "id": 9,
+                "platform": "ЧП и происшествия",
+                "title": "Более 600 человек эвакуировали из школы в Санкт-Петербурге: в задании вспыхнул п",
+                "content": "1 day ago - В школе № 149 Санкт-Петербурга произошел пожар, эвакуировали более 600 человек. Подробности происшествия — в материале.",
+                "snippet": "1 day ago - В школе № 149 Санкт-Петербурга произошел пожар, эвакуировали более 600 человек. Подробности происшествия — в материале.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:53.855007",
+                "tags": [],
+                "source_url": "/go/v1/Af7gXeUCA2d7ayIkqAHsZsOBw6cXelXqFMdRyDRNhPOmGy2AKSDootFtkQmYvZcTK6tSULK3mGlhrvIRYRSD3fEMsu_wFDvHScCGKWaSQ_xnpM3XlfcG_GIi4i0aMfKYw74iefzGYwGNZEHmyqH_wPCsv4fDhynaikVGn2wDh5v8G1JyEpUyU0xbtCR-E5U1f9OoCw1gMQUZeME55jT_NgcRzg0"
+              }
+            ]
+          ],
+          [
+            "emergency",
+            [
+              {
+                "id": 10,
+                "platform": "ЧП и происшествия",
+                "title": "От верхних этажей почти ничего не осталось: в жилом доме в Свердловской области ",
+                "content": "1 day ago - «Изъяты ножи, кастеты, электрошокеры»: полиция и Росгвардия массово проверили подростков в Челябинской области",
+                "snippet": "1 day ago - «Изъяты ножи, кастеты, электрошокеры»: полиция и Росгвардия массово проверили подростков в Челябинской области",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:54.617420",
+                "tags": [],
+                "source_url": "/go/v1/AR0KeIruWg0rayIkqAH4M9kF4vjuISetRfFp7FubgGoegtWBiISKn2zdcKMy_s4IzLg8kyugQKOc2cQUKPeI_rKGRhjWGQ2o4S5CKsA8oEqw2btb5q_EIy2KRX0b_2dxTs7cjAJNIFdzehseZjGfL8Fpu1-B9FMUgnbws1um6_X97LsqJFug0aMT_LknfLm6PKTpkXXnw3rqKisQy0Cpd5OYDQI"
+              },
+              {
+                "id": 11,
+                "platform": "ЧП и происшествия",
+                "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+                "content": "1 day ago - На дороге столкнулись сразу несколько машин",
+                "snippet": "1 day ago - На дороге столкнулись сразу несколько машин",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:54.617449",
+                "tags": [],
+                "source_url": "/go/v1/AR0KeIruWg0rayIkqAH4M9kF4vjuISetRfFp7FubgfltT9LJurcdF0-wkDSEkeIcl7rXy6UeH5jqgEpf_7k7kXQpDaD7V0QebqngEL7XmLBzTIHcUi-u7nh_D2VdFIbusm18RHwyF4lsIY2j1Fzs_LCAZVsRx4i5zZKraCvVRlrUGmsNGOP5JLlZa3LohuCF5ardCz40w_C6TsfC84u24hKePQU"
+              },
+              {
+                "id": 12,
+                "platform": "ЧП и происшествия",
+                "title": "Что за пробка на Меридиане - 15 декабря 2026 | 74.ру",
+                "content": "1 day ago - Меридиан встал в адскую пробку на Меридиане в Челябинске - Происшествия - 15 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - Меридиан встал в адскую пробку на Меридиане в Челябинске - Происшествия - 15 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-16T05:42:54.617463",
+                "tags": [],
+                "source_url": "/go/v1/AR0KeIruWg0rayIkqAH4M9kF4vjuISetRfFp7FubgjWHlbu3IOKyJDMG4WYss7TZxu3SVXZ3zGmiO9qCAz9FzrIE_vVTnG4SqJZGvbaUjMLlcRlfkMjXeHYrT67y5TpYeVTp1-FPWL-MNAJBs8C2xhVqzwF4agbzXirOQKhrTtlLviWL2AGIlPyCT6haujSPukDGQAuWpOhDJf-NuU0lTOMm4QM"
+              }
+            ]
+          ],
+          [
+            "highlights",
+            [
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+                "content": "1 day ago - Всё о ситуации с бензином в Челябинске",
+                "snippet": "1 day ago - Всё о ситуации с бензином в Челябинске",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-16T05:43:21.680992",
+                "tags": [],
+                "source_url": "/go/v1/AevZaVwGUcDRayIk5AEWvbqZF58AWGcwRnnlCZqXgJyeMkPQcD97UoiSH9NsL06twDJ4VAVAkqYH6N7XVwiQnRHtesHddf63nzi3Z8YCCCcpIqDdqVVZQt-emidLTNKfLCQ3ZQoYSifChkkYiAueB6SwwHkYINkgLhjX0ztrQl2ZXm_KVoMAaZnmfd6Ro61TD4ym73hYxd85yAA_34wBCg"
+              },
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+                "content": "1 day ago - В Челябинске отменили концерт Валерия Ярушина, запланированный на 3 февраля. Выступление переносили дважды.",
+                "snippet": "1 day ago - В Челябинске отменили концерт Валерия Ярушина, запланированный на 3 февраля. Выступление переносили дважды.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-16T05:43:21.681043",
+                "tags": [],
+                "source_url": "/go/v1/AevZaVwGUcDRayIk5AEWvbqZF58AWGcwRnnlCZqXgTvIc17LnG8gvouumy-CYv1VMrh8TzXLZl4HOEEpnpkYcQ6QNOOEsAZXenmDevK7sHKaGGbSP5hui7LWY3s3yfmrxxPDTDsAIZxFUgEEGYY7eNZeqvvPbdRy5eGIUVnaB8DLVakxG5R4vx2XZqgS-QmttF-3e25IqLnofAVx8ZdntOfk8wmQ6dMI"
+              },
+              {
+                "id": 16,
+                "platform": "Городские события",
+                "title": "В Челябинске открылась выставка Андрея Малахова - 15 декабря 2026 | 74.ру",
+                "content": "14 hours ago - В Челябинске открылась выставка Андрея Малахова «Так не бывает, бывает не так» - Культура - 15 декабря 2026 | 74.ру",
+                "snippet": "14 hours ago - В Челябинске открылась выставка Андрея Малахова «Так не бывает, бывает не так» - Культура - 15 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-16T05:43:21.681066",
+                "tags": [],
+                "source_url": "/go/v1/AevZaVwGUcDRayIk5AEWvbqZF58AWGcwRnnlCZqXg-Tm__aEm861QpnnuT9zPJN9qOTHqHyLi53yiXY3tTXBfLImke6Tzu4hYVrTKEJgO4wS5yU8ILFieDrfVP2WMRrN3XepDj2piy3gpDa0IxJ_WCAybediMPn9eXaeS0Cmys1K9meaMA8o06XVnnVxPWpURlbPM5pMt6cUT6fJBvE1V9gL"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+      "content": "1 day ago - Заслуженный артист Валерий Ярушин отменил концерт в Челябинске, запланированный на 3 февраля.",
+      "snippet": "1 day ago - Заслуженный артист Валерий Ярушин отменил концерт в Челябинске, запланированный на 3 февраля.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:51.507961",
+      "tags": [],
+      "source_url": "/go/v1/AbEe2M8xTfrLayIkqAH7nHxCYspxJ7pWE2tmgrm4htsQX9Ebe3WZvjf6VFJZ6sBlzvMvgkzk4WLTvhPeNMqi_sfN3HDaqHklDmy6ey7kAxi82j271LBZaWw7IVA3M9noReHZD5ag-sAgHsKU5V6tFcCBJfDV-_a0uNUPz6x5xnrciPyI_ARPdicb0RtcGnIpdeyLogWPepyYp6pNFIJVONrIckJoH44A"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+      "content": "1 day ago - Голосование за лучшие компании Челябинска в Народной премии 74.RU завершается: остался один день - Город - 15 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Голосование за лучшие компании Челябинска в Народной премии 74.RU завершается: остался один день - Город - 15 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:51.507997",
+      "tags": [],
+      "source_url": "/go/v1/AbEe2M8xTfrLayIkqAH7nHxCYspxJ7pWE2tmgrm4h-GVaKyNL7qCFLzrQ0KmgILCEmtLYXpniUAKfq8uETiiiML-tjvi7ksCPiPaDzT4aM7TDiPXS7-VYvmw9TFfEZf4of5b2-Y0AkEN3wvgQPeaX2ZqroJTHsi8jNceCLaV_xMnxNH1rKL0pntM2jIMJy07m1fh2R0n8pZeNYHv3LwNCA"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+      "content": "1 day ago - Пробку на Меридиане вызвали две аварии - Происшествия - 15 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Пробку на Меридиане вызвали две аварии - Происшествия - 15 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:51.508017",
+      "tags": [],
+      "source_url": "/go/v1/AbEe2M8xTfrLayIkqAH7nHxCYspxJ7pWE2tmgrm4iJCzgi-_0gV03K2fXQDxtZhPsA7BFiIwO0iIq4gRiZSNUhV0hrafIwALnWKPhJLc4snW4SAfkvojZz8BCRl96P1mLN1pVZIAIHzo0kL5uQ9l5ei3e9xhNRMuHiDcUXaeXBqvzx6VPXskJmIC2fx9fN-NtmPOZqfGRToXv2663lCHjj-D4Ao"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+      "content": "1 day ago - За рулем фуры был 51-летний мужчина, а легковушки — водитель 45 лет. В обеих авариях никто не пострадал.",
+      "snippet": "1 day ago - За рулем фуры был 51-летний мужчина, а легковушки — водитель 45 лет. В обеих авариях никто не пострадал.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:52.330406",
+      "tags": [],
+      "source_url": "/go/v1/Ab0len2c0MKnayIkqAHu3RyUUSDeHny9F91jHFOKgHsAL6hivsjwwqttys317W--SLWxz7j1GxBeZJRYn2P6Ape0AaVIISwyKRXlp36vxmG_l_qT9RBe-Buh_2-F8ir9h8Y1-Mmg6FsZEP0fBOF1OQUf1JwW8Y_VGYSyVtbpXn3877Kod4SrFnJH9OKJNsUJG22MMVHWf9bdX72xrahCt6FfDAo"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "С водителя Haval, сбившего насмерть 18-летнего курьера в Челябинске, потребовали",
+      "content": "20 hours ago - Уголовное дело о смертельном ДТП уже передали для рассмотрения в суд Ленинского района Челябинска, водителя обвиняют в нарушении ПДД…",
+      "snippet": "20 hours ago - Уголовное дело о смертельном ДТП уже передали для рассмотрения в суд Ленинского района Челябинска, водителя обвиняют в нарушении ПДД…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:52.330454",
+      "tags": [],
+      "source_url": "/go/v1/Ab0len2c0MKnayIkqAHu3RyUUSDeHny9F91jHFOKgiK1ETJMtgOrcLop6OefcdUk3uksebK2BraVNUKoRep0YxGTgB5gZ1uSGgonz3BqKZqAkhCpF3EufqSdQZMB_aDP7-acHjmzp2JxVSaXabLfm7M4crr08LQRQQJSlcXvN36OmBq66TDOlN65Rc6aMD73EmhPLg3q9QeeNx-5DfJaPlwKVQ8"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "Теперь официально: в Челябинске подписали документы о возвращении популярной мар",
+      "content": "18 hours ago - Популярная маршрутка № 92, которую отменили в ноябре, вернется на улицы Челябинска, но уже на регулируемый тариф.",
+      "snippet": "18 hours ago - Популярная маршрутка № 92, которую отменили в ноябре, вернется на улицы Челябинска, но уже на регулируемый тариф.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:52.330472",
+      "tags": [],
+      "source_url": "/go/v1/Ab0len2c0MKnayIkqAHu3RyUUSDeHny9F91jHFOKhK7jNFUB6Nqa3QSmpDre292xf14IW66qIGUn2pCkZRiO5za2rMT9r0zJJCstlNQmHxHMwwdxiKkHmxTyFgMd6HnT5PiF47DR7QNvnApxHIWbJOZUOtwgf7dyEpzG4IGgzLlIe6jRFpl3sr2kAPYs5RdnBuwm7TITAyLgbxD-8Dh0zf9d9Ak"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+      "content": "10 minutes ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+      "snippet": "10 minutes ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:53.854939",
+      "tags": [],
+      "source_url": "/go/v1/Af7gXeUCA2d7ayIkqAHsZsOBw6cXelXqFMdRyDRNgLjGURiIP8IOfe22U5YShDuZSPFrCa9_kvH827ohrgHqbmFhHRJA1kIn7XXrzUZUgatAzSkrImqbqRV_Pf6WMg0UhIzFdmoRyYk9ENDMr7xxsZw8tcsKSur3kxmm-wP6Vea8BOW7hL_swoRidR5h7hOP74tyKXHwgqIL6jYaDXXpRFdcAQ"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "В Москве эвакуировали 400 человек из гостиницы из-за сильного пожара - 16 декабр",
+      "content": "9 hours ago - Пожар произошел на територии в гостиници «Севастополь» в Москве. Из здания эвакуировали 400 человек. Подробности трагедии.",
+      "snippet": "9 hours ago - Пожар произошел на територии в гостиници «Севастополь» в Москве. Из здания эвакуировали 400 человек. Подробности трагедии.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:53.854983",
+      "tags": [],
+      "source_url": "/go/v1/Af7gXeUCA2d7ayIkqAHsZsOBw6cXelXqFMdRyDRNglMrQqUFO0Re1-Ut8XsuoqqmR7Gpm2EFmjnj8LANQTdqjSUFuvfWEdZfn88_nyRiSmHdZYwlClyo0-bz8awHy_GcqstI3SXsvSybvviGo6mYYp1EJtn9XqB2GZCldJBzaYhh0WLQJfkFa5jGKqtRdhuFyu-k-dBMZgyPgIwJ3kZMzKSBcQg"
+    },
+    {
+      "id": 9,
+      "platform": "ЧП и происшествия",
+      "title": "Более 600 человек эвакуировали из школы в Санкт-Петербурге: в задании вспыхнул п",
+      "content": "1 day ago - В школе № 149 Санкт-Петербурга произошел пожар, эвакуировали более 600 человек. Подробности происшествия — в материале.",
+      "snippet": "1 day ago - В школе № 149 Санкт-Петербурга произошел пожар, эвакуировали более 600 человек. Подробности происшествия — в материале.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:53.855007",
+      "tags": [],
+      "source_url": "/go/v1/Af7gXeUCA2d7ayIkqAHsZsOBw6cXelXqFMdRyDRNhPOmGy2AKSDootFtkQmYvZcTK6tSULK3mGlhrvIRYRSD3fEMsu_wFDvHScCGKWaSQ_xnpM3XlfcG_GIi4i0aMfKYw74iefzGYwGNZEHmyqH_wPCsv4fDhynaikVGn2wDh5v8G1JyEpUyU0xbtCR-E5U1f9OoCw1gMQUZeME55jT_NgcRzg0"
+    },
+    {
+      "id": 10,
+      "platform": "ЧП и происшествия",
+      "title": "От верхних этажей почти ничего не осталось: в жилом доме в Свердловской области ",
+      "content": "1 day ago - «Изъяты ножи, кастеты, электрошокеры»: полиция и Росгвардия массово проверили подростков в Челябинской области",
+      "snippet": "1 day ago - «Изъяты ножи, кастеты, электрошокеры»: полиция и Росгвардия массово проверили подростков в Челябинской области",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:54.617420",
+      "tags": [],
+      "source_url": "/go/v1/AR0KeIruWg0rayIkqAH4M9kF4vjuISetRfFp7FubgGoegtWBiISKn2zdcKMy_s4IzLg8kyugQKOc2cQUKPeI_rKGRhjWGQ2o4S5CKsA8oEqw2btb5q_EIy2KRX0b_2dxTs7cjAJNIFdzehseZjGfL8Fpu1-B9FMUgnbws1um6_X97LsqJFug0aMT_LknfLm6PKTpkXXnw3rqKisQy0Cpd5OYDQI"
+    },
+    {
+      "id": 11,
+      "platform": "ЧП и происшествия",
+      "title": "Авария на Меридиане заблокировала выезд из Ленинского района в Челябинске - 15 д",
+      "content": "1 day ago - На дороге столкнулись сразу несколько машин",
+      "snippet": "1 day ago - На дороге столкнулись сразу несколько машин",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:54.617449",
+      "tags": [],
+      "source_url": "/go/v1/AR0KeIruWg0rayIkqAH4M9kF4vjuISetRfFp7FubgfltT9LJurcdF0-wkDSEkeIcl7rXy6UeH5jqgEpf_7k7kXQpDaD7V0QebqngEL7XmLBzTIHcUi-u7nh_D2VdFIbusm18RHwyF4lsIY2j1Fzs_LCAZVsRx4i5zZKraCvVRlrUGmsNGOP5JLlZa3LohuCF5ardCz40w_C6TsfC84u24hKePQU"
+    },
+    {
+      "id": 12,
+      "platform": "ЧП и происшествия",
+      "title": "Что за пробка на Меридиане - 15 декабря 2026 | 74.ру",
+      "content": "1 day ago - Меридиан встал в адскую пробку на Меридиане в Челябинске - Происшествия - 15 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Меридиан встал в адскую пробку на Меридиане в Челябинске - Происшествия - 15 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:42:54.617463",
+      "tags": [],
+      "source_url": "/go/v1/AR0KeIruWg0rayIkqAH4M9kF4vjuISetRfFp7FubgjWHlbu3IOKyJDMG4WYss7TZxu3SVXZ3zGmiO9qCAz9FzrIE_vVTnG4SqJZGvbaUjMLlcRlfkMjXeHYrT67y5TpYeVTp1-FPWL-MNAJBs8C2xhVqzwF4agbzXirOQKhrTtlLviWL2AGIlPyCT6haujSPukDGQAuWpOhDJf-NuU0lTOMm4QM"
+    },
+    {
+      "id": 13,
+      "platform": "ЧП и происшествия",
+      "title": "video_0 (1).mp4 — Видео от ЧП и ДТП | Регион 74 | Челябинск и ...",
+      "content": "К сожалению, вы не прикрепили текст самой статьи (в сообщении указано только «Загружается...»). \n\nПожалуйста, отправьте текст статьи или скопируйте его содержимое в ответное сообщение, и я с радостью подготовлю для вас четкое и полезное саммари без воды в формате 3-5 предложений.",
+      "snippet": "1 day ago · Смотрите онлайн video_0 (1).mp4 44 с. Видео от 15 декабря 2026 в хорошем качестве, без регистрации в бесплатном видеокаталоге ВКонтакте! 411 — просмотрели. 1 — оценили.",
+      "summary": "К сожалению, вы не прикрепили текст самой статьи (в сообщении указано только «Загружается...»). \n\nПожалуйста, отправьте текст статьи или скопируйте его содержимое в ответное сообщение, и я с радостью подготовлю для вас четкое и полезное саммари без воды в формате 3-5 предложений.",
+      "source_published_at": "2025-09-22",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-16T05:43:18.871017",
+      "tags": [],
+      "source_url": "https://vkvideo.ru/video-212257544_456248045"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+      "content": "1 day ago - Всё о ситуации с бензином в Челябинске",
+      "snippet": "1 day ago - Всё о ситуации с бензином в Челябинске",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:21.680992",
+      "tags": [],
+      "source_url": "/go/v1/AevZaVwGUcDRayIk5AEWvbqZF58AWGcwRnnlCZqXgJyeMkPQcD97UoiSH9NsL06twDJ4VAVAkqYH6N7XVwiQnRHtesHddf63nzi3Z8YCCCcpIqDdqVVZQt-emidLTNKfLCQ3ZQoYSifChkkYiAueB6SwwHkYINkgLhjX0ztrQl2ZXm_KVoMAaZnmfd6Ro61TD4ym73hYxd85yAA_34wBCg"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+      "content": "1 day ago - В Челябинске отменили концерт Валерия Ярушина, запланированный на 3 февраля. Выступление переносили дважды.",
+      "snippet": "1 day ago - В Челябинске отменили концерт Валерия Ярушина, запланированный на 3 февраля. Выступление переносили дважды.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:21.681043",
+      "tags": [],
+      "source_url": "/go/v1/AevZaVwGUcDRayIk5AEWvbqZF58AWGcwRnnlCZqXgTvIc17LnG8gvouumy-CYv1VMrh8TzXLZl4HOEEpnpkYcQ6QNOOEsAZXenmDevK7sHKaGGbSP5hui7LWY3s3yfmrxxPDTDsAIZxFUgEEGYY7eNZeqvvPbdRy5eGIUVnaB8DLVakxG5R4vx2XZqgS-QmttF-3e25IqLnofAVx8ZdntOfk8wmQ6dMI"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "В Челябинске открылась выставка Андрея Малахова - 15 декабря 2026 | 74.ру",
+      "content": "14 hours ago - В Челябинске открылась выставка Андрея Малахова «Так не бывает, бывает не так» - Культура - 15 декабря 2026 | 74.ру",
+      "snippet": "14 hours ago - В Челябинске открылась выставка Андрея Малахова «Так не бывает, бывает не так» - Культура - 15 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:21.681066",
+      "tags": [],
+      "source_url": "/go/v1/AevZaVwGUcDRayIk5AEWvbqZF58AWGcwRnnlCZqXg-Tm__aEm861QpnnuT9zPJN9qOTHqHyLi53yiXY3tTXBfLImke6Tzu4hYVrTKEJgO4wS5yU8ILFieDrfVP2WMRrN3XepDj2piy3gpDa0IxJ_WCAybediMPn9eXaeS0Cmys1K9meaMA8o06XVnnVxPWpURlbPM5pMt6cUT6fJBvE1V9gL"
+    },
+    {
+      "id": 17,
+      "platform": "Городские события",
+      "title": "Кто заслужил новогодний подарок? До завершения голосования за лучшие компании Че",
+      "content": "1 day ago - Голосование за лучшие компании Челябинска в Народной премии 74.RU завершается: остался один день - Город - 15 декабря 2026…",
+      "snippet": "1 day ago - Голосование за лучшие компании Челябинска в Народной премии 74.RU завершается: остался один день - Город - 15 декабря 2026…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:22.505755",
+      "tags": [],
+      "source_url": "/go/v1/AW0DVnMBjlycayIk5AEEzwezPQ75tp9xzrbxsDx6hM_hmMkHiWlLh3NYWAq0TY-Iv2NpWwxI_MkUI4gkLfsd3N194tquEgbVE5kqpleleNZayvSa0S5cmrdMYE-NzLGW0ka4ifCrdGdSrtiz4wa-CIRMMoUh40smvlkPfszL1tobGjyV4xnGvMRjDnYR54xjSUJqhJeKKfwkyhBJUdjVBw"
+    },
+    {
+      "id": 18,
+      "platform": "Городские события",
+      "title": "В Челябинске отменили концерт Валерия Ярушина - 15 декабря 2026 | 74.ру",
+      "content": "1 day ago - Заслуженный артист Валерий Ярушин отменил концерт в Челябинске, запланированный на 3 февраля.",
+      "snippet": "1 day ago - Заслуженный артист Валерий Ярушин отменил концерт в Челябинске, запланированный на 3 февраля.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:22.505795",
+      "tags": [],
+      "source_url": "/go/v1/AW0DVnMBjlycayIk5AEEzwezPQ75tp9xzrbxsDx6hoifUfaPFsLZSfuUB-rnpdzmGnLgEZxolFgclnSBxZ1C78qQivDtBjatdsf1eN3m_rLIproLBb7FeOJ2SZVaAkIT5XjsxCXrXAMhaEieVCf97N9puxOfVcjkMn7YQcne4dzLPcHMw9jttp3T0d_Ln8NLFRUEdDK1ColwV2uGzbNe1nvJDagQTgcB"
+    },
+    {
+      "id": 19,
+      "platform": "Городские события",
+      "title": "Убрали киоски в подземном переходе на Теплотехе в Челябинске - 15 декабря 2026 |",
+      "content": "1 day ago - «Будет так же, как и во всех наших переходах. Без торговли. Планируется ремонт и, возможно, граффити», — заключили в…",
+      "snippet": "1 day ago - «Будет так же, как и во всех наших переходах. Без торговли. Планируется ремонт и, возможно, граффити», — заключили в…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:22.505811",
+      "tags": [],
+      "source_url": "/go/v1/AW0DVnMBjlycayIk5AEEzwezPQ75tp9xzrbxsDx6gN2gu09LCb6pkF40mLVSneoXiBlrFSMkbvU5Y1vBtids2E0vIL3wdRnd18Iib_EKUFT5KB3tyVbJMSoEJh4W0xBPPyJOugnHEE5afHhpcu0qdSgeZNVkDmfJzKZY6cbujRqwCpY1l-dPIq2hhW2eA0nJ_btkFXb99bajsEPWKSX4AA"
+    },
+    {
+      "id": 20,
+      "platform": "Городские события",
+      "title": "Что делают на стройке метротрама на улице Калинина в Челябинске - 16 декабря 202",
+      "content": "3 hours ago - У перекрестка улиц Калинина и Кирова в Челябинске начались работы на еще одной площадке метротрамвая.",
+      "snippet": "3 hours ago - У перекрестка улиц Калинина и Кирова в Челябинске начались работы на еще одной площадке метротрамвая.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:24.241212",
+      "tags": [],
+      "source_url": "/go/v1/AUciziktTE2PayIk5AFRzRqA6sAix1EWnU4Uxvk4gEulmkLmeBPLDamCKFMWLnpSA05a6FpaKViHT-vWAYg9NjaKqcqsgTUNC-baRzLXbElQBNDH7qzMLGohPcq-nVKdGSzGWyTNJvqWw3kKs2hEp3gVbO0JXHOjh1hmcQ37m1saQZTsew67g5LSmfbHLPwyGTYGCaspPtxZfb0v435aDw"
+    },
+    {
+      "id": 21,
+      "platform": "Городские события",
+      "title": "Теперь официально: в Челябинске подписали документы о возвращении популярной мар",
+      "content": "18 hours ago - В документе сказано, что автобусы, как и прежде, будет ходить от остановки «Стадион „Сигнал“» до ЧМК, но ясности, когда транспорт выйдет…",
+      "snippet": "18 hours ago - В документе сказано, что автобусы, как и прежде, будет ходить от остановки «Стадион „Сигнал“» до ЧМК, но ясности, когда транспорт выйдет…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:24.241255",
+      "tags": [],
+      "source_url": "/go/v1/AUciziktTE2PayIk5AFRzRqA6sAix1EWnU4Uxvk4gTxJyKkrmLHO6b26QjzutxgdYI67tL-Dw3q107xYnfRy0STeRw5rSRdEqw5g1ikkr8ggUGTCfZjCCQguRzgd9yG6eyma6c3Aldo_WC6wH7rgag_TFVEQ3hYgwTBgmHEXDJndSlRVa3iwH0Fmd4nr8-3fno0M00s3lN44UgF2uve11HHdfgc"
+    },
+    {
+      "id": 22,
+      "platform": "Городские события",
+      "title": "Убрали киоски в подземном переходе на Теплотехе в Челябинске - 15 декабря 2026 |",
+      "content": "1 day ago - Почему убрали киоски в подземном переходе на Теплотехе в Челябинске - Город - 15 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Почему убрали киоски в подземном переходе на Теплотехе в Челябинске - Город - 15 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-16T05:43:24.241271",
+      "tags": [],
+      "source_url": "/go/v1/AUciziktTE2PayIk5AFRzRqA6sAix1EWnU4Uxvk4g_byqf5EkFJ8opYIzbz2UdsPUtfXl9wvnQFiVwMhYIyV0NxGDU6LIBgPgxph0FURIYmXq0oU3RXwR6OjJWYXSgFBfImfS9syGtjO7k-XMbAvkkx_CwLsqVCxLPqwsDujFD5TeOwMgKpMVQ0EX6lFXZMCjkqJJ5t_UnKhoGVUtdvNDA"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 31,
+    "insights_found": 22
+  },
+  "ended_at": "2026-12-16T05:43:55.764804"
+}
