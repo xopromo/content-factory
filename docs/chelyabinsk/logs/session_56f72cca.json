@@ -1,0 +1,937 @@
+{
+  "session_id": "56f72cca",
+  "started_at": "2026-12-17T05:09:23.326597",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-17T05:09:23.326615",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "56f72cca",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:23.326652",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:23.326665",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:34.496954",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:35.232200",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:35.232238",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Ни еды, ни потехи. На площади Революции снесли киоск «Вечернего Челябинска», в к",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:35.232258",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Суд ужесточил наказание для челябинки, разбившей лицо соперницы пивной кружкой в",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:35.232271",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:36.064805",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:36.064847",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Из-за чего случился пожар 16 декабря в Кыштыме, погиб семилетний мальчик в Кышты",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:36.064866",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Ребенок погиб на пожаре в Карабаше - 16 декабря 2026 | 74.ру",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:36.064877",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:37.943678",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В минуту тишины из-под завалов никто не ответил. Что известно о взрыве многоэтаж",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:37.943727",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Ребенок погиб на пожаре в Карабаше - 16 декабря 2026 | 74.ру",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:37.943759",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:37.943774",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:38.874997",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "На пожаре в Карабаше погиб ребенок / 16 декабря 2026 | Челябинск, Новости дня 16",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:38.875033",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске задержали мужчину, напавшего на женщину с ребенком - РИА Новости, 1",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:38.875049",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Запретила незнакомцу трогать ребенка: в Челябинске мужчина напал на женщину",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:38.875060",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:39.906790",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:39.906849",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Апельсины доедут до цели. Новости Магнитогорск. 16.12.2026г",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:39.906867",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Челябинск — Википедия",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:39.906878",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 15
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:39.906888",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:39.906896",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:41.588606",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:41.588642",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:41.588658",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Фигуристка Александра Трусова исполнила четверной тулуп в Челябинске - 17 декабр",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:41.588668",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:49.292625",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:51.104054",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:55.532713",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:57.214058",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:57.214123",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:57.214137",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:09:59.093301",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:10:07.675461",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:10:09.442158",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:10:11.094228",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-17T05:10:11.094275",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-17T05:10:11.094300",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 18,
+        "insights_by_platform": {
+          "ЧП и происшествия": 15,
+          "Городские события": 3
+        },
+        "insights_by_category": {
+          "accidents": 6,
+          "crime": 3,
+          "emergency": 3,
+          "incidents": 3,
+          "news": 3
+        },
+        "top_categories": [
+          [
+            "accidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+                "content": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+                "snippet": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:35.232181",
+                "tags": [],
+                "source_url": "/go/v1/AUqQM6WOKrBzayNubAEPfYSXK5pKp6E5vpziffbOgFod7VKkqHn8_dK7XZJobjawqQjQ78KP4En8X_-Ar8jqqpXc6YO3uU09YmPnW_KXmzWyfr0W-CPOgqCdmCwF3tZG4TnAE3o6KfR1lZoTkBS8q79sdM8KzqX2XMSaS3Kw0exL_lBmvppCnPTEOoocRsK0lFH4szQ88F_9RoUHMwWmXdY6KgE"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Ни еды, ни потехи. На площади Революции снесли киоск «Вечернего Челябинска», в к",
+                "content": "1 day ago - На площади Революции снесли киоск «Вечернего Челябинска», в котором торговали пирожками",
+                "snippet": "1 day ago - На площади Революции снесли киоск «Вечернего Челябинска», в котором торговали пирожками",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:35.232231",
+                "tags": [],
+                "source_url": "/go/v1/AUqQM6WOKrBzayNubAEPfYSXK5pKp6E5vpziffbOgbBNVnXynylIhMya33CmADuJDzBlzxmx-aMh3jF081CcVQG8ueX5v-FjzagDpJGllt176m4-dzHePM_wGhPwpLlBTmubYU3SznpEptjVYxKvotAyc0_1n_bVUviSrTvq36V5Wv6fMAQWhZxakRGBN6sTM4VyEiS9XHDoxoQOBfjcAQ"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Суд ужесточил наказание для челябинки, разбившей лицо соперницы пивной кружкой в",
+                "content": "18 hours ago - В Челябинске суд ужесточил наказание для Натальи Хакимовой, которая разбила лицо сопернице в баре.",
+                "snippet": "18 hours ago - В Челябинске суд ужесточил наказание для Натальи Хакимовой, которая разбила лицо сопернице в баре.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:35.232252",
+                "tags": [],
+                "source_url": "/go/v1/AUqQM6WOKrBzayNubAEPfYSXK5pKp6E5vpziffbOhANNTgVAMzJdQoHv7TbdDuJHyVlUUa5apw1h5nC3mnhRoVG_EIsC74wLL6zM-Hv5RsdfmLdYnjIlY2wAYHvdQlp1qzFhAACHqd08KEzU4xfb9P1C5A_DauCq-O9y2rNpxcv9fBAHaAa2cpWpQSSKSEW0NcW9TYQi60vxEM48VEZgYJt16wg"
+              },
+              {
+                "id": 13,
+                "platform": "ЧП и происшествия",
+                "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+                "content": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+                "snippet": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:39.906773",
+                "tags": [],
+                "source_url": "/go/v1/AXTTP-qtH3EeayNubAGihxGsJ9iPFh3vMFVStmKagOMv2FW537HvM_D8CHK6dW6xrgSqiihGVp9GkZOiWyngGXTmXRDkD6PLIfaelodly9-S5L6DYbAYea3ui9gvrebnJj-LRtzxjLVsdaQpWs2sRctbAXslFUdwXjAp6NIds0to-Jalnb6SzAJoLY8RhR7eJLyGaNHtoT6kp0Ufxbc1fbkctQo"
+              },
+              {
+                "id": 14,
+                "platform": "ЧП и происшествия",
+                "title": "Апельсины доедут до цели. Новости Магнитогорск. 16.12.2026г",
+                "content": "1 day ago - Фото: пресс-служба Челябинской таможни · Сотрудники Челябинского таможенного поста оказали оперативное содействие участнику ВЭД при…",
+                "snippet": "1 day ago - Фото: пресс-служба Челябинской таможни · Сотрудники Челябинского таможенного поста оказали оперативное содействие участнику ВЭД при…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:39.906842",
+                "tags": [],
+                "source_url": "/go/v1/AXTTP-qtH3EeayNubAGihxGsJ9iPFh3vMFVStmKagfVNRMg8ZvH39baFil444d-cNatFwm5kBwWcHsco2J-Stx9aacguMxuQ6V5tenHjlrYARRICntPC1L8QYTvt_KbMNT2YhJPkANY-bZpPI17sxxtBP-5GoxXkTMHiRx8tUfZygn3403vGBVW0o-zlimFl5wXWMnmcTncd8qeR6UfcLRWatbtKFUT3D3Aa5gI"
+              },
+              {
+                "id": 15,
+                "platform": "ЧП и происшествия",
+                "title": "Челябинск — Википедия",
+                "content": "12 hours ago - К 2026 году большинство трамвайных вагонов заменены на новые низкопольные.",
+                "snippet": "12 hours ago - К 2026 году большинство трамвайных вагонов заменены на новые низкопольные.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:39.906863",
+                "tags": [],
+                "source_url": "/go/v1/AXTTP-qtH3EeayNubAGihxGsJ9iPFh3vMFVStmKagnSO1_H5f-t666ukAO066X-A34YifPu-txWaYbqaJxrEAu8-j4CyNJZBpb7J6yIpD1aG42zo30g_DaChuPME6D-9333U8FgT4hvbfUxR1rGN00pYA0NATNHqkaaNOcC0B37QwiR03NP2wOMtRQGsHwU7EB5r8_io55iaoye8ciAwpwPhZwDtSEtRaEgBYaonT78jApu0ryvBkV2cc4oUO8sWnbWdb2yxCg"
+              }
+            ]
+          ],
+          [
+            "crime",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+                "content": "1 day ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+                "snippet": "1 day ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:36.064785",
+                "tags": [],
+                "source_url": "/go/v1/AbvfpGTovW-1ayNubAGouC9uKu4OLlqdC8TDmeJAgFjtUddquC7vfbeb2EhNFhP5P4pZWpaxU-p5LDG7WAZOeXADDK1y9eTnostbo2tjyZpGh2v4iYeOnAuNTc_NFc_lwSc2ZBO2yZ5lQ17NG5OYL5YeZ1vtjpqZnMQ_T4HyhrkEC39j_mu_7pHugcQ4PHe_-a45m_sodIFLQSYDOs_u2SPmBw"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "Из-за чего случился пожар 16 декабря в Кыштыме, погиб семилетний мальчик в Кышты",
+                "content": "19 hours ago - Возбуждено уголовное дело, проводится проверка, об этом сообщили в управлении СК и прокуратуре Челябинской области.",
+                "snippet": "19 hours ago - Возбуждено уголовное дело, проводится проверка, об этом сообщили в управлении СК и прокуратуре Челябинской области.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:36.064840",
+                "tags": [],
+                "source_url": "/go/v1/AbvfpGTovW-1ayNubAGouC9uKu4OLlqdC8TDmeJAgjsYsqlf5hQjuAP1tRHMveUTrIiPKn452XF2R_XEJlxqB5qANeEPd4oCOZXrAd-1AFPuHugFT5xN51y205YVkWf4t3cL--XFhwIgqYwtFG0j6awljSi-q5bceIAerk2DNsqTAE0iDTyH1iKWL7N4dLZyH0p2MUSYnZA9nAeVa4IZMJ2WNg4"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "Ребенок погиб на пожаре в Карабаше - 16 декабря 2026 | 74.ру",
+                "content": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+                "snippet": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:36.064860",
+                "tags": [],
+                "source_url": "/go/v1/AbvfpGTovW-1ayNubAGouC9uKu4OLlqdC8TDmeJAgxSVObTdsubLzk7lkJjxi5My6v3TC6GzVj66nGXBX0MsEYyYr5OoudQmpwrcWPxCOjLwYvjDL3e8iTBKWmSotcIffbL96hJ_6KSmh08refJ4M60WJhq7BZ09yCmQwYZ_7JOa0rSptUgsAsfXJjz_8hpA9QdwhWOimpu35OIq8Br9rq5HAQI"
+              }
+            ]
+          ],
+          [
+            "emergency",
+            [
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "В минуту тишины из-под завалов никто не ответил. Что известно о взрыве многоэтаж",
+                "content": "1 day ago - Экстренные службы дежурят на месте ЧП · Источник: Владислав Лоншаков / E1.RU",
+                "snippet": "1 day ago - Экстренные службы дежурят на месте ЧП · Источник: Владислав Лоншаков / E1.RU",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:37.943652",
+                "tags": [],
+                "source_url": "/go/v1/AXVbFbY2rSXRayNubAFBCQKDjh1ARBq0rwTXsoK6gNW-6rlIpLgtYkOTHdeYHmbFjKuv3SHIEzDndnYJtUPnzOoigygV7l5dOYMaDn2-LDQVRUwNtLI5DZEOeceT5nlZpbpFwi4LTLWevgpmOBjTYwlh1LOjXuAnQNNMRqU2itBaomAGmHVHB4DK3v-oiw7pVpGj4oTwhAUkOrcdUsBlrILQqAc"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "Ребенок погиб на пожаре в Карабаше - 16 декабря 2026 | 74.ру",
+                "content": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+                "snippet": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:37.943717",
+                "tags": [],
+                "source_url": "/go/v1/AXVbFbY2rSXRayNubAFBCQKDjh1ARBq0rwTXsoK6gRm816yvdAoC5LDs6JbnsMunwHb2iPASB2hgJ7CXC9okyhW9YH21vTy-EZSML2AVcR_FdWH0A5rBW1yZxfdcYN2Yn81AaY2_cHNUGz1NgJBVkkrltr4i5MfYD973aUpYREHbpXPAqDb27l40bnX-T-NSaEhgQHApWl_RdZaHAj09kOh5-w4"
+              },
+              {
+                "id": 9,
+                "platform": "ЧП и происшествия",
+                "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+                "content": "1 day ago - В деле Каропета Андроняна несколько эпизодов · В качестве дополнительного наказания он на несколько лет лишен права работать с детьми.",
+                "snippet": "1 day ago - В деле Каропета Андроняна несколько эпизодов · В качестве дополнительного наказания он на несколько лет лишен права работать с детьми.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:37.943748",
+                "tags": [],
+                "source_url": "/go/v1/AXVbFbY2rSXRayNubAFBCQKDjh1ARBq0rwTXsoK6gi_USc52JOE_e8eN5SM7r8nGNukMbTu1h6UgZ2riCrel_0cvQNq1dTG8Bcrswi5GYM7grX9RLYAyT5lT0ltmq-EVW4E0ahB9N-iBMvImejFZj1X3dLZN0p3XLgiCjVSMWaO7uZJqS3QugjzvGTe_CrP0R5lahFzpJBIgm2FKGf2taLTcBQ"
+              }
+            ]
+          ],
+          [
+            "incidents",
+            [
+              {
+                "id": 10,
+                "platform": "ЧП и происшествия",
+                "title": "На пожаре в Карабаше погиб ребенок / 16 декабря 2026 | Челябинск, Новости дня 16",
+                "content": "19 hours ago - В Карабаше на улице Чапаева сегодня днем загорелся деревянный жилой дом и надворная постройка.",
+                "snippet": "19 hours ago - В Карабаше на улице Чапаева сегодня днем загорелся деревянный жилой дом и надворная постройка.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:38.874976",
+                "tags": [],
+                "source_url": "/go/v1/AY2Hh62xtKGzayNubAEx8YcO2P1KHmzbPQ7kAqTxgEi-zB8pu6UAHZRRjol9Jt6b-IKn9JGpTjKgMZ_UbjcdF8lnHnmMfv6DiXv3kZVtfHqTD6FsZ8F17yR7G8pfL0rlLZztZJXS0ncmaBnGpyLUK7Um8b1uqij9shA3dqLc4QdMdFIZ22L_jN5T-AqRHk2ncPilaaSAqCUbMdMRWFv4Bg"
+              },
+              {
+                "id": 11,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинске задержали мужчину, напавшего на женщину с ребенком - РИА Новости, 1",
+                "content": "14 hours ago - ЧЕЛЯБИНСК, 16 дек - РИА Новости. Полиция в Челябинске задержала мужчину, который напал в подъезде многоквартирного жилого дома на женщину…",
+                "snippet": "14 hours ago - ЧЕЛЯБИНСК, 16 дек - РИА Новости. Полиция в Челябинске задержала мужчину, который напал в подъезде многоквартирного жилого дома на женщину…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:38.875027",
+                "tags": [],
+                "source_url": "/go/v1/AY2Hh62xtKGzayNubAEx8YcO2P1KHmzbPQ7kAqTxgeYcbUk_PVAj0poizaNSiPODE55Tp9KgjYYYpnHxXLZaeYH43dGKtzdfHmiThp4kcQTJ3_Ioz-xEIHURQ1FiMt6hoIGtXH5_PxnEQSppgTwCDaC555GeRVrsqStwpzytjr5GyXnHey3DSiOhQtCqbrBTXdqs4U-SgxApSXIanNAOSc6znt0iDw"
+              },
+              {
+                "id": 12,
+                "platform": "ЧП и происшествия",
+                "title": "Запретила незнакомцу трогать ребенка: в Челябинске мужчина напал на женщину",
+                "content": "14 hours ago - В Челябинске возбудили уголовное дело о покушении на убийство после нападения на женщину с малолетним ребенком в микрорайоне Вишневая горка.",
+                "snippet": "14 hours ago - В Челябинске возбудили уголовное дело о покушении на убийство после нападения на женщину с малолетним ребенком в микрорайоне Вишневая горка.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-17T05:09:38.875044",
+                "tags": [],
+                "source_url": "/go/v1/AY2Hh62xtKGzayNubAEx8YcO2P1KHmzbPQ7kAqTxggIT7pnpHpcAHa4dxYaQJvma1fCes_jRFzJga6lD8h0Ej6jDaxEBQz1HQtsVzOn-3HPdQr4J8AdMpna5qRypbDBXdIknLAd4XZ1t16cxc1eE1mdcBbzPWOkUGa1T-W3VdFE4fRYnPPO3bnIQ4Ub2Tks8WoLQsGoJVmAQQnsybwo-Q3ywqp6gZUbejZhfeLawsjrKTJIeFGpjz_r_yQZZKQzdoa5RWLIXedY0yxnbalcQzpgtzb6pKWA--QknGhpn9WDMm4TwkCsaDw"
+              }
+            ]
+          ],
+          [
+            "news",
+            [
+              {
+                "id": 16,
+                "platform": "Городские события",
+                "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+                "content": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+                "snippet": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-17T05:09:41.588586",
+                "tags": [],
+                "source_url": "/go/v1/AT5uHwa8E_CKayNubAGMs3SxabUvIHBnz1tf6OxfgJSB6rdhWa9OZEObY-llTrwKZ_G1JfNxSrj20ceExJ58DmqZ8l5rUrWKJluLS3YAqREqRrx4Qa3iX7eHEkmWwfXqQPE08UyQgKUgXNxsERmAzRYg4lsx7qv6hBKTd1g6d2Mb6QUJ1cyGhKrEdoKw4gMNH9ysli75Yxsy_qcl_cRXgauT3Qk"
+              },
+              {
+                "id": 17,
+                "platform": "Городские события",
+                "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+                "content": "1 day ago - Криминал В Челябинске сотрудника «пыточного» рехаба осудили за домогательства к 15-летней девочке",
+                "snippet": "1 day ago - Криминал В Челябинске сотрудника «пыточного» рехаба осудили за домогательства к 15-летней девочке",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-17T05:09:41.588635",
+                "tags": [],
+                "source_url": "/go/v1/AT5uHwa8E_CKayNubAGMs3SxabUvIHBnz1tf6OxfgjlBfrYhEj-NPLvix-MITi_0mOGKPwqoSigQoCFkNIaKOGaFH194eEnByFjq97GN6XKxFlPo3Q1iCP1X4NwKBEZt_6VSypEr1184PYxL9SCrRRULcN7RqXotuCG0vJch3eIr6MrOKxFn49g-W6uGes6PO2CuSnrF-Ky0gun7cXJ-_-BRAw"
+              },
+              {
+                "id": 18,
+                "platform": "Городские события",
+                "title": "Фигуристка Александра Трусова исполнила четверной тулуп в Челябинске - 17 декабр",
+                "content": "17 minutes ago - Александра Трусова исполнила четверной тулуп на тренировке в Челябинске.",
+                "snippet": "17 minutes ago - Александра Трусова исполнила четверной тулуп на тренировке в Челябинске.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-17T05:09:41.588653",
+                "tags": [],
+                "source_url": "/go/v1/AT5uHwa8E_CKayNubAGMs3SxabUvIHBnz1tf6OxfhOvGAe_IfzIZgxxcU2J9StvV53rKvqDSPZgl_xpIiEU8BpwL6p8WI5si306I_ajbr-Z0cABShxuQpcHfsn5gD3gJpLERvNniYnczRslKmn2CXXinEOGqwYMsaFvzTqDB5iHN2ZXtwHMB5Zf9Ese7yk78pP_uHn5x5KGx_WFerRmLAg"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+      "content": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+      "snippet": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:35.232181",
+      "tags": [],
+      "source_url": "/go/v1/AUqQM6WOKrBzayNubAEPfYSXK5pKp6E5vpziffbOgFod7VKkqHn8_dK7XZJobjawqQjQ78KP4En8X_-Ar8jqqpXc6YO3uU09YmPnW_KXmzWyfr0W-CPOgqCdmCwF3tZG4TnAE3o6KfR1lZoTkBS8q79sdM8KzqX2XMSaS3Kw0exL_lBmvppCnPTEOoocRsK0lFH4szQ88F_9RoUHMwWmXdY6KgE"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Ни еды, ни потехи. На площади Революции снесли киоск «Вечернего Челябинска», в к",
+      "content": "1 day ago - На площади Революции снесли киоск «Вечернего Челябинска», в котором торговали пирожками",
+      "snippet": "1 day ago - На площади Революции снесли киоск «Вечернего Челябинска», в котором торговали пирожками",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:35.232231",
+      "tags": [],
+      "source_url": "/go/v1/AUqQM6WOKrBzayNubAEPfYSXK5pKp6E5vpziffbOgbBNVnXynylIhMya33CmADuJDzBlzxmx-aMh3jF081CcVQG8ueX5v-FjzagDpJGllt176m4-dzHePM_wGhPwpLlBTmubYU3SznpEptjVYxKvotAyc0_1n_bVUviSrTvq36V5Wv6fMAQWhZxakRGBN6sTM4VyEiS9XHDoxoQOBfjcAQ"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Суд ужесточил наказание для челябинки, разбившей лицо соперницы пивной кружкой в",
+      "content": "18 hours ago - В Челябинске суд ужесточил наказание для Натальи Хакимовой, которая разбила лицо сопернице в баре.",
+      "snippet": "18 hours ago - В Челябинске суд ужесточил наказание для Натальи Хакимовой, которая разбила лицо сопернице в баре.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:35.232252",
+      "tags": [],
+      "source_url": "/go/v1/AUqQM6WOKrBzayNubAEPfYSXK5pKp6E5vpziffbOhANNTgVAMzJdQoHv7TbdDuJHyVlUUa5apw1h5nC3mnhRoVG_EIsC74wLL6zM-Hv5RsdfmLdYnjIlY2wAYHvdQlp1qzFhAACHqd08KEzU4xfb9P1C5A_DauCq-O9y2rNpxcv9fBAHaAa2cpWpQSSKSEW0NcW9TYQi60vxEM48VEZgYJt16wg"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+      "content": "1 day ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+      "snippet": "1 day ago - Такое решение принял Тракторозаводский районный суд Челябинска.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:36.064785",
+      "tags": [],
+      "source_url": "/go/v1/AbvfpGTovW-1ayNubAGouC9uKu4OLlqdC8TDmeJAgFjtUddquC7vfbeb2EhNFhP5P4pZWpaxU-p5LDG7WAZOeXADDK1y9eTnostbo2tjyZpGh2v4iYeOnAuNTc_NFc_lwSc2ZBO2yZ5lQ17NG5OYL5YeZ1vtjpqZnMQ_T4HyhrkEC39j_mu_7pHugcQ4PHe_-a45m_sodIFLQSYDOs_u2SPmBw"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "Из-за чего случился пожар 16 декабря в Кыштыме, погиб семилетний мальчик в Кышты",
+      "content": "19 hours ago - Возбуждено уголовное дело, проводится проверка, об этом сообщили в управлении СК и прокуратуре Челябинской области.",
+      "snippet": "19 hours ago - Возбуждено уголовное дело, проводится проверка, об этом сообщили в управлении СК и прокуратуре Челябинской области.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:36.064840",
+      "tags": [],
+      "source_url": "/go/v1/AbvfpGTovW-1ayNubAGouC9uKu4OLlqdC8TDmeJAgjsYsqlf5hQjuAP1tRHMveUTrIiPKn452XF2R_XEJlxqB5qANeEPd4oCOZXrAd-1AFPuHugFT5xN51y205YVkWf4t3cL--XFhwIgqYwtFG0j6awljSi-q5bceIAerk2DNsqTAE0iDTyH1iKWL7N4dLZyH0p2MUSYnZA9nAeVa4IZMJ2WNg4"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "Ребенок погиб на пожаре в Карабаше - 16 декабря 2026 | 74.ру",
+      "content": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+      "snippet": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:36.064860",
+      "tags": [],
+      "source_url": "/go/v1/AbvfpGTovW-1ayNubAGouC9uKu4OLlqdC8TDmeJAgxSVObTdsubLzk7lkJjxi5My6v3TC6GzVj66nGXBX0MsEYyYr5OoudQmpwrcWPxCOjLwYvjDL3e8iTBKWmSotcIffbL96hJ_6KSmh08refJ4M60WJhq7BZ09yCmQwYZ_7JOa0rSptUgsAsfXJjz_8hpA9QdwhWOimpu35OIq8Br9rq5HAQI"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "В минуту тишины из-под завалов никто не ответил. Что известно о взрыве многоэтаж",
+      "content": "1 day ago - Экстренные службы дежурят на месте ЧП · Источник: Владислав Лоншаков / E1.RU",
+      "snippet": "1 day ago - Экстренные службы дежурят на месте ЧП · Источник: Владислав Лоншаков / E1.RU",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:37.943652",
+      "tags": [],
+      "source_url": "/go/v1/AXVbFbY2rSXRayNubAFBCQKDjh1ARBq0rwTXsoK6gNW-6rlIpLgtYkOTHdeYHmbFjKuv3SHIEzDndnYJtUPnzOoigygV7l5dOYMaDn2-LDQVRUwNtLI5DZEOeceT5nlZpbpFwi4LTLWevgpmOBjTYwlh1LOjXuAnQNNMRqU2itBaomAGmHVHB4DK3v-oiw7pVpGj4oTwhAUkOrcdUsBlrILQqAc"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "Ребенок погиб на пожаре в Карабаше - 16 декабря 2026 | 74.ру",
+      "content": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+      "snippet": "20 hours ago - Ребенок погиб на пожаре в Карабаше - Происшествия - 16 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:37.943717",
+      "tags": [],
+      "source_url": "/go/v1/AXVbFbY2rSXRayNubAFBCQKDjh1ARBq0rwTXsoK6gRm816yvdAoC5LDs6JbnsMunwHb2iPASB2hgJ7CXC9okyhW9YH21vTy-EZSML2AVcR_FdWH0A5rBW1yZxfdcYN2Yn81AaY2_cHNUGz1NgJBVkkrltr4i5MfYD973aUpYREHbpXPAqDb27l40bnX-T-NSaEhgQHApWl_RdZaHAj09kOh5-w4"
+    },
+    {
+      "id": 9,
+      "platform": "ЧП и происшествия",
+      "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+      "content": "1 day ago - В деле Каропета Андроняна несколько эпизодов · В качестве дополнительного наказания он на несколько лет лишен права работать с детьми.",
+      "snippet": "1 day ago - В деле Каропета Андроняна несколько эпизодов · В качестве дополнительного наказания он на несколько лет лишен права работать с детьми.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:37.943748",
+      "tags": [],
+      "source_url": "/go/v1/AXVbFbY2rSXRayNubAFBCQKDjh1ARBq0rwTXsoK6gi_USc52JOE_e8eN5SM7r8nGNukMbTu1h6UgZ2riCrel_0cvQNq1dTG8Bcrswi5GYM7grX9RLYAyT5lT0ltmq-EVW4E0ahB9N-iBMvImejFZj1X3dLZN0p3XLgiCjVSMWaO7uZJqS3QugjzvGTe_CrP0R5lahFzpJBIgm2FKGf2taLTcBQ"
+    },
+    {
+      "id": 10,
+      "platform": "ЧП и происшествия",
+      "title": "На пожаре в Карабаше погиб ребенок / 16 декабря 2026 | Челябинск, Новости дня 16",
+      "content": "19 hours ago - В Карабаше на улице Чапаева сегодня днем загорелся деревянный жилой дом и надворная постройка.",
+      "snippet": "19 hours ago - В Карабаше на улице Чапаева сегодня днем загорелся деревянный жилой дом и надворная постройка.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:38.874976",
+      "tags": [],
+      "source_url": "/go/v1/AY2Hh62xtKGzayNubAEx8YcO2P1KHmzbPQ7kAqTxgEi-zB8pu6UAHZRRjol9Jt6b-IKn9JGpTjKgMZ_UbjcdF8lnHnmMfv6DiXv3kZVtfHqTD6FsZ8F17yR7G8pfL0rlLZztZJXS0ncmaBnGpyLUK7Um8b1uqij9shA3dqLc4QdMdFIZ22L_jN5T-AqRHk2ncPilaaSAqCUbMdMRWFv4Bg"
+    },
+    {
+      "id": 11,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинске задержали мужчину, напавшего на женщину с ребенком - РИА Новости, 1",
+      "content": "14 hours ago - ЧЕЛЯБИНСК, 16 дек - РИА Новости. Полиция в Челябинске задержала мужчину, который напал в подъезде многоквартирного жилого дома на женщину…",
+      "snippet": "14 hours ago - ЧЕЛЯБИНСК, 16 дек - РИА Новости. Полиция в Челябинске задержала мужчину, который напал в подъезде многоквартирного жилого дома на женщину…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:38.875027",
+      "tags": [],
+      "source_url": "/go/v1/AY2Hh62xtKGzayNubAEx8YcO2P1KHmzbPQ7kAqTxgeYcbUk_PVAj0poizaNSiPODE55Tp9KgjYYYpnHxXLZaeYH43dGKtzdfHmiThp4kcQTJ3_Ioz-xEIHURQ1FiMt6hoIGtXH5_PxnEQSppgTwCDaC555GeRVrsqStwpzytjr5GyXnHey3DSiOhQtCqbrBTXdqs4U-SgxApSXIanNAOSc6znt0iDw"
+    },
+    {
+      "id": 12,
+      "platform": "ЧП и происшествия",
+      "title": "Запретила незнакомцу трогать ребенка: в Челябинске мужчина напал на женщину",
+      "content": "14 hours ago - В Челябинске возбудили уголовное дело о покушении на убийство после нападения на женщину с малолетним ребенком в микрорайоне Вишневая горка.",
+      "snippet": "14 hours ago - В Челябинске возбудили уголовное дело о покушении на убийство после нападения на женщину с малолетним ребенком в микрорайоне Вишневая горка.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:38.875044",
+      "tags": [],
+      "source_url": "/go/v1/AY2Hh62xtKGzayNubAEx8YcO2P1KHmzbPQ7kAqTxggIT7pnpHpcAHa4dxYaQJvma1fCes_jRFzJga6lD8h0Ej6jDaxEBQz1HQtsVzOn-3HPdQr4J8AdMpna5qRypbDBXdIknLAd4XZ1t16cxc1eE1mdcBbzPWOkUGa1T-W3VdFE4fRYnPPO3bnIQ4Ub2Tks8WoLQsGoJVmAQQnsybwo-Q3ywqp6gZUbejZhfeLawsjrKTJIeFGpjz_r_yQZZKQzdoa5RWLIXedY0yxnbalcQzpgtzb6pKWA--QknGhpn9WDMm4TwkCsaDw"
+    },
+    {
+      "id": 13,
+      "platform": "ЧП и происшествия",
+      "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+      "content": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+      "snippet": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:39.906773",
+      "tags": [],
+      "source_url": "/go/v1/AXTTP-qtH3EeayNubAGihxGsJ9iPFh3vMFVStmKagOMv2FW537HvM_D8CHK6dW6xrgSqiihGVp9GkZOiWyngGXTmXRDkD6PLIfaelodly9-S5L6DYbAYea3ui9gvrebnJj-LRtzxjLVsdaQpWs2sRctbAXslFUdwXjAp6NIds0to-Jalnb6SzAJoLY8RhR7eJLyGaNHtoT6kp0Ufxbc1fbkctQo"
+    },
+    {
+      "id": 14,
+      "platform": "ЧП и происшествия",
+      "title": "Апельсины доедут до цели. Новости Магнитогорск. 16.12.2026г",
+      "content": "1 day ago - Фото: пресс-служба Челябинской таможни · Сотрудники Челябинского таможенного поста оказали оперативное содействие участнику ВЭД при…",
+      "snippet": "1 day ago - Фото: пресс-служба Челябинской таможни · Сотрудники Челябинского таможенного поста оказали оперативное содействие участнику ВЭД при…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:39.906842",
+      "tags": [],
+      "source_url": "/go/v1/AXTTP-qtH3EeayNubAGihxGsJ9iPFh3vMFVStmKagfVNRMg8ZvH39baFil444d-cNatFwm5kBwWcHsco2J-Stx9aacguMxuQ6V5tenHjlrYARRICntPC1L8QYTvt_KbMNT2YhJPkANY-bZpPI17sxxtBP-5GoxXkTMHiRx8tUfZygn3403vGBVW0o-zlimFl5wXWMnmcTncd8qeR6UfcLRWatbtKFUT3D3Aa5gI"
+    },
+    {
+      "id": 15,
+      "platform": "ЧП и происшествия",
+      "title": "Челябинск — Википедия",
+      "content": "12 hours ago - К 2026 году большинство трамвайных вагонов заменены на новые низкопольные.",
+      "snippet": "12 hours ago - К 2026 году большинство трамвайных вагонов заменены на новые низкопольные.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-17T05:09:39.906863",
+      "tags": [],
+      "source_url": "/go/v1/AXTTP-qtH3EeayNubAGihxGsJ9iPFh3vMFVStmKagnSO1_H5f-t666ukAO066X-A34YifPu-txWaYbqaJxrEAu8-j4CyNJZBpb7J6yIpD1aG42zo30g_DaChuPME6D-9333U8FgT4hvbfUxR1rGN00pYA0NATNHqkaaNOcC0B37QwiR03NP2wOMtRQGsHwU7EB5r8_io55iaoye8ciAwpwPhZwDtSEtRaEgBYaonT78jApu0ryvBkV2cc4oUO8sWnbWdb2yxCg"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+      "content": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+      "snippet": "1 hour ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-17T05:09:41.588586",
+      "tags": [],
+      "source_url": "/go/v1/AT5uHwa8E_CKayNubAGMs3SxabUvIHBnz1tf6OxfgJSB6rdhWa9OZEObY-llTrwKZ_G1JfNxSrj20ceExJ58DmqZ8l5rUrWKJluLS3YAqREqRrx4Qa3iX7eHEkmWwfXqQPE08UyQgKUgXNxsERmAzRYg4lsx7qv6hBKTd1g6d2Mb6QUJ1cyGhKrEdoKw4gMNH9ysli75Yxsy_qcl_cRXgauT3Qk"
+    },
+    {
+      "id": 17,
+      "platform": "Городские события",
+      "title": "За домогательства к девочке осудили сотрудника рехаба в Челябинске - 16 декабря ",
+      "content": "1 day ago - Криминал В Челябинске сотрудника «пыточного» рехаба осудили за домогательства к 15-летней девочке",
+      "snippet": "1 day ago - Криминал В Челябинске сотрудника «пыточного» рехаба осудили за домогательства к 15-летней девочке",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-17T05:09:41.588635",
+      "tags": [],
+      "source_url": "/go/v1/AT5uHwa8E_CKayNubAGMs3SxabUvIHBnz1tf6OxfgjlBfrYhEj-NPLvix-MITi_0mOGKPwqoSigQoCFkNIaKOGaFH194eEnByFjq97GN6XKxFlPo3Q1iCP1X4NwKBEZt_6VSypEr1184PYxL9SCrRRULcN7RqXotuCG0vJch3eIr6MrOKxFn49g-W6uGes6PO2CuSnrF-Ky0gun7cXJ-_-BRAw"
+    },
+    {
+      "id": 18,
+      "platform": "Городские события",
+      "title": "Фигуристка Александра Трусова исполнила четверной тулуп в Челябинске - 17 декабр",
+      "content": "17 minutes ago - Александра Трусова исполнила четверной тулуп на тренировке в Челябинске.",
+      "snippet": "17 minutes ago - Александра Трусова исполнила четверной тулуп на тренировке в Челябинске.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-17T05:09:41.588653",
+      "tags": [],
+      "source_url": "/go/v1/AT5uHwa8E_CKayNubAGMs3SxabUvIHBnz1tf6OxfhOvGAe_IfzIZgxxcU2J9StvV53rKvqDSPZgl_xpIiEU8BpwL6p8WI5si306I_ajbr-Z0cABShxuQpcHfsn5gD3gJpLERvNniYnczRslKmn2CXXinEOGqwYMsaFvzTqDB5iHN2ZXtwHMB5Zf9Ese7yk78pP_uHn5x5KGx_WFerRmLAg"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 26,
+    "insights_found": 18
+  },
+  "ended_at": "2026-12-17T05:10:11.094663"
+}
