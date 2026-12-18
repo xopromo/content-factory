@@ -1,0 +1,961 @@
+{
+  "session_id": "50477a69",
+  "started_at": "2026-12-18T15:41:13.747645",
+  "config": "Traffic Research",
+  "research_targets": [
+    "VK",
+    "Threads",
+    "Yandex Direct"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-18T15:41:13.747664",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "50477a69",
+        "config": "Traffic Research",
+        "platforms": [
+          "VK",
+          "Threads",
+          "Yandex Direct"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:13.747702",
+      "action": "Starting VK research",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:13.747718",
+      "action": "Searching: ВКонтакте таргетинг лайфхаки 2026 эффективность аудитории",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:18.649185",
+      "action": "Searching: ВК реклама оптимизация бюджета ROI стратегия 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:19.696311",
+      "action": "Searching: ВКонтакте реклама время публикации объявлений лучшее",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:20.729735",
+      "action": "Searching: VK Ads новые фишки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:21.784920",
+      "action": "Searching: ВК таргет ошибки новичков как избежать",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:22.784984",
+      "action": "VK research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:22.785031",
+      "action": "Starting Threads research",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:22.785046",
+      "action": "Searching: Threads соцсеть Meta продвижение стратегия 2026 охват -ВКонтакте -вк",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:24.001888",
+      "action": "Searching: Threads app хэштеги алгоритм охват 2026 -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:28.199586",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Хештеги в Threads 2026: сколько ставить и какие работают | Viralmaxing",
+        "category": "discovery",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:28.199625",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "25+ способов продвижения в Threads* в 2026 году — как вести аккаунт и привлекать",
+        "category": "discovery",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:28.199652",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Алгоритмы социальных сетей в 2026 году: Instagram, TikTok, YouTube и Threads",
+        "category": "discovery",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:28.199666",
+      "action": "Searching: Threads Instagram Meta монетизация рост аудитории маркетинг",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:29.740558",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Как монетизировать Threads: способы заработка в 2026 году",
+        "category": "monetization",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:29.740595",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Threads: новая соцсеть, которая готова бросить вызов Twitter",
+        "category": "monetization",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:29.740618",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Как зарабатывать на Threads в 2026 году",
+        "category": "monetization",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:29.740662",
+      "action": "Searching: Threads соцсеть вирусный контент что работает -ВК -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:30.913786",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "ТОП-7 способов набрать подписчиков в Threads",
+        "category": "viral",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:30.913824",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Threads: обзор новой соцсети [хайп 2026?] + как скачать и пользоваться",
+        "category": "viral",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:30.913847",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Threads: новая соцсеть, которая готова бросить вызов Twitter",
+        "category": "viral",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:30.913859",
+      "action": "Threads research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 9
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:30.913871",
+      "action": "Starting Yandex Direct research",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:30.913881",
+      "action": "Searching: Яндекс Директ ключевые слова Wordstat лайфхаки 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:32.395801",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Подбор ключевых слов для Яндекс Директа",
+        "category": "keywords",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:32.395836",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Яндекс Вордстат: как подобрать ключевые слова и узнать частотность запросов",
+        "category": "keywords",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:32.395859",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "«Яндекс.Вордстат»: ключевые слова, статистика и запросы",
+        "category": "keywords",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:32.395871",
+      "action": "Searching: Яндекс Директ стратегия ставок оптимизация CPC 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:33.943984",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Стратегии в Яндекс.Директ: какие есть в 2026 году и как выбрать для задач бизнес",
+        "category": "bidding",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:33.944033",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Стратегии Яндекс Директ в 2026: полный гайд по выбору и настройке",
+        "category": "bidding",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:33.944062",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Систематизация и масштабирование результатов: как оптимизировать ставки в Яндекс",
+        "category": "bidding",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:33.944074",
+      "action": "Searching: Яндекс Директ минус-слова фильтрация примеры",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:35.221579",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Минус-слова для Яндекс Директа: что это такое, как подобрать и добавить минус-фр",
+        "category": "filtering",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:35.221615",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Список минус-слов для Яндекс.Директ | Rose Digital",
+        "category": "filtering",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:35.221635",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Минус-слова в Яндекс Директе: настройка, списки и автоматизация в 2026",
+        "category": "filtering",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:35.221648",
+      "action": "Searching: Яндекс Директ расширения объявлений CTR увеличение",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:36.161283",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить (полный обзор)",
+        "category": "optimization",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:36.161318",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Расширения объявлений в Яндекс Директе",
+        "category": "optimization",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:36.161338",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Как повысить CTR объявлений в Яндекс Директ: эффективные методы увеличения клика",
+        "category": "optimization",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:36.161349",
+      "action": "Searching: Яндекс Директ новинки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:40.477463",
+      "action": "Yandex Direct research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 12
+      }
+    },
+    {
+      "timestamp": "2026-12-18T15:41:40.477502",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-18T15:41:40.477527",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 21,
+        "insights_by_platform": {
+          "Threads": 9,
+          "Yandex Direct": 12
+        },
+        "insights_by_category": {
+          "discovery": 3,
+          "monetization": 3,
+          "viral": 3,
+          "keywords": 3,
+          "bidding": 3,
+          "filtering": 3,
+          "optimization": 3
+        },
+        "top_categories": [
+          [
+            "discovery",
+            [
+              {
+                "id": 1,
+                "platform": "Threads",
+                "title": "Хештеги в Threads 2026: сколько ставить и какие работают | Viralmaxing",
+                "content": "January 24, 2025 - Как хэштеги влияют на алгоритм ранжированияЧитать далее · Хэштеги дают 10% охвата.",
+                "snippet": "January 24, 2025 - Как хэштеги влияют на алгоритм ранжированияЧитать далее · Хэштеги дают 10% охвата.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "discovery",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:28.199567",
+                "tags": [],
+                "source_url": "/go/v1/AVRf0WJhgFLUayVUDAHtxpR_x_5QXZGRHegwIXRrgCkQUZfw8TzRQeRzX9asnd5SlKcgZUHGUdSxR9mgJe85QAbtqs4tEhlSFS8rqmercl3RlK_otricYGw8FYGpIKyCpmJjvYfFaPLun2WXJs6cj2UN87e2t4Kl2TvugWB42Sn2vfcjm40yTXBgoslYvIM50auXIzevJw0wrvEtI-Ox786EDA"
+              },
+              {
+                "id": 2,
+                "platform": "Threads",
+                "title": "25+ способов продвижения в Threads* в 2026 году — как вести аккаунт и привлекать",
+                "content": "June 29, 2026 - Алгоритм и охваты. Threads работает как «ускоритель»: посты получают небольшой тестовый охват, и если люди активно реагируют — отвечают…",
+                "snippet": "June 29, 2026 - Алгоритм и охваты. Threads работает как «ускоритель»: посты получают небольшой тестовый охват, и если люди активно реагируют — отвечают…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "discovery",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:28.199616",
+                "tags": [],
+                "source_url": "/go/v1/AVRf0WJhgFLUayVUDAHtxpR_x_5QXZGRHegwIXRrgVG9_9fBJDyzTFc6Xsz7Ye4NASekh2SwbWDlk7MriPnIVNojZy9oz-dilzvOBDjgz_kyJqpp9PjEXwpbQRLyRAlLTDSwLysuM4DYkGcsyT6KwW-1nXsr8kauTQW585ef4HkDVhS_SFuUuTGamneg3k9mxgJje2OgU9S3Ig4"
+              },
+              {
+                "id": 3,
+                "platform": "Threads",
+                "title": "Алгоритмы социальных сетей в 2026 году: Instagram, TikTok, YouTube и Threads",
+                "content": "September 23, 2026 - Хэштеги могут помогать обозначать тему и связывать публикацию с определенным контекстом, но рассматривать их как самостоятельный способ…",
+                "snippet": "September 23, 2026 - Хэштеги могут помогать обозначать тему и связывать публикацию с определенным контекстом, но рассматривать их как самостоятельный способ…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "discovery",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:28.199645",
+                "tags": [],
+                "source_url": "/go/v1/AVRf0WJhgFLUayVUDAHtxpR_x_5QXZGRHegwIXRrgjaOrG93KWXQdDrTIgTEf4wYtfYl_FPWd1yujWXhP3x4IcR6g3r_ZFimsElLTSPvC8UnoqvivR4yAVmpJVsSn-0aEY3-BbzkTKvopi42i-3dXcp5iaNRzJznGGsGr3EJ5kzWUMyiDr4v0bnXqJOb1uqeYYszkBA2douJkNoK1Xp9_-qGFzbo_JR2X6HXyK6cXC27pTeGd_F5pvi8wDiixhzRkLaobBtGbYlKKE8pPCKy-uPVE70OvreVvqM0cBakFl0A"
+              }
+            ]
+          ],
+          [
+            "monetization",
+            [
+              {
+                "id": 4,
+                "platform": "Threads",
+                "title": "Как монетизировать Threads: способы заработка в 2026 году",
+                "content": "June 8, 2026 - Совмещение органического роста с начальной накруткой подписчиков ускоряет выход на монетизацию.",
+                "snippet": "June 8, 2026 - Совмещение органического роста с начальной накруткой подписчиков ускоряет выход на монетизацию.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "monetization",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:29.740539",
+                "tags": [],
+                "source_url": "/go/v1/Acg7cSk18dMaayVUDAFt8OMyTrEHX0MZ52e9f-w6gOxZScHlrKLL-1z6TySzgSkS8YPCKKCisuvYtcasOjmZwO4WMZiO8gKJiN34VUPFoWWNiDIRr88QqNCOKsngGSSr2ZYy_w-JVPJKL0RfT7Fec5wVHArsqt72CC7Py_JDUoH6mt_1rRdeHYUz5IpUKAZfkLwqU21Ft6mzLoST4qzh0iQ4bcwRCDKcVB4I"
+              },
+              {
+                "id": 5,
+                "platform": "Threads",
+                "title": "Threads: новая соцсеть, которая готова бросить вызов Twitter",
+                "content": "September 8, 2026 - В этой статье разберем, что делает Threads уникальной — и как ее использовать для роста аудитории и дохода.",
+                "snippet": "September 8, 2026 - В этой статье разберем, что делает Threads уникальной — и как ее использовать для роста аудитории и дохода.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "monetization",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:29.740586",
+                "tags": [],
+                "source_url": "/go/v1/Acg7cSk18dMaayVUDAFt8OMyTrEHX0MZ52e9f-w6geslHKNORNeXq4oBplT3MzwA-duqV58c19gJvGL7Ivsj-ItVaQ9t8ewJ65auEc-iHfff2F4VlHsR-VN2TVRlyrlXzpczBdhxgctKErGr2hhONExpwt5rtKdjmFrPL2aJJq-T5M5ut0qEi2dL4Pqp1hry2w0pnMmpJPbY20Y_9-2WO5wB"
+              },
+              {
+                "id": 6,
+                "platform": "Threads",
+                "title": "Как зарабатывать на Threads в 2026 году",
+                "content": "September 13, 2026 - По данным Meta, в июне 2026 года у платформы 500 миллионов месячных активных пользователей (MAU), а ежедневно заходят около 150 миллионов…",
+                "snippet": "September 13, 2026 - По данным Meta, в июне 2026 года у платформы 500 миллионов месячных активных пользователей (MAU), а ежедневно заходят около 150 миллионов…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "monetization",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:29.740611",
+                "tags": [],
+                "source_url": "/go/v1/Acg7cSk18dMaayVUDAFt8OMyTrEHX0MZ52e9f-w6glksH_yA8XWz62YO2yhyqQuRQ-LZSk7E2RhC4v5fxNV0Jvh1y_M4vYoGD0nxksDACZ4opq-nNKwYCd_JROKYiogJOjaKn_8CsHwpklHM8anwfIIBwrXs1KgTcX3Eg7JEdWPN_YkYfn2uR4jDOcbdBATW9AiOOydvv3U5P2rJifGFHWrJ7szK8Rh6MBgWTNg79m9DEEdGs3GiRWJ4b5b1BA"
+              }
+            ]
+          ],
+          [
+            "viral",
+            [
+              {
+                "id": 7,
+                "platform": "Threads",
+                "title": "ТОП-7 способов набрать подписчиков в Threads",
+                "content": "April 19, 2024 - Способ, который работает для продвижения в любой соцсети — создание вирусного контента.",
+                "snippet": "April 19, 2024 - Способ, который работает для продвижения в любой соцсети — создание вирусного контента.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "viral",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:30.913770",
+                "tags": [],
+                "source_url": "/go/v1/ARZawhxIKABgayVUDAECdm7iaEvAC4gHbgMyJJtBgL8j8VZkk1G_l_JYvCioXfi1edO4a5BWeB4rHCU2-LZH9Na-O6CSgeE5proHD9dXHZqR4DlaiFzZ-NGj8FQDZLpVRl0ZIBakUd-KhK5XIExZ_zaZ33y67dg-FdiPltQQEWPX6v-5v6pN4_7RlEwXagLljGbbY-odsnpSlnSBXp_6Uum7GDbxe1gh-k6Tm1r8Bg"
+              },
+              {
+                "id": 8,
+                "platform": "Threads",
+                "title": "Threads: обзор новой соцсети [хайп 2026?] + как скачать и пользоваться",
+                "content": "Набирай свою лояльную аудиторию из других соцсетей; Массфоловинг. Пока еще работает в Threads.",
+                "snippet": "Набирай свою лояльную аудиторию из других соцсетей; Массфоловинг. Пока еще работает в Threads.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "viral",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:30.913815",
+                "tags": [],
+                "source_url": "/go/v1/ARZawhxIKABgayVUDAECdm7iaEvAC4gHbgMyJJtBgU6yadm8zpJy3AhfWITa9MuO4ZDu5MDQ6KQTv2Ji2Hp6ZrxAkBhownm6EIaDMWs-7GBl49l1YmGoZwKyqwZP8HlhsYCRyYyC3oC-wpdI-kwtnG5igZqv07tMuyacdY7zjlk15fpKdZXN92OgLp-fy6kS_k-zRn6kbwOeBk3SLX_zlCoJ"
+              },
+              {
+                "id": 9,
+                "platform": "Threads",
+                "title": "Threads: новая соцсеть, которая готова бросить вызов Twitter",
+                "content": "September 8, 2026 - Threads — это не замена X и не клон Instagram, а отдельная площадка с собственным ритмом и логикой потребления контента.",
+                "snippet": "September 8, 2026 - Threads — это не замена X и не клон Instagram, а отдельная площадка с собственным ритмом и логикой потребления контента.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "viral",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T15:41:30.913839",
+                "tags": [],
+                "source_url": "/go/v1/ARZawhxIKABgayVUDAECdm7iaEvAC4gHbgMyJJtBglgmWYO-OLz7PTkamBU4aqcUR5eMlW65gOpMBlErdQNug_GASrXSl9xhoaTtte_JKoDopIztuHliZQwvIEkU7tqleWHWDQdnXzDgYIW85Z2aY5QJrciDwyROJq4dVQy06GY4b-m_kz2yjhK4C27OQ9eiZFLGRICyavcZ9xW5e91F68kD"
+              }
+            ]
+          ],
+          [
+            "keywords",
+            [
+              {
+                "id": 10,
+                "platform": "Yandex Direct",
+                "title": "Подбор ключевых слов для Яндекс Директа",
+                "content": "May 6, 2025 - Рассказываем, как собрать ключевые слова и фразы для Яндекс Директа.",
+                "snippet": "May 6, 2025 - Рассказываем, как собрать ключевые слова и фразы для Яндекс Директа.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "keywords",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T15:41:32.395786",
+                "tags": [],
+                "source_url": "/go/v1/ATiwNfNB7L1wayVUDAEsXrcPvG-X4mW6gp627XVmgC7aoy9MlXfYValLALbAHbq9mcf-DNO7sQK-qnp_1JudEKHnx6QfD2p9ClGfIbW9IIfVAtCoB7CSVCvUCcAFnROc3hMWtFYke_RvoL2vs7QDvI0Oe6CtJWVu7y1y9K9w5scOvyel6JDFEUrZal95KyKSj12k6hl4U_qiIMTYZBvBhMnv977o4wm8v3BYMRSTPymLeDTBPnjduLFAKlArpBSKkAV97CzR5ndmbCLGKal5D6ovafWDPTh8Wwf6bYbCGUPKCvnuWbYfkKgMqXNw1zyK1icv527PAQ"
+              },
+              {
+                "id": 11,
+                "platform": "Yandex Direct",
+                "title": "Яндекс Вордстат: как подобрать ключевые слова и узнать частотность запросов",
+                "content": "Если ввести запрос без операторов настройка директ, Вордстат покажет суммарный спрос, в который попадут и запросы о курсах, инструкциях, вакансиях…",
+                "snippet": "Если ввести запрос без операторов настройка директ, Вордстат покажет суммарный спрос, в который попадут и запросы о курсах, инструкциях, вакансиях…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "keywords",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T15:41:32.395829",
+                "tags": [],
+                "source_url": "/go/v1/ATiwNfNB7L1wayVUDAEsXrcPvG-X4mW6gp627XVmgYm_9SQGXWt7QzuB2mWjGF5j6snL6RcyXXxUwjCD9cpkayxhbiKlMbJxLqci8Nci7iY0V-gMz72fv6YChbzCOlAxvFftocF2DUF_UA22W-kVtHozs7U0uda2nBccF_-7-MGpqhOoe2l7IijoM28h5D_HLgzOU6kbJ8PJxA_6VlTSpeTbcwrxZrPnfHMTJOhAPkkgFadeLepgi5Vnt9gaCmbUdmdFcWIWWkBbCg"
+              },
+              {
+                "id": 12,
+                "platform": "Yandex Direct",
+                "title": "«Яндекс.Вордстат»: ключевые слова, статистика и запросы",
+                "content": "December 10, 2023 - Подбор ключевых слов Яндекс Директа и запуска рекламы: инструкция по работе с Вордстат, быстрый сбор запросов и советы по подбору",
+                "snippet": "December 10, 2023 - Подбор ключевых слов Яндекс Директа и запуска рекламы: инструкция по работе с Вордстат, быстрый сбор запросов и советы по подбору",
+                "summary": "",
+                "source_published_at": "",
+                "category": "keywords",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T15:41:32.395851",
+                "tags": [],
+                "source_url": "/go/v1/ATiwNfNB7L1wayVUDAEsXrcPvG-X4mW6gp627XVmghWByufSP3O8Lb8UJfdSw1wd8GCGpWYvtYmEhclkUh1mjTY1ZX2Al6i619DI5B4hhf-A1nOXwJblL4ObSnga-b9pO_B8400PAXZyK0JoRLsjImJMMaFn_r45KLLkQW1q8dvuEnTjcdnjHkc4EhilAcHLi6LB3QHOmARkPGNw4f4F"
+              }
+            ]
+          ],
+          [
+            "bidding",
+            [
+              {
+                "id": 13,
+                "platform": "Yandex Direct",
+                "title": "Стратегии в Яндекс.Директ: какие есть в 2026 году и как выбрать для задач бизнес",
+                "content": "January 8, 2026 - Доверьтесь автостратегиям — они работают лучше Как показывает практика, автоматический подбор ставок даёт лучшие результаты, нежели ручное…",
+                "snippet": "January 8, 2026 - Доверьтесь автостратегиям — они работают лучше Как показывает практика, автоматический подбор ставок даёт лучшие результаты, нежели ручное…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "bidding",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T15:41:33.943961",
+                "tags": [],
+                "source_url": "/go/v1/AaYZ5fPoEd2gayVUDAGIB0IXeM-cQ0dAuCMIETPhgOTHXhLrl2bme4ZawvUpabwMXGsgD6PDo0t4iNXFDpwjNAsAGFtFH16zyS2oT4k-2ppOALm8i56JuMbgt1_4CuVbt7MUEGVg4YnNGc7G_gzrgSTQubRvrkwncBAikAgz8EQcn_HInMvTjoDgprZSrlBbY3XPNfmoU6lcG6oqYUnzou892tqOqoYAVYYekIthQBPQ5koC"
+              },
+              {
+                "id": 14,
+                "platform": "Yandex Direct",
+                "title": "Стратегии Яндекс Директ в 2026: полный гайд по выбору и настройке",
+                "content": "Оптимизация не по той цели. Стратегия работает с теми целями, которые выбрал рекламодатель.",
+                "snippet": "Оптимизация не по той цели. Стратегия работает с теми целями, которые выбрал рекламодатель.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "bidding",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T15:41:33.944022",
+                "tags": [],
+                "source_url": "/go/v1/AaYZ5fPoEd2gayVUDAGIB0IXeM-cQ0dAuCMIETPhgTaT65MxvL2CR9B0SaHsvKNw0djfIXz4N2RfKrjfhRkaaWL00-pHdbq9gDIn1mpYAlzPVTdSiBTnOKpOLjBm_k6iJnzrWMm2ynCUrVSD0ZYC4LGu9Y9LyUsRISP0FYm_it7XIt3_rzj0UVW0MEQWaCenN7GeJcc3r4xMsyUlPta9TX7Q0rVGhIGOb-JIg75mqm99MZcUwDq_5jwXBVDhSvYSl_6g9KhzI1mH1vQYO79zAw"
+              },
+              {
+                "id": 15,
+                "platform": "Yandex Direct",
+                "title": "Систематизация и масштабирование результатов: как оптимизировать ставки в Яндекс",
+                "content": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+                "snippet": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "bidding",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T15:41:33.944055",
+                "tags": [],
+                "source_url": "/go/v1/AaYZ5fPoEd2gayVUDAGIB0IXeM-cQ0dAuCMIETPhgsp2M5BtTcRFeRUH3tgVAoObXdGZHLs6Gw1mBB1AkMwQ_KDe6U2LkVnDyqju4jslEkKiBuMRQ0gUkjHmtjs4HSu5mZ6IPNSKfhcfqbd8fd68jYgtg04rS-b-aC_Ekkm7VmntSrrjvWxrh2HxAdxrLOCjvg1oRpyxR061kpZ2t1jXUsiOw8KfBoURN4TeKO-BTKni3AOH5QRfKxqWEHag497lBxcLKTb--0AXf6RyyM6KWrVFD69vT_ZgGzhsB9qxMLAm-eUu9ZIeagA"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "Threads",
+      "title": "Хештеги в Threads 2026: сколько ставить и какие работают | Viralmaxing",
+      "content": "January 24, 2025 - Как хэштеги влияют на алгоритм ранжированияЧитать далее · Хэштеги дают 10% охвата.",
+      "snippet": "January 24, 2025 - Как хэштеги влияют на алгоритм ранжированияЧитать далее · Хэштеги дают 10% охвата.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "discovery",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:28.199567",
+      "tags": [],
+      "source_url": "/go/v1/AVRf0WJhgFLUayVUDAHtxpR_x_5QXZGRHegwIXRrgCkQUZfw8TzRQeRzX9asnd5SlKcgZUHGUdSxR9mgJe85QAbtqs4tEhlSFS8rqmercl3RlK_otricYGw8FYGpIKyCpmJjvYfFaPLun2WXJs6cj2UN87e2t4Kl2TvugWB42Sn2vfcjm40yTXBgoslYvIM50auXIzevJw0wrvEtI-Ox786EDA"
+    },
+    {
+      "id": 2,
+      "platform": "Threads",
+      "title": "25+ способов продвижения в Threads* в 2026 году — как вести аккаунт и привлекать",
+      "content": "June 29, 2026 - Алгоритм и охваты. Threads работает как «ускоритель»: посты получают небольшой тестовый охват, и если люди активно реагируют — отвечают…",
+      "snippet": "June 29, 2026 - Алгоритм и охваты. Threads работает как «ускоритель»: посты получают небольшой тестовый охват, и если люди активно реагируют — отвечают…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "discovery",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:28.199616",
+      "tags": [],
+      "source_url": "/go/v1/AVRf0WJhgFLUayVUDAHtxpR_x_5QXZGRHegwIXRrgVG9_9fBJDyzTFc6Xsz7Ye4NASekh2SwbWDlk7MriPnIVNojZy9oz-dilzvOBDjgz_kyJqpp9PjEXwpbQRLyRAlLTDSwLysuM4DYkGcsyT6KwW-1nXsr8kauTQW585ef4HkDVhS_SFuUuTGamneg3k9mxgJje2OgU9S3Ig4"
+    },
+    {
+      "id": 3,
+      "platform": "Threads",
+      "title": "Алгоритмы социальных сетей в 2026 году: Instagram, TikTok, YouTube и Threads",
+      "content": "September 23, 2026 - Хэштеги могут помогать обозначать тему и связывать публикацию с определенным контекстом, но рассматривать их как самостоятельный способ…",
+      "snippet": "September 23, 2026 - Хэштеги могут помогать обозначать тему и связывать публикацию с определенным контекстом, но рассматривать их как самостоятельный способ…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "discovery",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:28.199645",
+      "tags": [],
+      "source_url": "/go/v1/AVRf0WJhgFLUayVUDAHtxpR_x_5QXZGRHegwIXRrgjaOrG93KWXQdDrTIgTEf4wYtfYl_FPWd1yujWXhP3x4IcR6g3r_ZFimsElLTSPvC8UnoqvivR4yAVmpJVsSn-0aEY3-BbzkTKvopi42i-3dXcp5iaNRzJznGGsGr3EJ5kzWUMyiDr4v0bnXqJOb1uqeYYszkBA2douJkNoK1Xp9_-qGFzbo_JR2X6HXyK6cXC27pTeGd_F5pvi8wDiixhzRkLaobBtGbYlKKE8pPCKy-uPVE70OvreVvqM0cBakFl0A"
+    },
+    {
+      "id": 4,
+      "platform": "Threads",
+      "title": "Как монетизировать Threads: способы заработка в 2026 году",
+      "content": "June 8, 2026 - Совмещение органического роста с начальной накруткой подписчиков ускоряет выход на монетизацию.",
+      "snippet": "June 8, 2026 - Совмещение органического роста с начальной накруткой подписчиков ускоряет выход на монетизацию.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "monetization",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:29.740539",
+      "tags": [],
+      "source_url": "/go/v1/Acg7cSk18dMaayVUDAFt8OMyTrEHX0MZ52e9f-w6gOxZScHlrKLL-1z6TySzgSkS8YPCKKCisuvYtcasOjmZwO4WMZiO8gKJiN34VUPFoWWNiDIRr88QqNCOKsngGSSr2ZYy_w-JVPJKL0RfT7Fec5wVHArsqt72CC7Py_JDUoH6mt_1rRdeHYUz5IpUKAZfkLwqU21Ft6mzLoST4qzh0iQ4bcwRCDKcVB4I"
+    },
+    {
+      "id": 5,
+      "platform": "Threads",
+      "title": "Threads: новая соцсеть, которая готова бросить вызов Twitter",
+      "content": "September 8, 2026 - В этой статье разберем, что делает Threads уникальной — и как ее использовать для роста аудитории и дохода.",
+      "snippet": "September 8, 2026 - В этой статье разберем, что делает Threads уникальной — и как ее использовать для роста аудитории и дохода.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "monetization",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:29.740586",
+      "tags": [],
+      "source_url": "/go/v1/Acg7cSk18dMaayVUDAFt8OMyTrEHX0MZ52e9f-w6geslHKNORNeXq4oBplT3MzwA-duqV58c19gJvGL7Ivsj-ItVaQ9t8ewJ65auEc-iHfff2F4VlHsR-VN2TVRlyrlXzpczBdhxgctKErGr2hhONExpwt5rtKdjmFrPL2aJJq-T5M5ut0qEi2dL4Pqp1hry2w0pnMmpJPbY20Y_9-2WO5wB"
+    },
+    {
+      "id": 6,
+      "platform": "Threads",
+      "title": "Как зарабатывать на Threads в 2026 году",
+      "content": "September 13, 2026 - По данным Meta, в июне 2026 года у платформы 500 миллионов месячных активных пользователей (MAU), а ежедневно заходят около 150 миллионов…",
+      "snippet": "September 13, 2026 - По данным Meta, в июне 2026 года у платформы 500 миллионов месячных активных пользователей (MAU), а ежедневно заходят около 150 миллионов…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "monetization",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:29.740611",
+      "tags": [],
+      "source_url": "/go/v1/Acg7cSk18dMaayVUDAFt8OMyTrEHX0MZ52e9f-w6glksH_yA8XWz62YO2yhyqQuRQ-LZSk7E2RhC4v5fxNV0Jvh1y_M4vYoGD0nxksDACZ4opq-nNKwYCd_JROKYiogJOjaKn_8CsHwpklHM8anwfIIBwrXs1KgTcX3Eg7JEdWPN_YkYfn2uR4jDOcbdBATW9AiOOydvv3U5P2rJifGFHWrJ7szK8Rh6MBgWTNg79m9DEEdGs3GiRWJ4b5b1BA"
+    },
+    {
+      "id": 7,
+      "platform": "Threads",
+      "title": "ТОП-7 способов набрать подписчиков в Threads",
+      "content": "April 19, 2024 - Способ, который работает для продвижения в любой соцсети — создание вирусного контента.",
+      "snippet": "April 19, 2024 - Способ, который работает для продвижения в любой соцсети — создание вирусного контента.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "viral",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:30.913770",
+      "tags": [],
+      "source_url": "/go/v1/ARZawhxIKABgayVUDAECdm7iaEvAC4gHbgMyJJtBgL8j8VZkk1G_l_JYvCioXfi1edO4a5BWeB4rHCU2-LZH9Na-O6CSgeE5proHD9dXHZqR4DlaiFzZ-NGj8FQDZLpVRl0ZIBakUd-KhK5XIExZ_zaZ33y67dg-FdiPltQQEWPX6v-5v6pN4_7RlEwXagLljGbbY-odsnpSlnSBXp_6Uum7GDbxe1gh-k6Tm1r8Bg"
+    },
+    {
+      "id": 8,
+      "platform": "Threads",
+      "title": "Threads: обзор новой соцсети [хайп 2026?] + как скачать и пользоваться",
+      "content": "Набирай свою лояльную аудиторию из других соцсетей; Массфоловинг. Пока еще работает в Threads.",
+      "snippet": "Набирай свою лояльную аудиторию из других соцсетей; Массфоловинг. Пока еще работает в Threads.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "viral",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:30.913815",
+      "tags": [],
+      "source_url": "/go/v1/ARZawhxIKABgayVUDAECdm7iaEvAC4gHbgMyJJtBgU6yadm8zpJy3AhfWITa9MuO4ZDu5MDQ6KQTv2Ji2Hp6ZrxAkBhownm6EIaDMWs-7GBl49l1YmGoZwKyqwZP8HlhsYCRyYyC3oC-wpdI-kwtnG5igZqv07tMuyacdY7zjlk15fpKdZXN92OgLp-fy6kS_k-zRn6kbwOeBk3SLX_zlCoJ"
+    },
+    {
+      "id": 9,
+      "platform": "Threads",
+      "title": "Threads: новая соцсеть, которая готова бросить вызов Twitter",
+      "content": "September 8, 2026 - Threads — это не замена X и не клон Instagram, а отдельная площадка с собственным ритмом и логикой потребления контента.",
+      "snippet": "September 8, 2026 - Threads — это не замена X и не клон Instagram, а отдельная площадка с собственным ритмом и логикой потребления контента.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "viral",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T15:41:30.913839",
+      "tags": [],
+      "source_url": "/go/v1/ARZawhxIKABgayVUDAECdm7iaEvAC4gHbgMyJJtBglgmWYO-OLz7PTkamBU4aqcUR5eMlW65gOpMBlErdQNug_GASrXSl9xhoaTtte_JKoDopIztuHliZQwvIEkU7tqleWHWDQdnXzDgYIW85Z2aY5QJrciDwyROJq4dVQy06GY4b-m_kz2yjhK4C27OQ9eiZFLGRICyavcZ9xW5e91F68kD"
+    },
+    {
+      "id": 10,
+      "platform": "Yandex Direct",
+      "title": "Подбор ключевых слов для Яндекс Директа",
+      "content": "May 6, 2025 - Рассказываем, как собрать ключевые слова и фразы для Яндекс Директа.",
+      "snippet": "May 6, 2025 - Рассказываем, как собрать ключевые слова и фразы для Яндекс Директа.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "keywords",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:32.395786",
+      "tags": [],
+      "source_url": "/go/v1/ATiwNfNB7L1wayVUDAEsXrcPvG-X4mW6gp627XVmgC7aoy9MlXfYValLALbAHbq9mcf-DNO7sQK-qnp_1JudEKHnx6QfD2p9ClGfIbW9IIfVAtCoB7CSVCvUCcAFnROc3hMWtFYke_RvoL2vs7QDvI0Oe6CtJWVu7y1y9K9w5scOvyel6JDFEUrZal95KyKSj12k6hl4U_qiIMTYZBvBhMnv977o4wm8v3BYMRSTPymLeDTBPnjduLFAKlArpBSKkAV97CzR5ndmbCLGKal5D6ovafWDPTh8Wwf6bYbCGUPKCvnuWbYfkKgMqXNw1zyK1icv527PAQ"
+    },
+    {
+      "id": 11,
+      "platform": "Yandex Direct",
+      "title": "Яндекс Вордстат: как подобрать ключевые слова и узнать частотность запросов",
+      "content": "Если ввести запрос без операторов настройка директ, Вордстат покажет суммарный спрос, в который попадут и запросы о курсах, инструкциях, вакансиях…",
+      "snippet": "Если ввести запрос без операторов настройка директ, Вордстат покажет суммарный спрос, в который попадут и запросы о курсах, инструкциях, вакансиях…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "keywords",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:32.395829",
+      "tags": [],
+      "source_url": "/go/v1/ATiwNfNB7L1wayVUDAEsXrcPvG-X4mW6gp627XVmgYm_9SQGXWt7QzuB2mWjGF5j6snL6RcyXXxUwjCD9cpkayxhbiKlMbJxLqci8Nci7iY0V-gMz72fv6YChbzCOlAxvFftocF2DUF_UA22W-kVtHozs7U0uda2nBccF_-7-MGpqhOoe2l7IijoM28h5D_HLgzOU6kbJ8PJxA_6VlTSpeTbcwrxZrPnfHMTJOhAPkkgFadeLepgi5Vnt9gaCmbUdmdFcWIWWkBbCg"
+    },
+    {
+      "id": 12,
+      "platform": "Yandex Direct",
+      "title": "«Яндекс.Вордстат»: ключевые слова, статистика и запросы",
+      "content": "December 10, 2023 - Подбор ключевых слов Яндекс Директа и запуска рекламы: инструкция по работе с Вордстат, быстрый сбор запросов и советы по подбору",
+      "snippet": "December 10, 2023 - Подбор ключевых слов Яндекс Директа и запуска рекламы: инструкция по работе с Вордстат, быстрый сбор запросов и советы по подбору",
+      "summary": "",
+      "source_published_at": "",
+      "category": "keywords",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:32.395851",
+      "tags": [],
+      "source_url": "/go/v1/ATiwNfNB7L1wayVUDAEsXrcPvG-X4mW6gp627XVmghWByufSP3O8Lb8UJfdSw1wd8GCGpWYvtYmEhclkUh1mjTY1ZX2Al6i619DI5B4hhf-A1nOXwJblL4ObSnga-b9pO_B8400PAXZyK0JoRLsjImJMMaFn_r45KLLkQW1q8dvuEnTjcdnjHkc4EhilAcHLi6LB3QHOmARkPGNw4f4F"
+    },
+    {
+      "id": 13,
+      "platform": "Yandex Direct",
+      "title": "Стратегии в Яндекс.Директ: какие есть в 2026 году и как выбрать для задач бизнес",
+      "content": "January 8, 2026 - Доверьтесь автостратегиям — они работают лучше Как показывает практика, автоматический подбор ставок даёт лучшие результаты, нежели ручное…",
+      "snippet": "January 8, 2026 - Доверьтесь автостратегиям — они работают лучше Как показывает практика, автоматический подбор ставок даёт лучшие результаты, нежели ручное…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "bidding",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:33.943961",
+      "tags": [],
+      "source_url": "/go/v1/AaYZ5fPoEd2gayVUDAGIB0IXeM-cQ0dAuCMIETPhgOTHXhLrl2bme4ZawvUpabwMXGsgD6PDo0t4iNXFDpwjNAsAGFtFH16zyS2oT4k-2ppOALm8i56JuMbgt1_4CuVbt7MUEGVg4YnNGc7G_gzrgSTQubRvrkwncBAikAgz8EQcn_HInMvTjoDgprZSrlBbY3XPNfmoU6lcG6oqYUnzou892tqOqoYAVYYekIthQBPQ5koC"
+    },
+    {
+      "id": 14,
+      "platform": "Yandex Direct",
+      "title": "Стратегии Яндекс Директ в 2026: полный гайд по выбору и настройке",
+      "content": "Оптимизация не по той цели. Стратегия работает с теми целями, которые выбрал рекламодатель.",
+      "snippet": "Оптимизация не по той цели. Стратегия работает с теми целями, которые выбрал рекламодатель.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "bidding",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:33.944022",
+      "tags": [],
+      "source_url": "/go/v1/AaYZ5fPoEd2gayVUDAGIB0IXeM-cQ0dAuCMIETPhgTaT65MxvL2CR9B0SaHsvKNw0djfIXz4N2RfKrjfhRkaaWL00-pHdbq9gDIn1mpYAlzPVTdSiBTnOKpOLjBm_k6iJnzrWMm2ynCUrVSD0ZYC4LGu9Y9LyUsRISP0FYm_it7XIt3_rzj0UVW0MEQWaCenN7GeJcc3r4xMsyUlPta9TX7Q0rVGhIGOb-JIg75mqm99MZcUwDq_5jwXBVDhSvYSl_6g9KhzI1mH1vQYO79zAw"
+    },
+    {
+      "id": 15,
+      "platform": "Yandex Direct",
+      "title": "Систематизация и масштабирование результатов: как оптимизировать ставки в Яндекс",
+      "content": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+      "snippet": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "bidding",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:33.944055",
+      "tags": [],
+      "source_url": "/go/v1/AaYZ5fPoEd2gayVUDAGIB0IXeM-cQ0dAuCMIETPhgsp2M5BtTcRFeRUH3tgVAoObXdGZHLs6Gw1mBB1AkMwQ_KDe6U2LkVnDyqju4jslEkKiBuMRQ0gUkjHmtjs4HSu5mZ6IPNSKfhcfqbd8fd68jYgtg04rS-b-aC_Ekkm7VmntSrrjvWxrh2HxAdxrLOCjvg1oRpyxR061kpZ2t1jXUsiOw8KfBoURN4TeKO-BTKni3AOH5QRfKxqWEHag497lBxcLKTb--0AXf6RyyM6KWrVFD69vT_ZgGzhsB9qxMLAm-eUu9ZIeagA"
+    },
+    {
+      "id": 16,
+      "platform": "Yandex Direct",
+      "title": "Минус-слова для Яндекс Директа: что это такое, как подобрать и добавить минус-фр",
+      "content": "April 21, 2026 - Пример. Если добавить минус-слово «скачать», объявление не будет показываться по любым запросам с этим словом — например, «скачать прайс».",
+      "snippet": "April 21, 2026 - Пример. Если добавить минус-слово «скачать», объявление не будет показываться по любым запросам с этим словом — например, «скачать прайс».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "filtering",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:35.221561",
+      "tags": [],
+      "source_url": "/go/v1/AYVjItlvufrLayVUDAG_bdJcthXN6Cj60mCcHBdHgmBUNeX1H9YucO8u-Uu2iwT7TnPZFWpNUlGto_gBUlFh23n-BmXgi4iIXbD65PrahAk0IRt29tOHWdo357v4YBNOh11sQdTIYUTR8iSqojpaGRaQMbsvGXsRtDhCg0ydUN0uKJTCMPwF1Fibl8_9-y2wGFRdvh8cd8aitZg7JUe3xB3JPxB9d0sqaQAsdC0bJDl7_bQ53c426Whrzi2clgdsz1paA9YLd1IM"
+    },
+    {
+      "id": 17,
+      "platform": "Yandex Direct",
+      "title": "Список минус-слов для Яндекс.Директ | Rose Digital",
+      "content": "December 18, 2024 - Практическое руководство: готовый список минус-слов для Яндекс.Директ, правила сбора, сегментации и обновления ✓ Снижайте расход и…",
+      "snippet": "December 18, 2024 - Практическое руководство: готовый список минус-слов для Яндекс.Директ, правила сбора, сегментации и обновления ✓ Снижайте расход и…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "filtering",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:35.221607",
+      "tags": [],
+      "source_url": "/go/v1/AYVjItlvufrLayVUDAG_bdJcthXN6Cj60mCcHBdHhKDq5l73J16u5VkiRnkqeG1podo5HOzfP7G3eAqYi6GHupsgvICb975nXAGnnWZObpAAhL_qg1ekVtaphti42PeZjePrHrVWRVEzK3EZm7LqmlivRlTzVjeyRmbGmfiqATEIj-Z2LkVcqNSKjfGU1Izg31u1SaU_gkZ3zB_lP3kD_MkMxH-kiTZLRXLmQyy4fIzUO8EG"
+    },
+    {
+      "id": 18,
+      "platform": "Yandex Direct",
+      "title": "Минус-слова в Яндекс Директе: настройка, списки и автоматизация в 2026",
+      "content": "February 18, 2026 - В минус-фразе использована не та часть речи · Пример: запрос , минус-фраза: —…",
+      "snippet": "February 18, 2026 - В минус-фразе использована не та часть речи · Пример: запрос , минус-фраза: —…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "filtering",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:35.221629",
+      "tags": [],
+      "source_url": "/go/v1/AYVjItlvufrLayVUDAG_bdJcthXN6Cj60mCcHBdHhUsacFTIiaySt1RRUPZiPOJmMLP5NGYvdA392ktRRGhjT9a8T97evz442lLf3A5-LjqcnRawwclwKtQUYDblVQOGb20ygy8zYAuEoozvsqEjlmiZb0iL4STYvJ_aq-FcrxCPEZxKhuKK-mHXoLOHv069Q-GMGV6gl_du4jyvIwWB_bVRZYXpnsuCdTMqAzUa_dNlo153a-bJXSYFd4-mD5VP11zLXrNNRCRFAg"
+    },
+    {
+      "id": 19,
+      "platform": "Yandex Direct",
+      "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить (полный обзор)",
+      "content": "December 25, 2024 - Один из наиболее простых и эффективных способов увеличить CTR объявлений — проработать дополнительные элементы, или расширения.",
+      "snippet": "December 25, 2024 - Один из наиболее простых и эффективных способов увеличить CTR объявлений — проработать дополнительные элементы, или расширения.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "optimization",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:36.161266",
+      "tags": [],
+      "source_url": "/go/v1/AVelfe6hlVlvayVUDAF1-2j5k0wGoNpV5393NUCxgPLdJmVcTEVVFSYW5gHVLP5PYOMKY8M_Vxhmzzo2S-TrcDgJ338gHjS0NtPaYo6Tu1eqILpORxfNcZU8U8_KdDYX4EbvoD5OG_p7X8hP39NecM2svFGTBNqMeAr3fE1AbEH_lcEtI4htOPY_g0s5FU9kHW4ZY3MuovP2MKP3JUUSFZwcsv1AxRkpA4_zeBWrWneVgZNSy-tDTvxhZO8cWefrtZcsmfnInd0kodkdfjNreqcPAy_38LgE"
+    },
+    {
+      "id": 20,
+      "platform": "Yandex Direct",
+      "title": "Расширения объявлений в Яндекс Директе",
+      "content": "August 8, 2026 - Пример с цифрами: что дают расширения: Объявление стало занимать втрое больше места в выдаче. CTR поднялся до 9%.",
+      "snippet": "August 8, 2026 - Пример с цифрами: что дают расширения: Объявление стало занимать втрое больше места в выдаче. CTR поднялся до 9%.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "optimization",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:36.161310",
+      "tags": [],
+      "source_url": "/go/v1/AVelfe6hlVlvayVUDAF1-2j5k0wGoNpV5393NUCxgQstV03WoQSuzjAms06CR-zYBOm4Q3lXo6QZlw0NFPZs_vf34xHc8NfwQig43nwDp7eFLXDxIZpZ_0AtEgQ33ypZ29AdMcuEBxSIksBWAv0Nt4hnW_Ghb_3THVj2-okAEeY5W31MLLHmWUL2Xx6wIGGZIY75Ck6rPL4SnjdjtRCRlth8hZ2GYtph81fWe5HiR5dzpGHfkfFHVCA-vCo9_MzgnncM"
+    },
+    {
+      "id": 21,
+      "platform": "Yandex Direct",
+      "title": "Как повысить CTR объявлений в Яндекс Директ: эффективные методы увеличения клика",
+      "content": "September 16, 2024 - Расширения: быстрые ссылки, уточнения и визитки увеличивают видимость.",
+      "snippet": "September 16, 2024 - Расширения: быстрые ссылки, уточнения и визитки увеличивают видимость.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "optimization",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T15:41:36.161332",
+      "tags": [],
+      "source_url": "/go/v1/AVelfe6hlVlvayVUDAF1-2j5k0wGoNpV5393NUCxgvc5Fp7Jm0EGsHn8YhSV5SAJSMnOluZ4q1_eosrZCXvE-LuMFprW256cDcoBu-ZBNoAhkMjsoHWNT63L7qOfIMYiaAipLwVi5hNszKcnP-b_nd5Hhs4fIp4iNCemUHoOaVIL4DHlPXGQxAZ_d2us3T7jzwzcCnI6w-IxATE9n8mpNxeLsJTotgU"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 21,
+    "insights_found": 21
+  },
+  "ended_at": "2026-12-18T15:41:40.477901"
+}
