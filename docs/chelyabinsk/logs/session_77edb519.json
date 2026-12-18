@@ -1,0 +1,1074 @@
+{
+  "session_id": "77edb519",
+  "started_at": "2026-12-18T21:42:47.787897",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-18T21:42:47.787921",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "77edb519",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:47.787971",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:47.787987",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:48.977225",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В «Транснефти» прокомментировали взрыв на нефтебазе под Челябинском - 18 декабря",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:48.977265",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:48.977289",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:48.977302",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:51.116981",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:51.117024",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:51.117047",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:51.117061",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:53.141183",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:53.141230",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске прозвучали похожие на взрывы звуки - 17 декабря 2026 | 74.ру",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:53.141256",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:53.141270",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:54.956320",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:42:56.802079",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:07.607338",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Было громко: авария и пожар произошли на нефтебазе в ...",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:07.607381",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 10
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:07.607402",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:07.607418",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:08.947277",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:08.947319",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте - 17 д",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:08.947345",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:08.947359",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:10.178063",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске прозвучали похожие на взрывы звуки - 17 декабря 2026 | 74.ру",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:10.178114",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:10.178149",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:10.178168",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:12.129078",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Почему жители Колхозного в Челябинске возмутились планами реновации - 17 декабря",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:12.129120",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте - 17 д",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:12.129145",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске подразделение ГАИ приостановило работу из-за сбоя",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:12.129159",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:13.699626",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:14.707915",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Жители частного сектора Челябинска взбунтовались против реновации | РИА «Европей",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:14.707959",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинске арестовали мужчину, напавшего на женщину с младенцем в подъезде / 1",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:14.707985",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дорожники предупредили о неблагоприятной погоде на трассах Челябинской области —",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:14.708001",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 12
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:14.708015",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:14.708056",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:28.079213",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:42.272196",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:43.868621",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:50.975536",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "После потепления Южный Урал накроют морозы до −27 °С",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:50.975575",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 1
+      }
+    },
+    {
+      "timestamp": "2026-12-18T21:43:50.975591",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-18T21:43:50.975623",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 23,
+        "insights_by_platform": {
+          "ЧП и происшествия": 10,
+          "Городские события": 12,
+          "Общество и жизнь": 1
+        },
+        "insights_by_category": {
+          "incidents": 3,
+          "accidents": 4,
+          "crime": 3,
+          "news": 6,
+          "highlights": 3,
+          "government": 3,
+          "regional": 1
+        },
+        "top_categories": [
+          [
+            "news",
+            [
+              {
+                "id": 11,
+                "platform": "Городские события",
+                "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+                "content": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+                "snippet": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:08.947256",
+                "tags": [],
+                "source_url": "/go/v1/AQ-CZiHa0UaNayWo5AEPin8MOIhTqY-XipUCJH-mgZblI-CH6hzqHMpN34amAakdyRp9a1dVJw3BiD4OhsQvdOXPR-mIYGMUQZQJvh5Z4yDUiqH-cPjudhgy5dfLfAjtAR_paNDn-W0lJ3rJefrAATLeC9fEdjW32phwsk0hXfJQ2fmcEVVHXM1HLv6FZFTdBTJKcKkEjOT-Bunvr8sFY22mWA8"
+              },
+              {
+                "id": 12,
+                "platform": "Городские события",
+                "title": "В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте - 17 д",
+                "content": "2 days ago - Все новости · В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте · В T‑Банке массовый сбой — люди не могут зайти в…",
+                "snippet": "2 days ago - Все новости · В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте · В T‑Банке массовый сбой — люди не могут зайти в…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:08.947311",
+                "tags": [],
+                "source_url": "/go/v1/AQ-CZiHa0UaNayWo5AEPin8MOIhTqY-XipUCJH-mgk1iLOczGeFRegj1iRuy6c21xt7i4BiAxBDhs25j9RQVHFIzkRPU4_HvyZa6Vf2lJdLSgXTKXUHTzViO8B81H_HY8nvZ5tkJ3Qxv8GL9dQ6WcyROeq5SSGUT1AtXZwvoc9i3bB9J1ScbI3yx2613ak2ETq974rv0tG9ibGAL45Sg5roHOQM"
+              },
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+                "content": "9 hours ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+                "snippet": "9 hours ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:08.947336",
+                "tags": [],
+                "source_url": "/go/v1/AQ-CZiHa0UaNayWo5AEPin8MOIhTqY-XipUCJH-mg0JtuYTIxZRf3mcVnuvOzNT8p9Hrys58ii4WvOkDjyxyvkrfQLEeDTd-FaYR1eaZtDxB_adjqelv3b5sK6dK3eWVnaEb10PUUZzEdbQmxjsPDnNRhh1w9BZQG7bK9QgplvR-tQLs0JPrTNvZDRSY-wIcTzJjnmIywqU_RsDfVqb7Aw"
+              },
+              {
+                "id": 20,
+                "platform": "Городские события",
+                "title": "Жители частного сектора Челябинска взбунтовались против реновации | РИА «Европей",
+                "content": "11 hours ago - Главные новостиЖители частного сектора Челябинска взбунтовались против реновацииГенпрокуратура подала иск к бывшему…",
+                "snippet": "11 hours ago - Главные новостиЖители частного сектора Челябинска взбунтовались против реновацииГенпрокуратура подала иск к бывшему…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:14.707887",
+                "tags": [],
+                "source_url": "/go/v1/Ad5wqgrDoxYWayWo5AHxekWEbcBm2Jx3_WQMa0JQgXFM-n_LfPsErUa7VdAXRN6Jkf5-Oh9l-LBbfSnY00wEnzml7cCO3ODu8QLdaP1VarAFnNH_EJ4Xd5IYszgBmRFc_qHWip-c2ip9lYXwj7r51Nf6x082Pbs2GGJMrJZ11NDzmChLotwYl3hZ5id2A4mucFBTQUREpfH5_m5fpfZCGf2csPd9hsj_OEJKmIz8l01vgRvBXCRFsaO0OZsx-jjtn6AcmAknxggRuZqoRa0hpdnAnZU03NRmauCGEE0AZLPlK2ekDQ"
+              },
+              {
+                "id": 21,
+                "platform": "Городские события",
+                "title": "В Челябинске арестовали мужчину, напавшего на женщину с младенцем в подъезде / 1",
+                "content": "12 hours ago - В Челябинске отправили в СИЗО мужчину, который напал на молодую маму в подъезде и пытался ее задушить.",
+                "snippet": "12 hours ago - В Челябинске отправили в СИЗО мужчину, который напал на молодую маму в подъезде и пытался ее задушить.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:14.707949",
+                "tags": [],
+                "source_url": "/go/v1/Ad5wqgrDoxYWayWo5AHxekWEbcBm2Jx3_WQMa0JQgtIaqzePucecawVoGeD8DBkW0kBUoOAhP1UH43UJBQHcsFFCDufNSaA-LA8W-XPwi0ySqxJdys0ePCNR7vxmpQWsuJ6j2-a8CTPFXvPIs-KyzA0GBkYrxwi9lHOUlnLmR0kEda59RXGpBxCtet-xLGsO_Z5WNSq7qsrqf0vcPXU0DQ"
+              },
+              {
+                "id": 22,
+                "platform": "Городские события",
+                "title": "Дорожники предупредили о неблагоприятной погоде на трассах Челябинской области —",
+                "content": "14 hours ago - В Челябинской и Курганских областях дорожники в пятницу, 18 декабря перешли в режим повышенной готовности из-за неблагоприятных…",
+                "snippet": "14 hours ago - В Челябинской и Курганских областях дорожники в пятницу, 18 декабря перешли в режим повышенной готовности из-за неблагоприятных…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:14.707976",
+                "tags": [],
+                "source_url": "/go/v1/Ad5wqgrDoxYWayWo5AHxekWEbcBm2Jx3_WQMa0JQg69NHGc2hjYsf_6oD1CgZ9I2PBMJv43bOQSE049KU1jcyQ0e7JI5lQunVGp9vNmHTNer-y-jRfFgQHyUXy30HXdR6EZ4EupLqjAzO2KqpagEQjSpjipi9c0rq4iwfpVcw5Gv-zYD55qRT3bRDXt5BjrGPnSGI-0X2x53O2DI1ef9Euv76ok8vFcTWmo718WxlVgxP3S2fh1v3W7MPl17nQWLfBcCEJyHOYoMS-VkhycwQSVzAr_8bBxhRd-RkXp6m3TwbxNiuIjIsDGGs2lwLPaPggg"
+              }
+            ]
+          ],
+          [
+            "accidents",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+                "content": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+                "snippet": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:51.116963",
+                "tags": [],
+                "source_url": "/go/v1/AcHXvsq1sA2GayWoqAF-Ov-bRKSWLquLA8SOn2nBgWCk7bZsL-_H0T7cvE5f1wO4CtyGV7bs91A5CSAFu8n0vibtTHiloocqk4iiaV6wmDoZsAJAXyQ8BhYmHpmyEJgyVEEN18itmgTkqMuqjLqJ0Lwwl5RyxO0vjHIIiaRgiFv5Q8WRZotEXfppm7ZeEprgCKvOtXt2RTTPCBMtD77rxyfzlgk"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+                "content": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+                "snippet": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:51.117017",
+                "tags": [],
+                "source_url": "/go/v1/AcHXvsq1sA2GayWoqAF-Ov-bRKSWLquLA8SOn2nBgyFyJxDfk_uMV4zg7qUMlbvRsjUdefWJ3Itd4O9xkAyKR3Q4staRkJ3C07HOnEh1MZoeVbHzU_XO30n7GWmk0zDHgAL4NYMnY4unz0A42bPyIaDwmI3n5lqXyNRgxRn_5ugTVtORpxUSudktJKiXGbJq3hyvVP-n-7BW0KwIBlZXD47X2ws"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+                "content": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+                "snippet": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:51.117040",
+                "tags": [],
+                "source_url": "/go/v1/AcHXvsq1sA2GayWoqAF-Ov-bRKSWLquLA8SOn2nBh6UbIfxp77l3RocwexeT7hETa8h2M9dmnA3voyz-_0QeWYfPN7TPYiHtZT8ldLBvG7unSj1JH7PvHmEpBrAfD2p-sKSsTtC_p37XuRqjnkZVh2ft0d0y73SsUu1gpUS-IBjHbWlihvHffoIscpKkxIJnqLEBaGNAY6x7imwUSIy9Aiv7tQk"
+              },
+              {
+                "id": 10,
+                "platform": "ЧП и происшествия",
+                "title": "Было громко: авария и пожар произошли на нефтебазе в ...",
+                "content": "**\n\nНа нефтебазе в Челябинской области произошла разгерметизация и возгорание двух пустых резервуаров (120 кв. м) в ходе плановой технологической чистки мазутных отложений.\nБлагодаря регулярным учебным тревогам экстренные службы оперативно прибыли на место и локализовали огонь без человеческих жертв.\nИнцидент расследуется профильными ведомствами; для предотвращения подобных ЧП критически важно строго соблюдать протоколы безопасности при проведении огневых и очистных работ на объектах повышенной опасности.",
+                "snippet": "21 hours ago · Было громко: авария и пожар произошли на нефтебазе в Челябинской области Разгерметизация резервуаров и пожар случились на нефтебазе в Челябинской области 18 декабря 2026 в 16:07 Поделиться",
+                "summary": "**\n\nНа нефтебазе в Челябинской области произошла разгерметизация и возгорание двух пустых резервуаров (120 кв. м) в ходе плановой технологической чистки мазутных отложений.\nБлагодаря регулярным учебным тревогам экстренные службы оперативно прибыли на место и локализовали огонь без человеческих жертв.\nИнцидент расследуется профильными ведомствами; для предотвращения подобных ЧП критически важно строго соблюдать протоколы безопасности при проведении огневых и очистных работ на объектах повышенной опасности.",
+                "source_published_at": "2026-12-18T11:07",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:43:07.607312",
+                "tags": [],
+                "source_url": "https://ura.news/news/1053154235"
+              }
+            ]
+          ],
+          [
+            "incidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "В «Транснефти» прокомментировали взрыв на нефтебазе под Челябинском - 18 декабря",
+                "content": "10 hours ago - …двух резервуарах РВС-400. В результате происшествия пострадавших нет. Возгорание ликвидировано.",
+                "snippet": "10 hours ago - …двух резервуарах РВС-400. В результате происшествия пострадавших нет. Возгорание ликвидировано.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:48.977209",
+                "tags": [],
+                "source_url": "/go/v1/AaeZiSV1_ubdayWoqAErmFLuutU0BBeyHXMi1MrRgVC7Anh5a77Il-iyROpO52IWaX_VKQnMW8Uf9dAsqi090_8veEjVmzFntiHrENP4WWq2W2rJxipoEwVIG4UWw57u_jY4EX1JgEDnKTIYUlAjO3a6wpFZms37_pgc3LcvqcizfckPGjcEQdwUK5tVVC0gOANHhuq5Lr2QGOwtdCGMgzCFcwY"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+                "content": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+                "snippet": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:48.977258",
+                "tags": [],
+                "source_url": "/go/v1/AaeZiSV1_ubdayWoqAErmFLuutU0BBeyHXMi1MrRgo5uEmb1bFD_acxjxdigqHGxn4fZ_0mbxQrsbHlSNkOwM4r5zGNgXaxwe6wka3VmSCGwoSg4iO45R0Kxzu4-6hWYnbtzfqAlgFBuuX0hZ9okxQBPAssrhk9ZvhHkLhGongv2KocR7jQ_qVgmy6QcpDdKwjH0l6RCQJ89MUZfcrDRDri6aQo"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+                "content": "12 hours ago - Дрифтеры врезались в здание спортивной школы на Труда - Происшествия - 18 декабря 2026 | 74.ру",
+                "snippet": "12 hours ago - Дрифтеры врезались в здание спортивной школы на Труда - Происшествия - 18 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:48.977282",
+                "tags": [],
+                "source_url": "/go/v1/AaeZiSV1_ubdayWoqAErmFLuutU0BBeyHXMi1MrRg1sSaw-Js9hyd0g2Q2umKD-8sO-9FOj5g7pLlMo8QrPeyEkRJDsqvtLc8_mgzkimROeMIK2Q2tlNlhbs9ei2OfPunTer_aHlVJ45WyOH6007NRMZhJT_rFc5cvPdtWGqC7eUqOKDIdgNlt-6WBfIW6qrfVvHDoelSHIbQTnmVp5eh7ixawI"
+              }
+            ]
+          ],
+          [
+            "crime",
+            [
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+                "content": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+                "snippet": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:53.141162",
+                "tags": [],
+                "source_url": "/go/v1/Ab0sj-VBjdCgayWoqAHkPw9aE7Oif5Oa9Y2ORF_Ggu8TOW0ifH6zuLHwAA-v5PMDYaAvUxUuCnO3diqrNKONBd77uX0Uo6JuCrH7JT00W1e7bZbrDMBVoR10JDZbJBNrImUwHbxFBWJZLr_XKEwVOqm2YpOXZ98gvFY_mkHFFhCHsY2FEYF0IUDUL1XNRv29SvmNl-AV17ekEtWMMrj4K-ggqAI"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинске прозвучали похожие на взрывы звуки - 17 декабря 2026 | 74.ру",
+                "content": "2 days ago - В Челябинске днём 17 декабря прозвучали звуки, похожие на взрывы. В МЧС объяснили причину - Город - 17 декабря 2026 | 74.ру",
+                "snippet": "2 days ago - В Челябинске днём 17 декабря прозвучали звуки, похожие на взрывы. В МЧС объяснили причину - Город - 17 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:53.141219",
+                "tags": [],
+                "source_url": "/go/v1/Ab0sj-VBjdCgayWoqAHkPw9aE7Oif5Oa9Y2ORF_Gg1-iNWWRFFLl9SjwjeLOSRTU8Tar9i52kTWwA5IC559Bz7DLvxJ6lX4ak0-lBLfhXvtePfRAE6vQEi_PVpdhul-RO1DoRhPy8FNWuAbcGags3MZUuHbTeJePSM2gLcZuaLH5782Bf5hSFjN7E-yL1i6YNY3Qsahb4SdmqPEKhe6ICw"
+              },
+              {
+                "id": 9,
+                "platform": "ЧП и происшествия",
+                "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+                "content": "12 hours ago - «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+                "snippet": "12 hours ago - «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-18T21:42:53.141248",
+                "tags": [],
+                "source_url": "/go/v1/Ab0sj-VBjdCgayWoqAHkPw9aE7Oif5Oa9Y2ORF_GhixiqaUxMrylIA3Uwc2T1eBPap7Od0meCwPppv5dSnmpPTvOFgXVTmOnjPAJVPemx2IVsssuJz8sf2-7A61Kryswy6ctG88m-VpspTz8q1qljUrXIHjsVgAgVHbCjXf9rZnWRwsTxZUf7LtZjTQJn6gYFJbzC-jprHnqYNmiOv8z6n3Q_Qc"
+              }
+            ]
+          ],
+          [
+            "highlights",
+            [
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "В Челябинске прозвучали похожие на взрывы звуки - 17 декабря 2026 | 74.ру",
+                "content": "2 days ago - Днем в четверг, 17 декабря, в Челябинске прозвучали похожие на взрывы звуки. Грохот было слышно в центре города в 11:48.",
+                "snippet": "2 days ago - Днем в четверг, 17 декабря, в Челябинске прозвучали похожие на взрывы звуки. Грохот было слышно в центре города в 11:48.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:10.178043",
+                "tags": [],
+                "source_url": "/go/v1/AT2cjgpC4fWyayWo5AFIItXPY7WwQ0OhEGBUoVgXgMHhqSAYcnsYLZ7imUnZy-1U9JPHwEbllmDsuwWlvJUHV8yjFkyBMh75nmz5fZTa1tPTyZIpW5BCAIq6qpON6V9HQUH91q-_oeZD_dl1mIlyzKkkZS9VEPbIJQSxJJemS427Z0l3x3WDTppLZk7AmFuxpkSy_U7rYgX1NPZ6bPxZBw"
+              },
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+                "content": "12 hours ago - Происшествия «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "snippet": "12 hours ago - Происшествия «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:10.178096",
+                "tags": [],
+                "source_url": "/go/v1/AT2cjgpC4fWyayWo5AFIItXPY7WwQ0OhEGBUoVgXggynSkWZ9tknZoCv5WY1eyuvrMp8Mx8hRV1w9G2RT8255YoIKCLLFdhV3ykhTnZoazgNHjRIT57gTYaS06vzjtjO2QGyhlM5-SbwJQWikYHpIoJdT75lxaIcBE18Kwru3kodmxK7kRKG0JEVH4G0U8sNGW5iY2OTEXlIe11ITXTe6tFQdQA"
+              },
+              {
+                "id": 16,
+                "platform": "Городские события",
+                "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+                "content": "11 hours ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "snippet": "11 hours ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-18T21:43:10.178137",
+                "tags": [],
+                "source_url": "/go/v1/AT2cjgpC4fWyayWo5AFIItXPY7WwQ0OhEGBUoVgXhkv9Wp3lUvaATGMRXzsrwYfXYgdF8iWAWIlm6Os56Y1tRBIuCxMzPoBOICQKG0bFZa5fPWZGQESWC6HgdN91Yt1_K1CMQ-IkSo47c6vKIrHKLyOnlO6Yk3VzEkKmZbMDV4iX2e6ZuDT1nKlGltZlsQ_MAe6rVMCB4L1TzK4wmUUNofcfewE"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "В «Транснефти» прокомментировали взрыв на нефтебазе под Челябинском - 18 декабря",
+      "content": "10 hours ago - …двух резервуарах РВС-400. В результате происшествия пострадавших нет. Возгорание ликвидировано.",
+      "snippet": "10 hours ago - …двух резервуарах РВС-400. В результате происшествия пострадавших нет. Возгорание ликвидировано.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:48.977209",
+      "tags": [],
+      "source_url": "/go/v1/AaeZiSV1_ubdayWoqAErmFLuutU0BBeyHXMi1MrRgVC7Anh5a77Il-iyROpO52IWaX_VKQnMW8Uf9dAsqi090_8veEjVmzFntiHrENP4WWq2W2rJxipoEwVIG4UWw57u_jY4EX1JgEDnKTIYUlAjO3a6wpFZms37_pgc3LcvqcizfckPGjcEQdwUK5tVVC0gOANHhuq5Lr2QGOwtdCGMgzCFcwY"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+      "content": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+      "snippet": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:48.977258",
+      "tags": [],
+      "source_url": "/go/v1/AaeZiSV1_ubdayWoqAErmFLuutU0BBeyHXMi1MrRgo5uEmb1bFD_acxjxdigqHGxn4fZ_0mbxQrsbHlSNkOwM4r5zGNgXaxwe6wka3VmSCGwoSg4iO45R0Kxzu4-6hWYnbtzfqAlgFBuuX0hZ9okxQBPAssrhk9ZvhHkLhGongv2KocR7jQ_qVgmy6QcpDdKwjH0l6RCQJ89MUZfcrDRDri6aQo"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+      "content": "12 hours ago - Дрифтеры врезались в здание спортивной школы на Труда - Происшествия - 18 декабря 2026 | 74.ру",
+      "snippet": "12 hours ago - Дрифтеры врезались в здание спортивной школы на Труда - Происшествия - 18 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:48.977282",
+      "tags": [],
+      "source_url": "/go/v1/AaeZiSV1_ubdayWoqAErmFLuutU0BBeyHXMi1MrRg1sSaw-Js9hyd0g2Q2umKD-8sO-9FOj5g7pLlMo8QrPeyEkRJDsqvtLc8_mgzkimROeMIK2Q2tlNlhbs9ei2OfPunTer_aHlVJ45WyOH6007NRMZhJT_rFc5cvPdtWGqC7eUqOKDIdgNlt-6WBfIW6qrfVvHDoelSHIbQTnmVp5eh7ixawI"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+      "content": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+      "snippet": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:51.116963",
+      "tags": [],
+      "source_url": "/go/v1/AcHXvsq1sA2GayWoqAF-Ov-bRKSWLquLA8SOn2nBgWCk7bZsL-_H0T7cvE5f1wO4CtyGV7bs91A5CSAFu8n0vibtTHiloocqk4iiaV6wmDoZsAJAXyQ8BhYmHpmyEJgyVEEN18itmgTkqMuqjLqJ0Lwwl5RyxO0vjHIIiaRgiFv5Q8WRZotEXfppm7ZeEprgCKvOtXt2RTTPCBMtD77rxyfzlgk"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+      "content": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+      "snippet": "13 hours ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:51.117017",
+      "tags": [],
+      "source_url": "/go/v1/AcHXvsq1sA2GayWoqAF-Ov-bRKSWLquLA8SOn2nBgyFyJxDfk_uMV4zg7qUMlbvRsjUdefWJ3Itd4O9xkAyKR3Q4staRkJ3C07HOnEh1MZoeVbHzU_XO30n7GWmk0zDHgAL4NYMnY4unz0A42bPyIaDwmI3n5lqXyNRgxRn_5ugTVtORpxUSudktJKiXGbJq3hyvVP-n-7BW0KwIBlZXD47X2ws"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+      "content": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+      "snippet": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:51.117040",
+      "tags": [],
+      "source_url": "/go/v1/AcHXvsq1sA2GayWoqAF-Ov-bRKSWLquLA8SOn2nBh6UbIfxp77l3RocwexeT7hETa8h2M9dmnA3voyz-_0QeWYfPN7TPYiHtZT8ldLBvG7unSj1JH7PvHmEpBrAfD2p-sKSsTtC_p37XuRqjnkZVh2ft0d0y73SsUu1gpUS-IBjHbWlihvHffoIscpKkxIJnqLEBaGNAY6x7imwUSIy9Aiv7tQk"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+      "content": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+      "snippet": "16 hours ago - В ГУ МЧС по Челябинской области нам объяснили, что пожар на самом деле случился утром 16 декабря.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:53.141162",
+      "tags": [],
+      "source_url": "/go/v1/Ab0sj-VBjdCgayWoqAHkPw9aE7Oif5Oa9Y2ORF_Ggu8TOW0ifH6zuLHwAA-v5PMDYaAvUxUuCnO3diqrNKONBd77uX0Uo6JuCrH7JT00W1e7bZbrDMBVoR10JDZbJBNrImUwHbxFBWJZLr_XKEwVOqm2YpOXZ98gvFY_mkHFFhCHsY2FEYF0IUDUL1XNRv29SvmNl-AV17ekEtWMMrj4K-ggqAI"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинске прозвучали похожие на взрывы звуки - 17 декабря 2026 | 74.ру",
+      "content": "2 days ago - В Челябинске днём 17 декабря прозвучали звуки, похожие на взрывы. В МЧС объяснили причину - Город - 17 декабря 2026 | 74.ру",
+      "snippet": "2 days ago - В Челябинске днём 17 декабря прозвучали звуки, похожие на взрывы. В МЧС объяснили причину - Город - 17 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:53.141219",
+      "tags": [],
+      "source_url": "/go/v1/Ab0sj-VBjdCgayWoqAHkPw9aE7Oif5Oa9Y2ORF_Gg1-iNWWRFFLl9SjwjeLOSRTU8Tar9i52kTWwA5IC559Bz7DLvxJ6lX4ak0-lBLfhXvtePfRAE6vQEi_PVpdhul-RO1DoRhPy8FNWuAbcGags3MZUuHbTeJePSM2gLcZuaLH5782Bf5hSFjN7E-yL1i6YNY3Qsahb4SdmqPEKhe6ICw"
+    },
+    {
+      "id": 9,
+      "platform": "ЧП и происшествия",
+      "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+      "content": "12 hours ago - «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+      "snippet": "12 hours ago - «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:42:53.141248",
+      "tags": [],
+      "source_url": "/go/v1/Ab0sj-VBjdCgayWoqAHkPw9aE7Oif5Oa9Y2ORF_GhixiqaUxMrylIA3Uwc2T1eBPap7Od0meCwPppv5dSnmpPTvOFgXVTmOnjPAJVPemx2IVsssuJz8sf2-7A61Kryswy6ctG88m-VpspTz8q1qljUrXIHjsVgAgVHbCjXf9rZnWRwsTxZUf7LtZjTQJn6gYFJbzC-jprHnqYNmiOv8z6n3Q_Qc"
+    },
+    {
+      "id": 10,
+      "platform": "ЧП и происшествия",
+      "title": "Было громко: авария и пожар произошли на нефтебазе в ...",
+      "content": "**\n\nНа нефтебазе в Челябинской области произошла разгерметизация и возгорание двух пустых резервуаров (120 кв. м) в ходе плановой технологической чистки мазутных отложений.\nБлагодаря регулярным учебным тревогам экстренные службы оперативно прибыли на место и локализовали огонь без человеческих жертв.\nИнцидент расследуется профильными ведомствами; для предотвращения подобных ЧП критически важно строго соблюдать протоколы безопасности при проведении огневых и очистных работ на объектах повышенной опасности.",
+      "snippet": "21 hours ago · Было громко: авария и пожар произошли на нефтебазе в Челябинской области Разгерметизация резервуаров и пожар случились на нефтебазе в Челябинской области 18 декабря 2026 в 16:07 Поделиться",
+      "summary": "**\n\nНа нефтебазе в Челябинской области произошла разгерметизация и возгорание двух пустых резервуаров (120 кв. м) в ходе плановой технологической чистки мазутных отложений.\nБлагодаря регулярным учебным тревогам экстренные службы оперативно прибыли на место и локализовали огонь без человеческих жертв.\nИнцидент расследуется профильными ведомствами; для предотвращения подобных ЧП критически важно строго соблюдать протоколы безопасности при проведении огневых и очистных работ на объектах повышенной опасности.",
+      "source_published_at": "2026-12-18T11:07",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-18T21:43:07.607312",
+      "tags": [],
+      "source_url": "https://ura.news/news/1053154235"
+    },
+    {
+      "id": 11,
+      "platform": "Городские события",
+      "title": "Дрифтеры оккупировали дорогу возле центра шорт-трека и «Уральской молнии» на Тру",
+      "content": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+      "snippet": "2 days ago - Дороги и транспорт Проблема «С тренировки страшно идти»: челябинские дрифтеры зачастили к стадиону и ледовой арене, где занимаются дети",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:08.947256",
+      "tags": [],
+      "source_url": "/go/v1/AQ-CZiHa0UaNayWo5AEPin8MOIhTqY-XipUCJH-mgZblI-CH6hzqHMpN34amAakdyRp9a1dVJw3BiD4OhsQvdOXPR-mIYGMUQZQJvh5Z4yDUiqH-cPjudhgy5dfLfAjtAR_paNDn-W0lJ3rJefrAATLeC9fEdjW32phwsk0hXfJQ2fmcEVVHXM1HLv6FZFTdBTJKcKkEjOT-Bunvr8sFY22mWA8"
+    },
+    {
+      "id": 12,
+      "platform": "Городские события",
+      "title": "В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте - 17 д",
+      "content": "2 days ago - Все новости · В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте · В T‑Банке массовый сбой — люди не могут зайти в…",
+      "snippet": "2 days ago - Все новости · В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте · В T‑Банке массовый сбой — люди не могут зайти в…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:08.947311",
+      "tags": [],
+      "source_url": "/go/v1/AQ-CZiHa0UaNayWo5AEPin8MOIhTqY-XipUCJH-mgk1iLOczGeFRegj1iRuy6c21xt7i4BiAxBDhs25j9RQVHFIzkRPU4_HvyZa6Vf2lJdLSgXTKXUHTzViO8B81H_HY8nvZ5tkJ3Qxv8GL9dQ6WcyROeq5SSGUT1AtXZwvoc9i3bB9J1ScbI3yx2613ak2ETq974rv0tG9ibGAL45Sg5roHOQM"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+      "content": "9 hours ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+      "snippet": "9 hours ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:08.947336",
+      "tags": [],
+      "source_url": "/go/v1/AQ-CZiHa0UaNayWo5AEPin8MOIhTqY-XipUCJH-mg0JtuYTIxZRf3mcVnuvOzNT8p9Hrys58ii4WvOkDjyxyvkrfQLEeDTd-FaYR1eaZtDxB_adjqelv3b5sK6dK3eWVnaEb10PUUZzEdbQmxjsPDnNRhh1w9BZQG7bK9QgplvR-tQLs0JPrTNvZDRSY-wIcTzJjnmIywqU_RsDfVqb7Aw"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "В Челябинске прозвучали похожие на взрывы звуки - 17 декабря 2026 | 74.ру",
+      "content": "2 days ago - Днем в четверг, 17 декабря, в Челябинске прозвучали похожие на взрывы звуки. Грохот было слышно в центре города в 11:48.",
+      "snippet": "2 days ago - Днем в четверг, 17 декабря, в Челябинске прозвучали похожие на взрывы звуки. Грохот было слышно в центре города в 11:48.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:10.178043",
+      "tags": [],
+      "source_url": "/go/v1/AT2cjgpC4fWyayWo5AFIItXPY7WwQ0OhEGBUoVgXgMHhqSAYcnsYLZ7imUnZy-1U9JPHwEbllmDsuwWlvJUHV8yjFkyBMh75nmz5fZTa1tPTyZIpW5BCAIq6qpON6V9HQUH91q-_oeZD_dl1mIlyzKkkZS9VEPbIJQSxJJemS427Z0l3x3WDTppLZk7AmFuxpkSy_U7rYgX1NPZ6bPxZBw"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+      "content": "12 hours ago - Происшествия «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "snippet": "12 hours ago - Происшествия «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:10.178096",
+      "tags": [],
+      "source_url": "/go/v1/AT2cjgpC4fWyayWo5AFIItXPY7WwQ0OhEGBUoVgXggynSkWZ9tknZoCv5WY1eyuvrMp8Mx8hRV1w9G2RT8255YoIKCLLFdhV3ykhTnZoazgNHjRIT57gTYaS06vzjtjO2QGyhlM5-SbwJQWikYHpIoJdT75lxaIcBE18Kwru3kodmxK7kRKG0JEVH4G0U8sNGW5iY2OTEXlIe11ITXTe6tFQdQA"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+      "content": "11 hours ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "snippet": "11 hours ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:10.178137",
+      "tags": [],
+      "source_url": "/go/v1/AT2cjgpC4fWyayWo5AFIItXPY7WwQ0OhEGBUoVgXhkv9Wp3lUvaATGMRXzsrwYfXYgdF8iWAWIlm6Os56Y1tRBIuCxMzPoBOICQKG0bFZa5fPWZGQESWC6HgdN91Yt1_K1CMQ-IkSo47c6vKIrHKLyOnlO6Yk3VzEkKmZbMDV4iX2e6ZuDT1nKlGltZlsQ_MAe6rVMCB4L1TzK4wmUUNofcfewE"
+    },
+    {
+      "id": 17,
+      "platform": "Городские события",
+      "title": "Почему жители Колхозного в Челябинске возмутились планами реновации - 17 декабря",
+      "content": "1 day ago - В четверг, 17 декабря, на публичных слушаниях в Челябинске представили обновленную карту зон реновации.",
+      "snippet": "1 day ago - В четверг, 17 декабря, на публичных слушаниях в Челябинске представили обновленную карту зон реновации.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:12.129058",
+      "tags": [],
+      "source_url": "/go/v1/ARqM8zMYn7ZSayWo5AG9Hcx5SQ5Z6h9IzJci78M-gGjH1hKpiG4S2WNwvt86yPTZus5S7c2AxoArTTD-1FtW_dqdlEIhSAUgidNSlfCwohK10D6wjalRulULi5SKTGNVgQ8belU_MCCH0CYMUxUjw8aNuxggCIi-DlCuxIp3G2rgi4dPnQ9JmOu-N5zdRhrZlLEUxAktnJRv_-7yu3uyDw"
+    },
+    {
+      "id": 18,
+      "platform": "Городские события",
+      "title": "В Челябинске автобусы пустят в объезд аварийного моста на Троицком тракте - 17 д",
+      "content": "2 days ago - В Челябинске из-за закрытия путепровода на Троицком тракте автобусы № 28, 85 и 302 изменили маршруты.",
+      "snippet": "2 days ago - В Челябинске из-за закрытия путепровода на Троицком тракте автобусы № 28, 85 и 302 изменили маршруты.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:12.129111",
+      "tags": [],
+      "source_url": "/go/v1/ARqM8zMYn7ZSayWo5AG9Hcx5SQ5Z6h9IzJci78M-gh1yVgl96IDsX6rHZdxCf-1cHvy3R6HLcCOZ5wjCayXyJpwnDYgdGBcm4o7EVPL8fKwR7mDwNL8F53OHmRWUbsvohjBd9_2UZyIPd6LB4IVq0XiOfm5aI2WiCZ0zEOInFhCJ-6YiKV8_PPSUCVZCfmaEpwhb1xLDNNuTpi3GcyM5Yuv-Qw4"
+    },
+    {
+      "id": 19,
+      "platform": "Городские события",
+      "title": "В Челябинске подразделение ГАИ приостановило работу из-за сбоя",
+      "content": "2 days ago - Почему не работает МРЭО ГАИ в Челябинске 17 декабря 2026 года - Авто - 17 декабря 2026 | 74.ру",
+      "snippet": "2 days ago - Почему не работает МРЭО ГАИ в Челябинске 17 декабря 2026 года - Авто - 17 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:12.129137",
+      "tags": [],
+      "source_url": "/go/v1/ARqM8zMYn7ZSayWo5AG9Hcx5SQ5Z6h9IzJci78M-hPZ-vTMqFXZby3vEnZHbjJBcOs6AtArJEByuTuCPQY1n5y4bQX9Q2DLTfuD9OGU87F2dVxxeIa4Re1LuKLqbaaiQqsBa_Qd9O8Pqes2Apy9PtZ3dlPul618ox9lWfbf-tbJNJzmVN6BToI8nOb4fFKdBrZvdv36syi5X_vZ9OIIK"
+    },
+    {
+      "id": 20,
+      "platform": "Городские события",
+      "title": "Жители частного сектора Челябинска взбунтовались против реновации | РИА «Европей",
+      "content": "11 hours ago - Главные новостиЖители частного сектора Челябинска взбунтовались против реновацииГенпрокуратура подала иск к бывшему…",
+      "snippet": "11 hours ago - Главные новостиЖители частного сектора Челябинска взбунтовались против реновацииГенпрокуратура подала иск к бывшему…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:14.707887",
+      "tags": [],
+      "source_url": "/go/v1/Ad5wqgrDoxYWayWo5AHxekWEbcBm2Jx3_WQMa0JQgXFM-n_LfPsErUa7VdAXRN6Jkf5-Oh9l-LBbfSnY00wEnzml7cCO3ODu8QLdaP1VarAFnNH_EJ4Xd5IYszgBmRFc_qHWip-c2ip9lYXwj7r51Nf6x082Pbs2GGJMrJZ11NDzmChLotwYl3hZ5id2A4mucFBTQUREpfH5_m5fpfZCGf2csPd9hsj_OEJKmIz8l01vgRvBXCRFsaO0OZsx-jjtn6AcmAknxggRuZqoRa0hpdnAnZU03NRmauCGEE0AZLPlK2ekDQ"
+    },
+    {
+      "id": 21,
+      "platform": "Городские события",
+      "title": "В Челябинске арестовали мужчину, напавшего на женщину с младенцем в подъезде / 1",
+      "content": "12 hours ago - В Челябинске отправили в СИЗО мужчину, который напал на молодую маму в подъезде и пытался ее задушить.",
+      "snippet": "12 hours ago - В Челябинске отправили в СИЗО мужчину, который напал на молодую маму в подъезде и пытался ее задушить.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:14.707949",
+      "tags": [],
+      "source_url": "/go/v1/Ad5wqgrDoxYWayWo5AHxekWEbcBm2Jx3_WQMa0JQgtIaqzePucecawVoGeD8DBkW0kBUoOAhP1UH43UJBQHcsFFCDufNSaA-LA8W-XPwi0ySqxJdys0ePCNR7vxmpQWsuJ6j2-a8CTPFXvPIs-KyzA0GBkYrxwi9lHOUlnLmR0kEda59RXGpBxCtet-xLGsO_Z5WNSq7qsrqf0vcPXU0DQ"
+    },
+    {
+      "id": 22,
+      "platform": "Городские события",
+      "title": "Дорожники предупредили о неблагоприятной погоде на трассах Челябинской области —",
+      "content": "14 hours ago - В Челябинской и Курганских областях дорожники в пятницу, 18 декабря перешли в режим повышенной готовности из-за неблагоприятных…",
+      "snippet": "14 hours ago - В Челябинской и Курганских областях дорожники в пятницу, 18 декабря перешли в режим повышенной готовности из-за неблагоприятных…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:14.707976",
+      "tags": [],
+      "source_url": "/go/v1/Ad5wqgrDoxYWayWo5AHxekWEbcBm2Jx3_WQMa0JQg69NHGc2hjYsf_6oD1CgZ9I2PBMJv43bOQSE049KU1jcyQ0e7JI5lQunVGp9vNmHTNer-y-jRfFgQHyUXy30HXdR6EZ4EupLqjAzO2KqpagEQjSpjipi9c0rq4iwfpVcw5Gv-zYD55qRT3bRDXt5BjrGPnSGI-0X2x53O2DI1ef9Euv76ok8vFcTWmo718WxlVgxP3S2fh1v3W7MPl17nQWLfBcCEJyHOYoMS-VkhycwQSVzAr_8bBxhRd-RkXp6m3TwbxNiuIjIsDGGs2lwLPaPggg"
+    },
+    {
+      "id": 23,
+      "platform": "Общество и жизнь",
+      "title": "После потепления Южный Урал накроют морозы до −27 °С",
+      "content": "* На Южном Урале ожидается резкая смена погоды: после потепления и снегопадов с метелями в регион придет антициклон с морозами до −27 °С.\n* В выходные (19-20 декабря) прогнозируются осадки, сильный ветер и гололедица, что создает повышенную опасность на дорогах.\n* В понедельник, 21 декабря, осадки прекратятся, но из-за скачка атмосферного давления и холодной воздушной массы температура резко упадет (ночью до −27 °С).\n* Из-за ухудшения погодных условий дорожные службы Челябинской области переведены в режим повышенной готовности для оперативного реагирования на ЧС.",
+      "snippet": "21 hours ago · После потепления Южный Урал накроют морозы до −27 °С Синоптики показали, как будет двигаться циклон 18 декабря 2026, 19:47 2 958 28 комментариев Готовьтесь утепляться",
+      "summary": "* На Южном Урале ожидается резкая смена погоды: после потепления и снегопадов с метелями в регион придет антициклон с морозами до −27 °С.\n* В выходные (19-20 декабря) прогнозируются осадки, сильный ветер и гололедица, что создает повышенную опасность на дорогах.\n* В понедельник, 21 декабря, осадки прекратятся, но из-за скачка атмосферного давления и холодной воздушной массы температура резко упадет (ночью до −27 °С).\n* Из-за ухудшения погодных условий дорожные службы Челябинской области переведены в режим повышенной готовности для оперативного реагирования на ЧС.",
+      "source_published_at": "2026-12-18T17:47",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-18T21:43:50.975508",
+      "tags": [],
+      "source_url": "https://74.ru/text/winter/2026/12/18/76843976/"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 31,
+    "insights_found": 23
+  },
+  "ended_at": "2026-12-18T21:43:50.976203"
+}
