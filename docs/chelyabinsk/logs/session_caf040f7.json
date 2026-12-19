@@ -1,0 +1,861 @@
+{
+  "session_id": "caf040f7",
+  "started_at": "2026-12-19T11:40:35.333002",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-19T11:40:35.333025",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "caf040f7",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:35.333073",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:35.333087",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:36.303800",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Движение трамваев встало из-за аварии на перекрестке улиц Дзержинского и Гагарин",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:36.303859",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:36.303878",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:36.303888",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:42.177859",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:43.623477",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:44.285987",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:44.286022",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В «Транснефти» прокомментировали взрыв на нефтебазе под Челябинском - 18 декабря",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:44.286036",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:45.621537",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Из-за ДТП остановилось движение трамваев в Ленинском районе Челябинска | АиФ Чел",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:45.621583",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Челябинская управляющая компания выплатит 500 тысяч рублей за травму пенсионерки",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:45.621608",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске | АиФ Челябинс",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:45.621624",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.261556",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Авария с трамваем в Челябинске: движение в Ленинский район остановлено",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.261590",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Из-за ДТП остановилось движение трамваев в Ленинском районе Челябинска | АиФ Чел",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.261608",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Движение трамваев встало из-за аварии на перекрестке улиц Дзержинского и Гагарин",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.261618",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 11
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.261627",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.261637",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.889017",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.889068",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.889122",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:47.889135",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:53.408338",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:53.408378",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:53.408393",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:55.166960",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:56.775862",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:58.199696",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 5
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:58.199781",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:58.199796",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:40:59.502298",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:41:00.950484",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:41:02.667652",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:41:03.981547",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-19T11:41:03.981595",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-19T11:41:03.981623",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 16,
+        "insights_by_platform": {
+          "ЧП и происшествия": 11,
+          "Городские события": 5
+        },
+        "insights_by_category": {
+          "incidents": 6,
+          "emergency": 2,
+          "accidents": 3,
+          "news": 3,
+          "highlights": 2
+        },
+        "top_categories": [
+          [
+            "incidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Движение трамваев встало из-за аварии на перекрестке улиц Дзержинского и Гагарин",
+                "content": "3 hours ago - Происшествия В Челябинске движение трамваев встало из-за столкновения вагона с легковушкой",
+                "snippet": "3 hours ago - Происшествия В Челябинске движение трамваев встало из-за столкновения вагона с легковушкой",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:36.303780",
+                "tags": [],
+                "source_url": "/go/v1/AW1uZ6LduEcmayZtEAE_vw1sRHSt-DuvCrI_A5KpghVqSkdsh4F0iwXd9nPRa2c2jFYs7l6e-O748dL5S0DRED_q_oPbCKQkkkvOQOJkYGwTs9Yv3_kQ8JNci9xY-tQP3t0DswwczSaVGX1U-cBrriDHQCF7RBp4LlFc9UmOGOtX3fcsePuHHp6wxzDuvamg0FhhrOlzyV_mfhTGJkgH7OO9TQA"
+              },
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+                "content": "1 day ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:36.303852",
+                "tags": [],
+                "source_url": "/go/v1/AW1uZ6LduEcmayZtEAE_vw1sRHSt-DuvCrI_A5Kpg4NM5b_Ja3lfiwYfbA__R3GaBFmMFi3tWqp97qKJ4jXkTVgaHb-vcy9-dteAu2WvrVmEmUu17oWT5pepExf3e0ToZ2uSS7WNrbL-CMaWzXnSBDljvikD8Niod14QykOUx-EYgPwh5A44kZzTACUHbVc5tP0oTAAq4Yf_DTNRZGpzVtqfuQA"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+                "content": "1 day ago - Происшествия «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+                "snippet": "1 day ago - Происшествия «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:36.303873",
+                "tags": [],
+                "source_url": "/go/v1/AW1uZ6LduEcmayZtEAE_vw1sRHSt-DuvCrI_A5KphVW-ELkpjDrtPJBZY1nQm0djTHnbN7SE2ub-r4SLFz8BNJePXLItIsz1Lhn9dRDqM_Q1t7Zwp8uAPXv6fO8gjTjPOZX-RJxgo8cRjVr2m-DrcjMrDYICiEVQMP6VhOpWC-2305X7SSnluUs2twyxMDtIpv7xLQt550k5la4ZJ3MYzUZlEQA"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "Из-за ДТП остановилось движение трамваев в Ленинском районе Челябинска | АиФ Чел",
+                "content": "1 hour ago - В аварии никто не пострадал · 19.12.2026 15:46",
+                "snippet": "1 hour ago - В аварии никто не пострадал · 19.12.2026 15:46",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:45.621508",
+                "tags": [],
+                "source_url": "/go/v1/AUzmc80jAyABayZtEAGqiR9B2i-TSQCMW1QkehRggalvnWbGik9yr0iAU5NkuoA4sE2FnnF6NIgvWlFvnM2RHPaFwTjr1GTNSR23L62wEJEygceOdiYe5474pb8OypYqVJlZ2_COhnsOVI9BwK5X23RbGjIxoMpkCtYiUK6duHua1x1dDTZj3jEKlMfr8BmtqHPhTrRE_4MV9F8LxzO0i2INCiXodU_GHRdxdZEAf_6zgNqSDHnoq8oRSYaoZfY2jgiv59grr_LwDI5iZt80boW1j7PkiPjhgFPkQGSC8KwI"
+              },
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "Челябинская управляющая компания выплатит 500 тысяч рублей за травму пенсионерки",
+                "content": "3 hours ago - В Челябинске возбудили уголовное дело после падения женщины в колодец Компенсация за ЖКУ для пенсионеров: кто может получить…",
+                "snippet": "3 hours ago - В Челябинске возбудили уголовное дело после падения женщины в колодец Компенсация за ЖКУ для пенсионеров: кто может получить…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:45.621573",
+                "tags": [],
+                "source_url": "/go/v1/AUzmc80jAyABayZtEAGqiR9B2i-TSQCMW1QkehRgglhObNoxlrXvk45ldIGJtgTVXsMJNqBFEvTBU900CCT9RbkIqfD9AWZ0LR9T1aLHql9N6eshPrpRIy47q83sCj0VQgWMh-HSACZSY-dqMsdfL7_oJBvA-0kG0uUTsxGLX_VGzygeN8-ZYcqyjOkmqNlo6-M8xwUEk099N35WH9vSHzyIMKwiK_yIHIe8eMxZ_62yQcjWVBGns1jQ7tfdIF05M37CX2zb81kiVnHwbBgh-NUf5ehlIJHygt8-GRQYd8gN26tpCPu5g3ZwzC5ogsSLSSEnmFkE5eucJgY"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске | АиФ Челябинс",
+                "content": "20 hours ago - Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске.",
+                "snippet": "20 hours ago - Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:45.621599",
+                "tags": [],
+                "source_url": "/go/v1/AUzmc80jAyABayZtEAGqiR9B2i-TSQCMW1QkehRggwDLNhT_os5-AIjwFWBztdIYHLLmXrFOPyTlZXn-n48R1d5dSW_lYTHDexgg8HmGacW3WGjbcaJVmRfFzt3GA9_LM-bQqqZ0i3jmqmKELTyrVjiMKotySxjkZS1y_O-h7R9urG3G9F6oT2gOmkEZz5n458uABxY4vU9xj9IDiS3DzghoVyrUJcY9Y9eupoz15DpQt4pgEGfsxSljs5VN1E4LlhmnAYfB1h3wScrDLEaA3nyliYwLEAo"
+              }
+            ]
+          ],
+          [
+            "accidents",
+            [
+              {
+                "id": 9,
+                "platform": "ЧП и происшествия",
+                "title": "Авария с трамваем в Челябинске: движение в Ленинский район остановлено",
+                "content": "1 hour ago - Авария произошла на перекрестке улиц Дзержинского и Гагарина. Об этом сообщили в «ЧелябГЭТ».",
+                "snippet": "1 hour ago - Авария произошла на перекрестке улиц Дзержинского и Гагарина. Об этом сообщили в «ЧелябГЭТ».",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:47.261539",
+                "tags": [],
+                "source_url": "/go/v1/AcO_qq6dJv8nayZtEAEEKcq2Y1U1el46M56P5AXWgAdMl8uXQAAxCxFnzYjkj1et9oRx36t4b58Ek8FOJp8aLDAo-ueCDkcK1606gY2c2jk8mGaKrcV5y9HsdOtAwfu1F6ToWZw-l-htLI-u8SxV0oU51W1q7UWOr7jXN9SHGebKSqvmHPJhqkVf1ZW7efO51LbLXnCX3P9HUxnVvtW2btyE9tRf4q7716Nx8wjHr1Ge4S1Ut4yhgTrU_jWd8ACshBd0A6rGQRmsavHcFyeHeaw6kO7_dwnwzQY_YWPNRPYQMnhijzQjrilf_BCME6j45ktdQ2jzAgs"
+              },
+              {
+                "id": 10,
+                "platform": "ЧП и происшествия",
+                "title": "Из-за ДТП остановилось движение трамваев в Ленинском районе Челябинска | АиФ Чел",
+                "content": "1 hour ago - 19.12.2026 15:46 · Хотя в вагоне были ... в ДТП не пострадал. В «ЧелябГЭТ» сообщили, что пришлось организовать движение до кольца Харлово.",
+                "snippet": "1 hour ago - 19.12.2026 15:46 · Хотя в вагоне были ... в ДТП не пострадал. В «ЧелябГЭТ» сообщили, что пришлось организовать движение до кольца Харлово.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:47.261583",
+                "tags": [],
+                "source_url": "/go/v1/AcO_qq6dJv8nayZtEAEEKcq2Y1U1el46M56P5AXWgbl23ZfIy7AurgYkhtoWufT0kIVamki_nl6axaU-shTkhIWs3AlRkhk80poD2U_Wf5V3LLqo7oDlq1Fgqr_PT5PgGwkP1UQT4t1QUSQs_USrLOZP6eXQ4rBU1lmb3WgKcGxxF-XLC4O6iphf4hi7-w6b8sPOig1kQaJ2b3HSNGKg_eAOfezepJtWH8gNOaGr5titrmG6CKt4sMJ9KJF9u2Qj8cewIFmtVIvKDG4pCfKFTPTV3Y6WO5W9OnttLGRKSNAB"
+              },
+              {
+                "id": 11,
+                "platform": "ЧП и происшествия",
+                "title": "Движение трамваев встало из-за аварии на перекрестке улиц Дзержинского и Гагарин",
+                "content": "3 hours ago - В Челябинске из-за ДТП встало движение трамваев в Ленинском районе. Маршруты временно изменены. - Происшествия - 19 декабря 2026 | 74.ру",
+                "snippet": "3 hours ago - В Челябинске из-за ДТП встало движение трамваев в Ленинском районе. Маршруты временно изменены. - Происшествия - 19 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:47.261602",
+                "tags": [],
+                "source_url": "/go/v1/AcO_qq6dJv8nayZtEAEEKcq2Y1U1el46M56P5AXWguHgi6-hOtTw4np5D1Ge10IbqyrTswOoLXnKTV967dA15Mg8oB4PGFlaBzJiW6ZLhPh_8KF1WtLUzNzQ1JS1u1D4r9fjevuFSa3K1Gh2QJTW6k0ZeW4wUirpSujszu20JfSKJdBF6uqsYB3Lit-JXzmHTzUQlXjFKn9OQ_2-tJbw1CJg3wY"
+              }
+            ]
+          ],
+          [
+            "news",
+            [
+              {
+                "id": 12,
+                "platform": "Городские события",
+                "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+                "content": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+                "snippet": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-19T11:40:47.888993",
+                "tags": [],
+                "source_url": "/go/v1/AeWHaXYdnvJzayZtEAHEm9DZ7pp323PXTkqb8cOfgGMOZLi6kG1uNSpiCsF3svEj5-_r7UlabEJELcLYUnkI6aaglUErRLR747GnaQLpKycD9eWheOcT2FpPxx4tQM8la4r5RB98X-7_kFBcNT4_-3Edqdrhdp8wL-0Be4saY8CA6zD0dwkdBObfAu-HTy38v9H_fhY6XIc4M5f9Hu5AAg"
+              },
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+                "content": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "snippet": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-19T11:40:47.889060",
+                "tags": [],
+                "source_url": "/go/v1/AeWHaXYdnvJzayZtEAHEm9DZ7pp323PXTkqb8cOfhLB8mGeLM9iZWHeV451DacvTsP0lZr-CQUQwYpV1k9VfOjM1IBZO-ZgQPniCpIH7e1TS7JgtLMXdfHsGJn-7auFIuLGuOVjCnIfMUMdZKXpnKuibxnbFcLVqpVq03GCghkohA95Ez_p_Ehh4NNFpZou0s3XKH_huLBA8whbMFd9wXMAr-gE"
+              },
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+                "content": "1 day ago - …на языке Python с инструментами ИИ · «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска ·",
+                "snippet": "1 day ago - …на языке Python с инструментами ИИ · «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска ·",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-19T11:40:47.889114",
+                "tags": [],
+                "source_url": "/go/v1/AeWHaXYdnvJzayZtEAHEm9DZ7pp323PXTkqb8cOfhx20tIRw8BRr3ko5cjTNeMxte7gCZWmI6eMxqvVyHqeLw6Cu9vKBTQ_S5JKPy5e5yr9JerVdnQKUOksogN1r0A0XkaJMhyYZ_YwpAaKRVocKda82WgC9Dsr51P8KJS0eQYvzhRfk14mKdr-fRMeXKTWt-H2UKMWU4mkON9pI2_Z97H6dZA4"
+              }
+            ]
+          ],
+          [
+            "emergency",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+                "content": "1 day ago - На месте работают экстренные службы · Источник: Дарья Пона / 74.RU · В селе Травники Чебаркульского района произошел взрыв.",
+                "snippet": "1 day ago - На месте работают экстренные службы · Источник: Дарья Пона / 74.RU · В селе Травники Чебаркульского района произошел взрыв.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:44.285967",
+                "tags": [],
+                "source_url": "/go/v1/AZ7SXGvPQxRTayZtEAGDIrrwK8UTshzeQrtNPpUngB1uAQRhadS2Gp_-kQJFrT3sCLyO5S3nzo1c4iv8dgzqiad_ibls86KPTS2to4rU6SOatd8y0OQUafP2pXRCz_uVGwNTnzX4LNzCKiHQWu1S5608ifJCNfISbxtZEGmZPJCuMgRHBZs1VEwvuTVTvuy8gjQjXR-7Nn5NU3jDbTwvMOcstAs"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "В «Транснефти» прокомментировали взрыв на нефтебазе под Челябинском - 18 декабря",
+                "content": "1 day ago - В ГУ МЧС по Челябинской области ранее рассказали, что в Травниках взорвались и загорелись две цистерны на площади 120…",
+                "snippet": "1 day ago - В ГУ МЧС по Челябинской области ранее рассказали, что в Травниках взорвались и загорелись две цистерны на площади 120…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-19T11:40:44.286014",
+                "tags": [],
+                "source_url": "/go/v1/AZ7SXGvPQxRTayZtEAGDIrrwK8UTshzeQrtNPpUngZSXt4aTFL5Bt8hF7tpwrhsaFnj4z2wxuiYIwQH3Mj3ijDztUNKM4mUFEGTl6EshL-SMbo833vc3qXCmBrgdJuVfx77Yxm26_TXrWgwS5haQ23_yAZQU66XwkDLi9WUuADIPhzyAW43i7pycegKWS_XiGvbcru9cDFN_LdFLGCS7ae_Y4wU"
+              }
+            ]
+          ],
+          [
+            "highlights",
+            [
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+                "content": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи.",
+                "snippet": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-19T11:40:53.408318",
+                "tags": [],
+                "source_url": "/go/v1/Af-gmg9MQvhCayZtEAFREgm1kFusrOw2Ss1DS2_zgVr_SCnNhEVy4-IdxWqnj_fHdVdOChdefQ320CId-07GF1kGf-aRWwevrZi9zIaWVVhU5YMsqKS3_Hj-Xrf0sXYGFkmw2H_ydu4DVSVttR93moVh92Km1rXgMiAfW9voUQirx9gkFif3RC40gWcDsc0OzrGZH4trS0vi7NFHoGkzAg"
+              },
+              {
+                "id": 16,
+                "platform": "Городские события",
+                "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+                "content": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "snippet": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-19T11:40:53.408371",
+                "tags": [],
+                "source_url": "/go/v1/Af-gmg9MQvhCayZtEAFREgm1kFusrOw2Ss1DS2_zgrdl3Gea8_tmvJ4n17E4M5ml3AZ3tczHS19EfdOvlYRhBRDv0vOS-axn29GKCYI_IKJtLAe2fD7C7Tr026ekkEWiuob7019LuDT1XVPEYPwfmbOiJmGXs3n4M0z1kE5jACvZoUHq7CH9q69YDy2CXXFO-D8qZxBKr4iIMffPIsjXVMN8Xgk"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Движение трамваев встало из-за аварии на перекрестке улиц Дзержинского и Гагарин",
+      "content": "3 hours ago - Происшествия В Челябинске движение трамваев встало из-за столкновения вагона с легковушкой",
+      "snippet": "3 hours ago - Происшествия В Челябинске движение трамваев встало из-за столкновения вагона с легковушкой",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:36.303780",
+      "tags": [],
+      "source_url": "/go/v1/AW1uZ6LduEcmayZtEAE_vw1sRHSt-DuvCrI_A5KpghVqSkdsh4F0iwXd9nPRa2c2jFYs7l6e-O748dL5S0DRED_q_oPbCKQkkkvOQOJkYGwTs9Yv3_kQ8JNci9xY-tQP3t0DswwczSaVGX1U-cBrriDHQCF7RBp4LlFc9UmOGOtX3fcsePuHHp6wxzDuvamg0FhhrOlzyV_mfhTGJkgH7OO9TQA"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Сбили женщину на пешеходном переходе на Шота Руставели в Челябинске - 18 декабря",
+      "content": "1 day ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - «Газель» сбила женщину на пешеходном переходе в Челябинске - Происшествия - 18 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:36.303852",
+      "tags": [],
+      "source_url": "/go/v1/AW1uZ6LduEcmayZtEAE_vw1sRHSt-DuvCrI_A5Kpg4NM5b_Ja3lfiwYfbA__R3GaBFmMFi3tWqp97qKJ4jXkTVgaHb-vcy9-dteAu2WvrVmEmUu17oWT5pepExf3e0ToZ2uSS7WNrbL-CMaWzXnSBDljvikD8Niod14QykOUx-EYgPwh5A44kZzTACUHbVc5tP0oTAAq4Yf_DTNRZGpzVtqfuQA"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "У деревни в Челябинской области, где сгорел дом, застряла пожарная машина разбит",
+      "content": "1 day ago - Происшествия «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+      "snippet": "1 day ago - Происшествия «Дом сгорел полностью»: в Челябинской области пожарная машина застряла на разбитой дороге у деревни",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:36.303873",
+      "tags": [],
+      "source_url": "/go/v1/AW1uZ6LduEcmayZtEAE_vw1sRHSt-DuvCrI_A5KphVW-ELkpjDrtPJBZY1nQm0djTHnbN7SE2ub-r4SLFz8BNJePXLItIsz1Lhn9dRDqM_Q1t7Zwp8uAPXv6fO8gjTjPOZX-RJxgo8cRjVr2m-DrcjMrDYICiEVQMP6VhOpWC-2305X7SSnluUs2twyxMDtIpv7xLQt550k5la4ZJ3MYzUZlEQA"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+      "content": "1 day ago - На месте работают экстренные службы · Источник: Дарья Пона / 74.RU · В селе Травники Чебаркульского района произошел взрыв.",
+      "snippet": "1 day ago - На месте работают экстренные службы · Источник: Дарья Пона / 74.RU · В селе Травники Чебаркульского района произошел взрыв.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:44.285967",
+      "tags": [],
+      "source_url": "/go/v1/AZ7SXGvPQxRTayZtEAGDIrrwK8UTshzeQrtNPpUngB1uAQRhadS2Gp_-kQJFrT3sCLyO5S3nzo1c4iv8dgzqiad_ibls86KPTS2to4rU6SOatd8y0OQUafP2pXRCz_uVGwNTnzX4LNzCKiHQWu1S5608ifJCNfISbxtZEGmZPJCuMgRHBZs1VEwvuTVTvuy8gjQjXR-7Nn5NU3jDbTwvMOcstAs"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "В «Транснефти» прокомментировали взрыв на нефтебазе под Челябинском - 18 декабря",
+      "content": "1 day ago - В ГУ МЧС по Челябинской области ранее рассказали, что в Травниках взорвались и загорелись две цистерны на площади 120…",
+      "snippet": "1 day ago - В ГУ МЧС по Челябинской области ранее рассказали, что в Травниках взорвались и загорелись две цистерны на площади 120…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:44.286014",
+      "tags": [],
+      "source_url": "/go/v1/AZ7SXGvPQxRTayZtEAGDIrrwK8UTshzeQrtNPpUngZSXt4aTFL5Bt8hF7tpwrhsaFnj4z2wxuiYIwQH3Mj3ijDztUNKM4mUFEGTl6EshL-SMbo833vc3qXCmBrgdJuVfx77Yxm26_TXrWgwS5haQ23_yAZQU66XwkDLi9WUuADIPhzyAW43i7pycegKWS_XiGvbcru9cDFN_LdFLGCS7ae_Y4wU"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "Из-за ДТП остановилось движение трамваев в Ленинском районе Челябинска | АиФ Чел",
+      "content": "1 hour ago - В аварии никто не пострадал · 19.12.2026 15:46",
+      "snippet": "1 hour ago - В аварии никто не пострадал · 19.12.2026 15:46",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:45.621508",
+      "tags": [],
+      "source_url": "/go/v1/AUzmc80jAyABayZtEAGqiR9B2i-TSQCMW1QkehRggalvnWbGik9yr0iAU5NkuoA4sE2FnnF6NIgvWlFvnM2RHPaFwTjr1GTNSR23L62wEJEygceOdiYe5474pb8OypYqVJlZ2_COhnsOVI9BwK5X23RbGjIxoMpkCtYiUK6duHua1x1dDTZj3jEKlMfr8BmtqHPhTrRE_4MV9F8LxzO0i2INCiXodU_GHRdxdZEAf_6zgNqSDHnoq8oRSYaoZfY2jgiv59grr_LwDI5iZt80boW1j7PkiPjhgFPkQGSC8KwI"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "Челябинская управляющая компания выплатит 500 тысяч рублей за травму пенсионерки",
+      "content": "3 hours ago - В Челябинске возбудили уголовное дело после падения женщины в колодец Компенсация за ЖКУ для пенсионеров: кто может получить…",
+      "snippet": "3 hours ago - В Челябинске возбудили уголовное дело после падения женщины в колодец Компенсация за ЖКУ для пенсионеров: кто может получить…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:45.621573",
+      "tags": [],
+      "source_url": "/go/v1/AUzmc80jAyABayZtEAGqiR9B2i-TSQCMW1QkehRgglhObNoxlrXvk45ldIGJtgTVXsMJNqBFEvTBU900CCT9RbkIqfD9AWZ0LR9T1aLHql9N6eshPrpRIy47q83sCj0VQgWMh-HSACZSY-dqMsdfL7_oJBvA-0kG0uUTsxGLX_VGzygeN8-ZYcqyjOkmqNlo6-M8xwUEk099N35WH9vSHzyIMKwiK_yIHIe8eMxZ_62yQcjWVBGns1jQ7tfdIF05M37CX2zb81kiVnHwbBgh-NUf5ehlIJHygt8-GRQYd8gN26tpCPu5g3ZwzC5ogsSLSSEnmFkE5eucJgY"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске | АиФ Челябинс",
+      "content": "20 hours ago - Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске.",
+      "snippet": "20 hours ago - Дрифтеры третий раз за 2 года врезаются в спортшколу в Челябинске.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:45.621599",
+      "tags": [],
+      "source_url": "/go/v1/AUzmc80jAyABayZtEAGqiR9B2i-TSQCMW1QkehRggwDLNhT_os5-AIjwFWBztdIYHLLmXrFOPyTlZXn-n48R1d5dSW_lYTHDexgg8HmGacW3WGjbcaJVmRfFzt3GA9_LM-bQqqZ0i3jmqmKELTyrVjiMKotySxjkZS1y_O-h7R9urG3G9F6oT2gOmkEZz5n458uABxY4vU9xj9IDiS3DzghoVyrUJcY9Y9eupoz15DpQt4pgEGfsxSljs5VN1E4LlhmnAYfB1h3wScrDLEaA3nyliYwLEAo"
+    },
+    {
+      "id": 9,
+      "platform": "ЧП и происшествия",
+      "title": "Авария с трамваем в Челябинске: движение в Ленинский район остановлено",
+      "content": "1 hour ago - Авария произошла на перекрестке улиц Дзержинского и Гагарина. Об этом сообщили в «ЧелябГЭТ».",
+      "snippet": "1 hour ago - Авария произошла на перекрестке улиц Дзержинского и Гагарина. Об этом сообщили в «ЧелябГЭТ».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:47.261539",
+      "tags": [],
+      "source_url": "/go/v1/AcO_qq6dJv8nayZtEAEEKcq2Y1U1el46M56P5AXWgAdMl8uXQAAxCxFnzYjkj1et9oRx36t4b58Ek8FOJp8aLDAo-ueCDkcK1606gY2c2jk8mGaKrcV5y9HsdOtAwfu1F6ToWZw-l-htLI-u8SxV0oU51W1q7UWOr7jXN9SHGebKSqvmHPJhqkVf1ZW7efO51LbLXnCX3P9HUxnVvtW2btyE9tRf4q7716Nx8wjHr1Ge4S1Ut4yhgTrU_jWd8ACshBd0A6rGQRmsavHcFyeHeaw6kO7_dwnwzQY_YWPNRPYQMnhijzQjrilf_BCME6j45ktdQ2jzAgs"
+    },
+    {
+      "id": 10,
+      "platform": "ЧП и происшествия",
+      "title": "Из-за ДТП остановилось движение трамваев в Ленинском районе Челябинска | АиФ Чел",
+      "content": "1 hour ago - 19.12.2026 15:46 · Хотя в вагоне были ... в ДТП не пострадал. В «ЧелябГЭТ» сообщили, что пришлось организовать движение до кольца Харлово.",
+      "snippet": "1 hour ago - 19.12.2026 15:46 · Хотя в вагоне были ... в ДТП не пострадал. В «ЧелябГЭТ» сообщили, что пришлось организовать движение до кольца Харлово.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:47.261583",
+      "tags": [],
+      "source_url": "/go/v1/AcO_qq6dJv8nayZtEAEEKcq2Y1U1el46M56P5AXWgbl23ZfIy7AurgYkhtoWufT0kIVamki_nl6axaU-shTkhIWs3AlRkhk80poD2U_Wf5V3LLqo7oDlq1Fgqr_PT5PgGwkP1UQT4t1QUSQs_USrLOZP6eXQ4rBU1lmb3WgKcGxxF-XLC4O6iphf4hi7-w6b8sPOig1kQaJ2b3HSNGKg_eAOfezepJtWH8gNOaGr5titrmG6CKt4sMJ9KJF9u2Qj8cewIFmtVIvKDG4pCfKFTPTV3Y6WO5W9OnttLGRKSNAB"
+    },
+    {
+      "id": 11,
+      "platform": "ЧП и происшествия",
+      "title": "Движение трамваев встало из-за аварии на перекрестке улиц Дзержинского и Гагарин",
+      "content": "3 hours ago - В Челябинске из-за ДТП встало движение трамваев в Ленинском районе. Маршруты временно изменены. - Происшествия - 19 декабря 2026 | 74.ру",
+      "snippet": "3 hours ago - В Челябинске из-за ДТП встало движение трамваев в Ленинском районе. Маршруты временно изменены. - Происшествия - 19 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-19T11:40:47.261602",
+      "tags": [],
+      "source_url": "/go/v1/AcO_qq6dJv8nayZtEAEEKcq2Y1U1el46M56P5AXWguHgi6-hOtTw4np5D1Ge10IbqyrTswOoLXnKTV967dA15Mg8oB4PGFlaBzJiW6ZLhPh_8KF1WtLUzNzQ1JS1u1D4r9fjevuFSa3K1Gh2QJTW6k0ZeW4wUirpSujszu20JfSKJdBF6uqsYB3Lit-JXzmHTzUQlXjFKn9OQ_2-tJbw1CJg3wY"
+    },
+    {
+      "id": 12,
+      "platform": "Городские события",
+      "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+      "content": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+      "snippet": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи. В мэрии пообещали подмести улицы.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-19T11:40:47.888993",
+      "tags": [],
+      "source_url": "/go/v1/AeWHaXYdnvJzayZtEAHEm9DZ7pp323PXTkqb8cOfgGMOZLi6kG1uNSpiCsF3svEj5-_r7UlabEJELcLYUnkI6aaglUErRLR747GnaQLpKycD9eWheOcT2FpPxx4tQM8la4r5RB98X-7_kFBcNT4_-3Edqdrhdp8wL-0Be4saY8CA6zD0dwkdBObfAu-HTy38v9H_fhY6XIc4M5f9Hu5AAg"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+      "content": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "snippet": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-19T11:40:47.889060",
+      "tags": [],
+      "source_url": "/go/v1/AeWHaXYdnvJzayZtEAHEm9DZ7pp323PXTkqb8cOfhLB8mGeLM9iZWHeV451DacvTsP0lZr-CQUQwYpV1k9VfOjM1IBZO-ZgQPniCpIH7e1TS7JgtLMXdfHsGJn-7auFIuLGuOVjCnIfMUMdZKXpnKuibxnbFcLVqpVq03GCghkohA95Ez_p_Ehh4NNFpZou0s3XKH_huLBA8whbMFd9wXMAr-gE"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "Дрифтеры врезались в здание школы на Труда в Челябинске - 18 декабря 2026 | 74.р",
+      "content": "1 day ago - …на языке Python с инструментами ИИ · «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска ·",
+      "snippet": "1 day ago - …на языке Python с инструментами ИИ · «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска ·",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-19T11:40:47.889114",
+      "tags": [],
+      "source_url": "/go/v1/AeWHaXYdnvJzayZtEAHEm9DZ7pp323PXTkqb8cOfhx20tIRw8BRr3ko5cjTNeMxte7gCZWmI6eMxqvVyHqeLw6Cu9vKBTQ_S5JKPy5e5yr9JerVdnQKUOksogN1r0A0XkaJMhyYZ_YwpAaKRVocKda82WgC9Dsr51P8KJS0eQYvzhRfk14mKdr-fRMeXKTWt-H2UKMWU4mkON9pI2_Z97H6dZA4"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "Дороги в Челябинске залили реагентами - 18 декабря 2026 | 74.ру",
+      "content": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи.",
+      "snippet": "1 day ago - В Челябинске 18 декабря дороги обработали реагентами, вызвав недовольство горожан из-за грязи.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-19T11:40:53.408318",
+      "tags": [],
+      "source_url": "/go/v1/Af-gmg9MQvhCayZtEAFREgm1kFusrOw2Ss1DS2_zgVr_SCnNhEVy4-IdxWqnj_fHdVdOChdefQ320CId-07GF1kGf-aRWwevrZi9zIaWVVhU5YMsqKS3_Hj-Xrf0sXYGFkmw2H_ydu4DVSVttR93moVh92Km1rXgMiAfW9voUQirx9gkFif3RC40gWcDsc0OzrGZH4trS0vi7NFHoGkzAg"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "Взрыв в селе Травники в Челябинской области: что случилось - 18 декабря 2026 | 7",
+      "content": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "snippet": "1 day ago - «Третий случай за два года»: дрифтеры врезались в здание спортивной школы в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-19T11:40:53.408371",
+      "tags": [],
+      "source_url": "/go/v1/Af-gmg9MQvhCayZtEAFREgm1kFusrOw2Ss1DS2_zgrdl3Gea8_tmvJ4n17E4M5ml3AZ3tczHS19EfdOvlYRhBRDv0vOS-axn29GKCYI_IKJtLAe2fD7C7Tr026ekkEWiuob7019LuDT1XVPEYPwfmbOiJmGXs3n4M0z1kE5jACvZoUHq7CH9q69YDy2CXXFO-D8qZxBKr4iIMffPIsjXVMN8Xgk"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 22,
+    "insights_found": 16
+  },
+  "ended_at": "2026-12-19T11:41:03.982007"
+}
