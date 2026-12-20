@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T15:11:09Z",
+  "timestamp": "2026-12-20T17:02:28Z",
   "error_type": "GitHubActionsFailure",
-  "error_message": "Traffic Research Agent workflow failed",
-  "source": "github_actions_traffic"
+  "error_message": "Chelyabinsk News Agent workflow failed",
+  "source": "github_actions_chelyabinsk"
 }
