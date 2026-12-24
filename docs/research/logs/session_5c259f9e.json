@@ -1,0 +1,455 @@
+{
+  "session_id": "5c259f9e",
+  "started_at": "2026-12-24T16:18:04.367729",
+  "config": "Traffic Research",
+  "research_targets": [
+    "VK",
+    "Threads",
+    "Yandex Direct"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-24T16:18:04.367744",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "5c259f9e",
+        "config": "Traffic Research",
+        "platforms": [
+          "VK",
+          "Threads",
+          "Yandex Direct"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:18:04.367777",
+      "action": "Starting VK research",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:18:04.367787",
+      "action": "Searching: ВКонтакте таргетинг лайфхаки 2026 эффективность аудитории",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:18:06.479220",
+      "action": "Searching: ВК реклама оптимизация бюджета ROI стратегия 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:18:21.647293",
+      "action": "Searching: ВКонтакте реклама время публикации объявлений лучшее",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:18:41.817739",
+      "action": "Searching: VK Ads новые фишки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:18:43.794459",
+      "action": "Searching: ВК таргет ошибки новичков как избежать",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:00.768665",
+      "action": "VK research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:00.768704",
+      "action": "Starting Threads research",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:00.768716",
+      "action": "Searching: Threads соцсеть Meta продвижение стратегия 2026 охват -ВКонтакте -вк",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:02.119484",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:02.119517",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:02.119532",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:02.119541",
+      "action": "Searching: Threads app хэштеги алгоритм охват 2026 -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:03.870293",
+      "action": "Searching: Threads Instagram Meta монетизация рост аудитории маркетинг",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:09.608291",
+      "action": "Searching: Threads соцсеть вирусный контент что работает -ВК -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:11.671798",
+      "action": "Threads research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:11.671843",
+      "action": "Starting Yandex Direct research",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:11.671856",
+      "action": "Searching: Яндекс Директ ключевые слова Wordstat лайфхаки 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:28.452567",
+      "action": "Searching: Яндекс Директ стратегия ставок оптимизация CPC 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:19:47.355976",
+      "action": "Searching: Яндекс Директ минус-слова фильтрация примеры",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:01.087118",
+      "action": "Searching: Яндекс Директ расширения объявлений CTR увеличение",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:02.665480",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить (полный обзор)",
+        "category": "optimization",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:02.665514",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить [полный обзор]",
+        "category": "optimization",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:02.665528",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Как повысить CTR объявлений в Яндекс Директ: эффективные методы увеличения клика",
+        "category": "optimization",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:02.665536",
+      "action": "Searching: Яндекс Директ новинки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:04.273834",
+      "action": "Yandex Direct research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-24T16:20:04.273881",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-24T16:20:04.273897",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 6,
+        "insights_by_platform": {
+          "Threads": 3,
+          "Yandex Direct": 3
+        },
+        "insights_by_category": {
+          "content_strategy": 3,
+          "optimization": 3
+        },
+        "top_categories": [
+          [
+            "content_strategy",
+            [
+              {
+                "id": 1,
+                "platform": "Threads",
+                "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+                "content": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+                "snippet": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-24T16:19:02.119469",
+                "tags": [],
+                "source_url": "/go/v1/Ac1UE64KsEMMay1F9AEbclN9Y5MY3DJHdjA9XbRRgEeAfwbjduHSzMLYD-DfHdWm3fBFMihmiWEOw2WN59KzT2_FSL727Uss1-fkANrVaYmdCy8gAeJ6bs15jzEejQOEgxV3x1ky9jkq6M6tbFTGHaTRzepeFHEcQRqQy3SqMAlQ1S84I6GBpmyz952AtiqUJ8TMzmCdiJ0DbBakWEbYumCmXO-QnhoHDVr-r0w95obqCiy9JVqm9BeiB-UPRGwlcsPnh9Taw_2VcGUAAA"
+              },
+              {
+                "id": 2,
+                "platform": "Threads",
+                "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+                "content": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+                "snippet": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-24T16:19:02.119511",
+                "tags": [],
+                "source_url": "/go/v1/Ac1UE64KsEMMay1F9AEbclN9Y5MY3DJHdjA9XbRRgfMzS_PfZnvF-FjSHbZKgscD4bo2JoiHIaTRczHlhtFLcnzahcjds2o_khDgEni-4sDs6tBqMaQ0VqtdPkRnL_tS0stTv4vJto5E1nkS9vcx26zq4nFOpg5a1473sTNLfMh-XABBTo81YCnebtM16hg_xPIgxZKaVpF9UnXptOjQAxsubhgJ"
+              },
+              {
+                "id": 3,
+                "platform": "Threads",
+                "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+                "content": "September 27, 2026 - Просмотры показывают охват, но сами по себе мало что говорят. Ответы показывают, что пост начал разговор, — главный сигнал в Threads.",
+                "snippet": "September 27, 2026 - Просмотры показывают охват, но сами по себе мало что говорят. Ответы показывают, что пост начал разговор, — главный сигнал в Threads.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-24T16:19:02.119527",
+                "tags": [],
+                "source_url": "/go/v1/Ac1UE64KsEMMay1F9AEbclN9Y5MY3DJHdjA9XbRRgmHyup0MrAyNwZHhTVPpiwIH1CtQ15c0kmDPcy_jOBZiKrU9BTh9Nt2EZ-t7ZEeVIYN5cnUV_-j4DqEtGscdke8GhrmQURZdKwnz39CJLilBmqsReiNlEwqSPJQkXDNJ0HEdbdyiHXHRPQDyzZvjPxguZr6IRL1sr_dHtx3MGqBFCV162dhezJZnK8ukcgqRwm5V0Ac"
+              }
+            ]
+          ],
+          [
+            "optimization",
+            [
+              {
+                "id": 4,
+                "platform": "Yandex Direct",
+                "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить (полный обзор)",
+                "content": "December 25, 2024 - Один из наиболее простых и эффективных способов увеличить CTR объявлений — проработать дополнительные элементы, или расширения.",
+                "snippet": "December 25, 2024 - Один из наиболее простых и эффективных способов увеличить CTR объявлений — проработать дополнительные элементы, или расширения.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "optimization",
+                "confidence": 8,
+                "discovered_at": "2026-12-24T16:20:02.665440",
+                "tags": [],
+                "source_url": "/go/v1/AekOsRPiywy7ay1GMAFyl7aEug-St7anI6wSS5YogLuBkrWQWKwTh1lODbplqY0xK-9P8AMustnPKr4ixKaVDSOe2gRMv_WamH9fk0XTUy89uCuZXlPTojkiiJKVKXdZ9oFQlDaaasI_DoMJTgxNwQwvklP0FTbAi5Gju-10ZYZihPXxikzIFfeu8EwqFwd7f1YHjk8YQXCXwGm9uhT4rcusjD67R0V27O9JV0zwZEKC7uQVsbb3PV5VlHksY6-knR1z4oEQ3BJy5LC93AIlLsOGrwjFtZ4A"
+              },
+              {
+                "id": 5,
+                "platform": "Yandex Direct",
+                "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить [полный обзор]",
+                "content": "July 14, 2026 - …обзор возможностейРасширения делают объявления заметнее, повышают CTR и помогают занимать больше места в поисковой выдаче.",
+                "snippet": "July 14, 2026 - …обзор возможностейРасширения делают объявления заметнее, повышают CTR и помогают занимать больше места в поисковой выдаче.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "optimization",
+                "confidence": 8,
+                "discovered_at": "2026-12-24T16:20:02.665509",
+                "tags": [],
+                "source_url": "/go/v1/AekOsRPiywy7ay1GMAFyl7aEug-St7anI6wSS5YogSb3pJOZ7UhbFvfO6BAiYvprRWqd3HPh2L33VIJ52j1hToUofzQWbxB39D1fnU2QvASG76I6pvNbWuNTU3FK-NXSq4neSJKj5ROkLNrIVo5dEQ9QXNM-vcudWWyc8C4tzsMrWhrrlAsIXB9lHDDUgNG2bmdqOGdBIqodpJSTnlHerbX00nuz5XOUImX_kFwoD4spGikK"
+              },
+              {
+                "id": 6,
+                "platform": "Yandex Direct",
+                "title": "Как повысить CTR объявлений в Яндекс Директ: эффективные методы увеличения клика",
+                "content": "September 16, 2024 - Расширения: быстрые ссылки, уточнения и визитки увеличивают видимость.",
+                "snippet": "September 16, 2024 - Расширения: быстрые ссылки, уточнения и визитки увеличивают видимость.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "optimization",
+                "confidence": 8,
+                "discovered_at": "2026-12-24T16:20:02.665524",
+                "tags": [],
+                "source_url": "/go/v1/AekOsRPiywy7ay1GMAFyl7aEug-St7anI6wSS5YoggYU-ME19RGriOt02gKR63bKsravt3NeCRJddCh16r2foVm9CkcG-gmjLqZO8hWrqx8yRFtYujEDndUdSsc7DWGP5PjZjjJBXf0rL9F3RS1o8Yb5MvEMykXyPMAPf3V2-p95zD8RqdiwAcApu0VLaoKA9t3sEjOSGI17404Rp92cxpDdL5jnjwM"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "Threads",
+      "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+      "content": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+      "snippet": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-24T16:19:02.119469",
+      "tags": [],
+      "source_url": "/go/v1/Ac1UE64KsEMMay1F9AEbclN9Y5MY3DJHdjA9XbRRgEeAfwbjduHSzMLYD-DfHdWm3fBFMihmiWEOw2WN59KzT2_FSL727Uss1-fkANrVaYmdCy8gAeJ6bs15jzEejQOEgxV3x1ky9jkq6M6tbFTGHaTRzepeFHEcQRqQy3SqMAlQ1S84I6GBpmyz952AtiqUJ8TMzmCdiJ0DbBakWEbYumCmXO-QnhoHDVr-r0w95obqCiy9JVqm9BeiB-UPRGwlcsPnh9Taw_2VcGUAAA"
+    },
+    {
+      "id": 2,
+      "platform": "Threads",
+      "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+      "content": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+      "snippet": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-24T16:19:02.119511",
+      "tags": [],
+      "source_url": "/go/v1/Ac1UE64KsEMMay1F9AEbclN9Y5MY3DJHdjA9XbRRgfMzS_PfZnvF-FjSHbZKgscD4bo2JoiHIaTRczHlhtFLcnzahcjds2o_khDgEni-4sDs6tBqMaQ0VqtdPkRnL_tS0stTv4vJto5E1nkS9vcx26zq4nFOpg5a1473sTNLfMh-XABBTo81YCnebtM16hg_xPIgxZKaVpF9UnXptOjQAxsubhgJ"
+    },
+    {
+      "id": 3,
+      "platform": "Threads",
+      "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+      "content": "September 27, 2026 - Просмотры показывают охват, но сами по себе мало что говорят. Ответы показывают, что пост начал разговор, — главный сигнал в Threads.",
+      "snippet": "September 27, 2026 - Просмотры показывают охват, но сами по себе мало что говорят. Ответы показывают, что пост начал разговор, — главный сигнал в Threads.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-24T16:19:02.119527",
+      "tags": [],
+      "source_url": "/go/v1/Ac1UE64KsEMMay1F9AEbclN9Y5MY3DJHdjA9XbRRgmHyup0MrAyNwZHhTVPpiwIH1CtQ15c0kmDPcy_jOBZiKrU9BTh9Nt2EZ-t7ZEeVIYN5cnUV_-j4DqEtGscdke8GhrmQURZdKwnz39CJLilBmqsReiNlEwqSPJQkXDNJ0HEdbdyiHXHRPQDyzZvjPxguZr6IRL1sr_dHtx3MGqBFCV162dhezJZnK8ukcgqRwm5V0Ac"
+    },
+    {
+      "id": 4,
+      "platform": "Yandex Direct",
+      "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить (полный обзор)",
+      "content": "December 25, 2024 - Один из наиболее простых и эффективных способов увеличить CTR объявлений — проработать дополнительные элементы, или расширения.",
+      "snippet": "December 25, 2024 - Один из наиболее простых и эффективных способов увеличить CTR объявлений — проработать дополнительные элементы, или расширения.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "optimization",
+      "confidence": 8,
+      "discovered_at": "2026-12-24T16:20:02.665440",
+      "tags": [],
+      "source_url": "/go/v1/AekOsRPiywy7ay1GMAFyl7aEug-St7anI6wSS5YogLuBkrWQWKwTh1lODbplqY0xK-9P8AMustnPKr4ixKaVDSOe2gRMv_WamH9fk0XTUy89uCuZXlPTojkiiJKVKXdZ9oFQlDaaasI_DoMJTgxNwQwvklP0FTbAi5Gju-10ZYZihPXxikzIFfeu8EwqFwd7f1YHjk8YQXCXwGm9uhT4rcusjD67R0V27O9JV0zwZEKC7uQVsbb3PV5VlHksY6-knR1z4oEQ3BJy5LC93AIlLsOGrwjFtZ4A"
+    },
+    {
+      "id": 5,
+      "platform": "Yandex Direct",
+      "title": "Расширения в Яндекс Директе: для чего они нужны и как их добавить [полный обзор]",
+      "content": "July 14, 2026 - …обзор возможностейРасширения делают объявления заметнее, повышают CTR и помогают занимать больше места в поисковой выдаче.",
+      "snippet": "July 14, 2026 - …обзор возможностейРасширения делают объявления заметнее, повышают CTR и помогают занимать больше места в поисковой выдаче.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "optimization",
+      "confidence": 8,
+      "discovered_at": "2026-12-24T16:20:02.665509",
+      "tags": [],
+      "source_url": "/go/v1/AekOsRPiywy7ay1GMAFyl7aEug-St7anI6wSS5YogSb3pJOZ7UhbFvfO6BAiYvprRWqd3HPh2L33VIJ52j1hToUofzQWbxB39D1fnU2QvASG76I6pvNbWuNTU3FK-NXSq4neSJKj5ROkLNrIVo5dEQ9QXNM-vcudWWyc8C4tzsMrWhrrlAsIXB9lHDDUgNG2bmdqOGdBIqodpJSTnlHerbX00nuz5XOUImX_kFwoD4spGikK"
+    },
+    {
+      "id": 6,
+      "platform": "Yandex Direct",
+      "title": "Как повысить CTR объявлений в Яндекс Директ: эффективные методы увеличения клика",
+      "content": "September 16, 2024 - Расширения: быстрые ссылки, уточнения и визитки увеличивают видимость.",
+      "snippet": "September 16, 2024 - Расширения: быстрые ссылки, уточнения и визитки увеличивают видимость.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "optimization",
+      "confidence": 8,
+      "discovered_at": "2026-12-24T16:20:02.665524",
+      "tags": [],
+      "source_url": "/go/v1/AekOsRPiywy7ay1GMAFyl7aEug-St7anI6wSS5YoggYU-ME19RGriOt02gKR63bKsravt3NeCRJddCh16r2foVm9CkcG-gmjLqZO8hWrqx8yRFtYujEDndUdSsc7DWGP5PjZjjJBXf0rL9F3RS1o8Yb5MvEMykXyPMAPf3V2-p95zD8RqdiwAcApu0VLaoKA9t3sEjOSGI17404Rp92cxpDdL5jnjwM"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 27,
+    "insights_found": 6
+  },
+  "ended_at": "2026-12-24T16:20:04.274044"
+}
