@@ -1,0 +1,986 @@
+{
+  "session_id": "e6f938a3",
+  "started_at": "2026-12-25T13:19:27.109884",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-25T13:19:27.109901",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "e6f938a3",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:27.109943",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:27.109959",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:41.913882",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Обрушение на шахте произошло на глубине 712 метров ...",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:41.913916",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:47.926203",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:48.817118",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:48.817160",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Грузовик загорелся возле стройки метротрама на проспекте Победы в Челябинске - 2",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:48.817185",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Принят бюджет Челябинска - 24 декабря 2026 | 74.ру",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:48.817199",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:50.246807",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Два человека погибли при ЧП на шахте Восточной в Пласте Челябинской области - 25",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:50.246850",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:50.246866",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:51.359388",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:51.359441",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:51.359477",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Обрушение в шахте ЮГК в Челябинской области: что известно о гибели двух горняков",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:51.359496",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:58.985574",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Страшная авария в Вельском округе унесла жизнь ...",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:58.985618",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 10
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:58.985640",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:19:58.985658",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:08.124700",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Новости здравоохранения и медицины Челябинска за сегодня",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:08.124729",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:09.052174",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:09.052210",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Что произошло между Россией и Украиной за 2026 год: главные события СВО - 25 дек",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:09.052235",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:09.052249",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:10.876397",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Принят бюджет Челябинска - 24 декабря 2026 | 74.ру",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:10.876435",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Детские поликлиники № 4 и № 8 Челябинска присоединят к ДГКБ № 1 - 24 декабря 202",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:10.876458",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Опять столица автоподстав? Челябинск приблизился к красной зоне убыточности ОСАГ",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:10.876471",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:16.103952",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Грузовик загорелся возле стройки метротрама на проспекте ...",
+        "category": "infrastructure",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:16.103984",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:26.995322",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 8
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:26.995358",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:26.995374",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:28.478752",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:29.750131",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:30.732015",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:31.510876",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Солнцев участвует в заседании Госсовета о сохранении наследия страны | Южный Ура",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:31.510912",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Уральские ученые отправились на поиски упавшего в Свердловской области метеорита",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:31.510934",
+      "action": "New insight discovered: Общество и жизнь",
+      "status": "success",
+      "details": {
+        "title": "Ручное управление смыслами: колонка шеф-редактора ЕАН о свердловских идеологичес",
+        "category": "regional",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:31.510974",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-25T13:20:31.510989",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-25T13:20:31.511017",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 21,
+        "insights_by_platform": {
+          "ЧП и происшествия": 10,
+          "Городские события": 8,
+          "Общество и жизнь": 3
+        },
+        "insights_by_category": {
+          "incidents": 4,
+          "crime": 3,
+          "emergency": 2,
+          "accidents": 1,
+          "news": 1,
+          "highlights": 3,
+          "government": 3,
+          "infrastructure": 1,
+          "regional": 3
+        },
+        "top_categories": [
+          [
+            "incidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Обрушение на шахте произошло на глубине 712 метров ...",
+                "content": "Из-за обрушения горной породы объемом 8 кубических метров на глубине 712 метров на шахте «Восточная» погибли два горняка; остальные 76 из 78 сотрудников были успешно эвакуированы. В связи с ЧП подземные работы на объекте полностью остановлены. Региональные власти и руководство компании ЮГК обязались оказать семьям погибших всю необходимую материальную и психологическую помощь. Ситуация находится на особом контроле губернатора, на место направлены дополнительные медицинские специалисты.",
+                "snippet": "13 hours ago · Два горняка погибли в шахте «Восточная» в Пласте, еще 76 спаслись. Подробности ЧП на глубине 712 метров рассказали в МЧС. - Происшествия - 25 декабря 2026 | 74.ру",
+                "summary": "Из-за обрушения горной породы объемом 8 кубических метров на глубине 712 метров на шахте «Восточная» погибли два горняка; остальные 76 из 78 сотрудников были успешно эвакуированы. В связи с ЧП подземные работы на объекте полностью остановлены. Региональные власти и руководство компании ЮГК обязались оказать семьям погибших всю необходимую материальную и психологическую помощь. Ситуация находится на особом контроле губернатора, на место направлены дополнительные медицинские специалисты.",
+                "source_published_at": "2026-12-25T12:32",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:41.913862",
+                "tags": [],
+                "source_url": "https://74.ru/text/incidents/2026/12/25/76857849/"
+              },
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+                "content": "7 hours ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+                "snippet": "7 hours ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:51.359365",
+                "tags": [],
+                "source_url": "/go/v1/AYwSb2p5sPqKay5tRAGNe3FjxKO4knQE7cwPHYm4gaIrbB8Nvm7j6GdgvnxtPv4-T-50PM_jeyNCLZZjmqaHwUlmnvCn54Ow7xOs2IJm4otUeY_QL60BCnANqdmpH5RAnSwy6PYFBTy1FcJTrbcSAExMHtnLJcSNHYs9rMlSUdpuS-dPdYtw6pYx4ByjZWGUA_xwSZF13g-zfNtxAw_ENVk7BgU"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+                "content": "4 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+                "snippet": "4 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:51.359427",
+                "tags": [],
+                "source_url": "/go/v1/AYwSb2p5sPqKay5tRAGNe3FjxKO4knQE7cwPHYm4hNnHqkwZcJ4msz6GK5cnCzaz1B5wEvTzTTPllmc6fDd2BeM6rZXrytaFOd9or6eeAuK6GX4Qqf8T9G8lm5zFa9900w2H3BcsySpl5Y0IVQ7Y-57LB_vzRnOXzWT7df7diDBWNm_IwPA3f_L7dU-SoX0HFnu0GXqrMTsV1n71Hg_MBA"
+              },
+              {
+                "id": 9,
+                "platform": "ЧП и происшествия",
+                "title": "Обрушение в шахте ЮГК в Челябинской области: что известно о гибели двух горняков",
+                "content": "3 hours ago - 25 декабря 2026, 10:00 · https://vk.ru/ugcplast. Два работника погибли при обрушении породы на шахте «Восточная» в Челябинской области.",
+                "snippet": "3 hours ago - 25 декабря 2026, 10:00 · https://vk.ru/ugcplast. Два работника погибли при обрушении породы на шахте «Восточная» в Челябинской области.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:51.359464",
+                "tags": [],
+                "source_url": "/go/v1/AYwSb2p5sPqKay5tRAGNe3FjxKO4knQE7cwPHYm4hveawfDG9RIUqHk37TBz7MTc-r_zG9e40GH_8qlfddIg3binMdNV5OyI7j5wiBe7FKL2hLFa8_RecGkrLnn5wGQygn-qmZPPYy_Atw9LZfhYvIl_t52RppORDNfOHCdnjyKVKRxUsdRQ_JsrPvp1Aovr28k7xF-pZaJR2n38r89KtclwRCiqmDVWaTYCKraErtQBP9nOwl6Z4y0t6TgM4W0qEaKpb46Qo922xCZYu8xZNU-yxUZpN5xtV2WjaXQkiYnAW6h2rTZtVXulBA"
+              }
+            ]
+          ],
+          [
+            "crime",
+            [
+              {
+                "id": 2,
+                "platform": "ЧП и происшествия",
+                "title": "Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+                "content": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+                "snippet": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:48.817101",
+                "tags": [],
+                "source_url": "/go/v1/AfBoboZ__s5tay5tRAFJZ9UxnPlzSoWgpZRJdHE0gEIFKzq8KEoBOWNsOl-0nngxXzaqmPNQ2jcVSvmu-6Jb4LUruTD8Tw5YMH_ZcaBTMGfxlxhh0cbaRmjP1JVSD27x8easAbY0EkhR6U6YU7DrtANTxO8ar9FXOiK8ZeAkQ_6s7wNYFTvVJ867CeCyzJyxGzG-cX7F6uE68bFb1j7p0ZqBrws"
+              },
+              {
+                "id": 3,
+                "platform": "ЧП и происшествия",
+                "title": "Грузовик загорелся возле стройки метротрама на проспекте Победы в Челябинске - 2",
+                "content": "2 hours ago - Происшествия «Боюсь, там только угли»: столб дыма поднялся над Челябинском возле стройки метротрама · На место отправили сразу…",
+                "snippet": "2 hours ago - Происшествия «Боюсь, там только угли»: столб дыма поднялся над Челябинском возле стройки метротрама · На место отправили сразу…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:48.817150",
+                "tags": [],
+                "source_url": "/go/v1/AfBoboZ__s5tay5tRAFJZ9UxnPlzSoWgpZRJdHE0gU-UT9uouac0Sz-lyPe2HThxcwKyK5i-xI155KFkw29mSbyWGMX_8twnbDdS9hidCzn_--YE5M34dZYn4vRbkfMS2uu_O_f4Mca74nh-v18zJ2FrEoJfnP55CkFtgjmjePTGdo56jMQ-A6R3nSD74H7Ud9fY5pR-UkzQfOi-QAtc8oor0Q4"
+              },
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "Принят бюджет Челябинска - 24 декабря 2026 | 74.ру",
+                "content": "1 day ago - Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+                "snippet": "1 day ago - Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+                "summary": "",
+                "source_published_at": "",
+                "category": "crime",
+                "confidence": 8,
+                "discovered_at": "2026-12-25T13:19:48.817178",
+                "tags": [],
+                "source_url": "/go/v1/AfBoboZ__s5tay5tRAFJZ9UxnPlzSoWgpZRJdHE0i9Z9_d_7b7GezPIviyRDMd0Ubur3ifExSptKfouKAESGL0EvjXxb1mZbsJ7YxRi-a_c3ANkOu0HMWFM6v1Xstn31-OeTsy9NCtDw49EwsT9LTnQ28AjS_hB43Sw4xWjoW47ubZ_QLlwustdYN4LpfqS7MKw4rERceaswFTknK7YanxQU_AE"
+              }
+            ]
+          ],
+          [
+            "highlights",
+            [
+              {
+                "id": 12,
+                "platform": "Городские события",
+                "title": "Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+                "content": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+                "snippet": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:09.052159",
+                "tags": [],
+                "source_url": "/go/v1/AUfRQpwCqkzEay5tgAE8n7kt94Zb2h4BG5KY4Ig2gAzChc1LNm90w1LoHxKfi9IkIGwKd7XF0Pj2b352lxq0YhQ87PhicK-RD4Xz2STBtWmtLDUmqw_6u_gZJA7n8m6iWIVeE7T6vPmw5j070mzk205ijhqPskgBfFTGulXphw2udWEg-tI1lKLGu5FWRnRT5ugYwvf5efCT0_sTNqw5SELgtwY"
+              },
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "Что произошло между Россией и Украиной за 2026 год: главные события СВО - 25 дек",
+                "content": "3 hours ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "snippet": "3 hours ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:09.052201",
+                "tags": [],
+                "source_url": "/go/v1/AUfRQpwCqkzEay5tgAE8n7kt94Zb2h4BG5KY4Ig2gn34jwaH41jezOnxbeGC9uNGdNt_LwSoe87eE_wWREPsPW-tXUn4wL4Yvj7_bkyYxV2dkuFGdrlAQ-CTlegrlRx-73iLIgdpURRPLURrqx73u-W2yBv5byA7Njh6uKUglkMh5fC-EkTxrucqosqSq8KoPIMxVPuJG_7eXFwLYJn3BA"
+              },
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+                "content": "4 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "snippet": "4 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "summary": "",
+                "source_published_at": "",
+                "category": "highlights",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:09.052227",
+                "tags": [],
+                "source_url": "/go/v1/AUfRQpwCqkzEay5tgAE8n7kt94Zb2h4BG5KY4Ig2g-N5PYTH4HKaMmFP6NtZVWgjgrfVlShUIAec90-MQYGH4lxJpgGzxGuS9X3lof0QLIPg1bL7wxfGGUDBt3amXFy8EBrlit3Kj-gBuLO_V58vm0wroHSEAB7A9vnW3qyU3ipU_hhoB_yaecSEW9YnSE2DLkdd8I4OV2D2fR5oMrwBmXcfwwk"
+              }
+            ]
+          ],
+          [
+            "government",
+            [
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "Принят бюджет Челябинска - 24 декабря 2026 | 74.ру",
+                "content": "1 day ago - Депутаты Челябинска утвердили бюджет на 2027 год - Экономика - 24 декабря 2026 | 74.ру",
+                "snippet": "1 day ago - Депутаты Челябинска утвердили бюджет на 2027 год - Экономика - 24 декабря 2026 | 74.ру",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:10.876382",
+                "tags": [],
+                "source_url": "/go/v1/Aeaeh0Y_S7gHay5tgAFr1EuQ_WAdel32bFVZhSEqgQ7tz9Yvagzd-WyIyzC6gY4sADpOafhiz_QDpxWbQ7pPORE0YS7povdW0f14FxZHfd4CkxKDRF7CXlSEFi936DeWvpxCKYrDUPwXHCvpzmmnZ3ij76Z9bmUIweHXNzqOCnLI0GZrslUXCo9EnvrYAJO5KaBY25c3wKLZWMAOOR2eF8PAdwI"
+              },
+              {
+                "id": 16,
+                "platform": "Городские события",
+                "title": "Детские поликлиники № 4 и № 8 Челябинска присоединят к ДГКБ № 1 - 24 декабря 202",
+                "content": "1 day ago - По данным 74.RU, их планируют присоединить к больнице № 1 на ЧТЗ. А теперь очередь дошла и до Челябинска.",
+                "snippet": "1 day ago - По данным 74.RU, их планируют присоединить к больнице № 1 на ЧТЗ. А теперь очередь дошла и до Челябинска.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:10.876427",
+                "tags": [],
+                "source_url": "/go/v1/Aeaeh0Y_S7gHay5tgAFr1EuQ_WAdel32bFVZhSEqguDxqj2wtms7PhUWz_KGa5R6-_tVdc4MiKscr6BmP7AYrrAAhDw7Kw_UJOQeeIolZmX_wZzeu8m9KAr8VaQQWx-6HJrjm7KFnDyyJOeOq2_Pm85Im9kwO2YmsfxJQCAU-ApP8APpk3u8WUACN6FWPFotTb4_HRcO4JSdjn0AzUgm-AE"
+              },
+              {
+                "id": 17,
+                "platform": "Городские события",
+                "title": "Опять столица автоподстав? Челябинск приблизился к красной зоне убыточности ОСАГ",
+                "content": "2 days ago - Сами страховщики считают, что для системного решения проблемы необходимо объединить усилия служб безопасности компаний, региональных…",
+                "snippet": "2 days ago - Сами страховщики считают, что для системного решения проблемы необходимо объединить усилия служб безопасности компаний, региональных…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:10.876451",
+                "tags": [],
+                "source_url": "/go/v1/Aeaeh0Y_S7gHay5tgAFr1EuQ_WAdel32bFVZhSEqg2syw-fPuOmkM1rIlkmmKo25tVnazHj90AiZq3ZQjjbm8e_XnWgi5mDdNd6C3Ww8ajWb9TxB0J-nG5ALOEVb8w-REiTOmaBSy5v-SRrVzaSvUnWd9dwijcncInwjxob5BI9xm6KqSBfsjFD95ikaHe1DELiBxIXERpew_PvyMzwH"
+              }
+            ]
+          ],
+          [
+            "regional",
+            [
+              {
+                "id": 19,
+                "platform": "Общество и жизнь",
+                "title": "Солнцев участвует в заседании Госсовета о сохранении наследия страны | Южный Ура",
+                "content": "1 day ago - Уходящий 2026-й выдался непростым, но область справилась со всеми вызовами",
+                "snippet": "1 day ago - Уходящий 2026-й выдался непростым, но область справилась со всеми вызовами",
+                "summary": "",
+                "source_published_at": "",
+                "category": "regional",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:31.510860",
+                "tags": [],
+                "source_url": "/go/v1/AY__FGYwSuiCay5tgAFMSFcMOKanlFaN63CtjlkdgU-V73F7XZEHoDniokf38Z9jN2XOhkyjWUrAvRJw61jAYn1i3sPh0N1oyU85_KQcHI9DT475R-8DUssvROSKJ1iOPu8eNTaXUs4MwkNn3PbesCWNgni3UVHuMmGbqyMIVoyIGh1ueD1Jyj54biduSBLFA0yJFQA4UAxmDzQK8jzSa4U1DPoz1rrnuW_fNdjoR6afGMzqWUwObLZDNw96MxWFN2nhB035nhYz5dDa2G8JOwc3FPJTOxai-CsN"
+              },
+              {
+                "id": 20,
+                "platform": "Общество и жизнь",
+                "title": "Уральские ученые отправились на поиски упавшего в Свердловской области метеорита",
+                "content": "1 day ago - 24 декабря 2026, 14:12 · Ученые ищут фрагменты метеорита, пролет которого наблюдался 21 декабря сразу в нескольких регионах…",
+                "snippet": "1 day ago - 24 декабря 2026, 14:12 · Ученые ищут фрагменты метеорита, пролет которого наблюдался 21 декабря сразу в нескольких регионах…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "regional",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:31.510904",
+                "tags": [],
+                "source_url": "/go/v1/AY__FGYwSuiCay5tgAFMSFcMOKanlFaN63CtjlkdglMp3nC8HtRovCpYisKBqmZXU8HDCebOtnRYFGwwBdhWOdPBU5PpAJaItCae1UZX7G2zO18GP09mheUUOyFwvVE8TwnaQKYOCPmtjKWGvBjGzutl7x7_KtJK1BWCpk_wTc5XaIwDzCyLeNxu8I9i3VMWP8KyvdixKgbZJwTotrNqNgQ"
+              },
+              {
+                "id": 21,
+                "platform": "Общество и жизнь",
+                "title": "Ручное управление смыслами: колонка шеф-редактора ЕАН о свердловских идеологичес",
+                "content": "1 day ago - В Екатеринбурге умер бывший директор Уральского компрессорного завода · В Центробанке рассказали об изменении цен в Тюменской…",
+                "snippet": "1 day ago - В Екатеринбурге умер бывший директор Уральского компрессорного завода · В Центробанке рассказали об изменении цен в Тюменской…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "regional",
+                "confidence": 7,
+                "discovered_at": "2026-12-25T13:20:31.510928",
+                "tags": [],
+                "source_url": "/go/v1/AY__FGYwSuiCay5tgAFMSFcMOKanlFaN63Ctjlkdg-pvMjIIB1kk9rZ13EswXydesig9-Q1K6OisWJv2O64FZ_yaDzRN1kuF_hGAhSYLIGumy7IGnBh7A6FR3PW3VmKSYJ9_p_8ARvLmUgHCB07oi1bc18O2y3a9ecBtn29qfWGnn_OswEae5fL3gt-DsJK2GWnFFhG1l17RruFvdyTUKVSvyWe147GpnVKBO54Y3_KV3GN08XloMQt6VRNWW9rJF0KO5IZG4T2z-Rod97QdRwzAGdvwzvJTZ3iDL11Rp3fFdhO3x5-kDZF1Te2ETA7BQAwpPLUUXFzXy9BY8EmYrmkJ"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Обрушение на шахте произошло на глубине 712 метров ...",
+      "content": "Из-за обрушения горной породы объемом 8 кубических метров на глубине 712 метров на шахте «Восточная» погибли два горняка; остальные 76 из 78 сотрудников были успешно эвакуированы. В связи с ЧП подземные работы на объекте полностью остановлены. Региональные власти и руководство компании ЮГК обязались оказать семьям погибших всю необходимую материальную и психологическую помощь. Ситуация находится на особом контроле губернатора, на место направлены дополнительные медицинские специалисты.",
+      "snippet": "13 hours ago · Два горняка погибли в шахте «Восточная» в Пласте, еще 76 спаслись. Подробности ЧП на глубине 712 метров рассказали в МЧС. - Происшествия - 25 декабря 2026 | 74.ру",
+      "summary": "Из-за обрушения горной породы объемом 8 кубических метров на глубине 712 метров на шахте «Восточная» погибли два горняка; остальные 76 из 78 сотрудников были успешно эвакуированы. В связи с ЧП подземные работы на объекте полностью остановлены. Региональные власти и руководство компании ЮГК обязались оказать семьям погибших всю необходимую материальную и психологическую помощь. Ситуация находится на особом контроле губернатора, на место направлены дополнительные медицинские специалисты.",
+      "source_published_at": "2026-12-25T12:32",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:41.913862",
+      "tags": [],
+      "source_url": "https://74.ru/text/incidents/2026/12/25/76857849/"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+      "content": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+      "snippet": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:48.817101",
+      "tags": [],
+      "source_url": "/go/v1/AfBoboZ__s5tay5tRAFJZ9UxnPlzSoWgpZRJdHE0gEIFKzq8KEoBOWNsOl-0nngxXzaqmPNQ2jcVSvmu-6Jb4LUruTD8Tw5YMH_ZcaBTMGfxlxhh0cbaRmjP1JVSD27x8easAbY0EkhR6U6YU7DrtANTxO8ar9FXOiK8ZeAkQ_6s7wNYFTvVJ867CeCyzJyxGzG-cX7F6uE68bFb1j7p0ZqBrws"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Грузовик загорелся возле стройки метротрама на проспекте Победы в Челябинске - 2",
+      "content": "2 hours ago - Происшествия «Боюсь, там только угли»: столб дыма поднялся над Челябинском возле стройки метротрама · На место отправили сразу…",
+      "snippet": "2 hours ago - Происшествия «Боюсь, там только угли»: столб дыма поднялся над Челябинском возле стройки метротрама · На место отправили сразу…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:48.817150",
+      "tags": [],
+      "source_url": "/go/v1/AfBoboZ__s5tay5tRAFJZ9UxnPlzSoWgpZRJdHE0gU-UT9uouac0Sz-lyPe2HThxcwKyK5i-xI155KFkw29mSbyWGMX_8twnbDdS9hidCzn_--YE5M34dZYn4vRbkfMS2uu_O_f4Mca74nh-v18zJ2FrEoJfnP55CkFtgjmjePTGdo56jMQ-A6R3nSD74H7Ud9fY5pR-UkzQfOi-QAtc8oor0Q4"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "Принят бюджет Челябинска - 24 декабря 2026 | 74.ру",
+      "content": "1 day ago - Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+      "snippet": "1 day ago - Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:48.817178",
+      "tags": [],
+      "source_url": "/go/v1/AfBoboZ__s5tay5tRAFJZ9UxnPlzSoWgpZRJdHE0i9Z9_d_7b7GezPIviyRDMd0Ubur3ifExSptKfouKAESGL0EvjXxb1mZbsJ7YxRi-a_c3ANkOu0HMWFM6v1Xstn31-OeTsy9NCtDw49EwsT9LTnQ28AjS_hB43Sw4xWjoW47ubZ_QLlwustdYN4LpfqS7MKw4rERceaswFTknK7YanxQU_AE"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "Два человека погибли при ЧП на шахте Восточной в Пласте Челябинской области - 25",
+      "content": "4 hours ago - Два человека погибли в Пласте в результате ЧП на шахте «Восточная».",
+      "snippet": "4 hours ago - Два человека погибли в Пласте в результате ЧП на шахте «Восточная».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:50.246787",
+      "tags": [],
+      "source_url": "/go/v1/AUfEv4YNjD0Jay5tRAExA10eHl97_htnyJ6NFjVVgDe6DYKEYmjOpFOfh-0OHryZS3tWjez-vOHqQr6eJBWFnQD00IwcfKktokkNvG-DbC2AnZmCbUCu1VM-P-QgNIoZLaqfMQDgjmBfLyRLZ_mXe9Mj_ymzKEVT5K-G9hui4p70kae5EBHS5o3-7I8KgrDx0Fr08cNdrd-oKFVqgX4Dvn2x7AQ"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+      "content": "4 hours ago - В этот момент под землей находились почти 80 человек.",
+      "snippet": "4 hours ago - В этот момент под землей находились почти 80 человек.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:50.246841",
+      "tags": [],
+      "source_url": "/go/v1/AUfEv4YNjD0Jay5tRAExA10eHl97_htnyJ6NFjVVgX3fHwOkPJxvzxpP5xZiqqZkhKE5W6aGr_ZVn8a8sKmGPMNzr7zw6x2gCkhEeFR2IQcj_K0qk6_EQtVnytdYItR69QZfwQUl9lNXb1QF8efEUI0PZePIvfIZ8GpR_TMY0zXLq-zfWRfVAQf4b0WzDDZrl8EfaN9dNfk6GiUbI0D_5PIitgk"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+      "content": "7 hours ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+      "snippet": "7 hours ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:51.359365",
+      "tags": [],
+      "source_url": "/go/v1/AYwSb2p5sPqKay5tRAGNe3FjxKO4knQE7cwPHYm4gaIrbB8Nvm7j6GdgvnxtPv4-T-50PM_jeyNCLZZjmqaHwUlmnvCn54Ow7xOs2IJm4otUeY_QL60BCnANqdmpH5RAnSwy6PYFBTy1FcJTrbcSAExMHtnLJcSNHYs9rMlSUdpuS-dPdYtw6pYx4ByjZWGUA_xwSZF13g-zfNtxAw_ENVk7BgU"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+      "content": "4 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+      "snippet": "4 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:51.359427",
+      "tags": [],
+      "source_url": "/go/v1/AYwSb2p5sPqKay5tRAGNe3FjxKO4knQE7cwPHYm4hNnHqkwZcJ4msz6GK5cnCzaz1B5wEvTzTTPllmc6fDd2BeM6rZXrytaFOd9or6eeAuK6GX4Qqf8T9G8lm5zFa9900w2H3BcsySpl5Y0IVQ7Y-57LB_vzRnOXzWT7df7diDBWNm_IwPA3f_L7dU-SoX0HFnu0GXqrMTsV1n71Hg_MBA"
+    },
+    {
+      "id": 9,
+      "platform": "ЧП и происшествия",
+      "title": "Обрушение в шахте ЮГК в Челябинской области: что известно о гибели двух горняков",
+      "content": "3 hours ago - 25 декабря 2026, 10:00 · https://vk.ru/ugcplast. Два работника погибли при обрушении породы на шахте «Восточная» в Челябинской области.",
+      "snippet": "3 hours ago - 25 декабря 2026, 10:00 · https://vk.ru/ugcplast. Два работника погибли при обрушении породы на шахте «Восточная» в Челябинской области.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:51.359464",
+      "tags": [],
+      "source_url": "/go/v1/AYwSb2p5sPqKay5tRAGNe3FjxKO4knQE7cwPHYm4hveawfDG9RIUqHk37TBz7MTc-r_zG9e40GH_8qlfddIg3binMdNV5OyI7j5wiBe7FKL2hLFa8_RecGkrLnn5wGQygn-qmZPPYy_Atw9LZfhYvIl_t52RppORDNfOHCdnjyKVKRxUsdRQ_JsrPvp1Aovr28k7xF-pZaJR2n38r89KtclwRCiqmDVWaTYCKraErtQBP9nOwl6Z4y0t6TgM4W0qEaKpb46Qo922xCZYu8xZNU-yxUZpN5xtV2WjaXQkiYnAW6h2rTZtVXulBA"
+    },
+    {
+      "id": 10,
+      "platform": "ЧП и происшествия",
+      "title": "Страшная авария в Вельском округе унесла жизнь ...",
+      "content": "В Вельском округе на автодороге «Вельск - Шангалы» произошло лобовое столкновение автомобиля «Нива» с грузовиком «Камаз» из-за выезда легковой машины на встречную полосу. В результате ДТП погиб 16-летний пассажир «Нивы», а водитель и еще два пассажира были госпитализированы с травмами. По факту смертельной аварии правоохранительные органы возбудили уголовное дело по ч. 3 ст. 264 УК РФ.",
+      "snippet": "13 hours ago · ДТП произошло накануне вечером на 51-м километре автодороги «Вельск — Шангалы».",
+      "summary": "В Вельском округе на автодороге «Вельск - Шангалы» произошло лобовое столкновение автомобиля «Нива» с грузовиком «Камаз» из-за выезда легковой машины на встречную полосу. В результате ДТП погиб 16-летний пассажир «Нивы», а водитель и еще два пассажира были госпитализированы с травмами. По факту смертельной аварии правоохранительные органы возбудили уголовное дело по ч. 3 ст. 264 УК РФ.",
+      "source_published_at": "2026-12-25",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-25T13:19:58.985531",
+      "tags": [],
+      "source_url": "https://www.echosevera.ru/2026/12/25/6b2e14c599c63ca8e60e71a3.html"
+    },
+    {
+      "id": 11,
+      "platform": "Городские события",
+      "title": "Новости здравоохранения и медицины Челябинска за сегодня",
+      "content": "* В преддверии новогодних праздников локальным медиа и брендам стоит запускать контент с практическими советами о здоровье (умеренность в питании мандаринов, профилактика похмелья).\n* Тематика резонансных городских проблем (состояние больниц, оптимизация поликлиник) генерирует высокий органический трафик и вовлеченность (тысячи просмотров и комментариев).\n* Организаторам городских событий и пре",
+      "snippet": "13 hours ago · Последние новости здравоохранения и медицины Челябинска и Челябинской области, рубрика «Здоровье» за сегодня | 74.ру",
+      "summary": "* В преддверии новогодних праздников локальным медиа и брендам стоит запускать контент с практическими советами о здоровье (умеренность в питании мандаринов, профилактика похмелья).\n* Тематика резонансных городских проблем (состояние больниц, оптимизация поликлиник) генерирует высокий органический трафик и вовлеченность (тысячи просмотров и комментариев).\n* Организаторам городских событий и пре",
+      "source_published_at": "2026-12-25",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:08.124679",
+      "tags": [],
+      "source_url": "https://74.ru/text/health/"
+    },
+    {
+      "id": 12,
+      "platform": "Городские события",
+      "title": "Крупный пожар ночью случился на одном из предприятий Челябинска (видео)",
+      "content": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+      "snippet": "1 day ago - В ночь на четверг, 24 декабря, в промзоне Челябинска был крупный пожар.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:09.052159",
+      "tags": [],
+      "source_url": "/go/v1/AUfRQpwCqkzEay5tgAE8n7kt94Zb2h4BG5KY4Ig2gAzChc1LNm90w1LoHxKfi9IkIGwKd7XF0Pj2b352lxq0YhQ87PhicK-RD4Xz2STBtWmtLDUmqw_6u_gZJA7n8m6iWIVeE7T6vPmw5j070mzk205ijhqPskgBfFTGulXphw2udWEg-tI1lKLGu5FWRnRT5ugYwvf5efCT0_sTNqw5SELgtwY"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "Что произошло между Россией и Украиной за 2026 год: главные события СВО - 25 дек",
+      "content": "3 hours ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "snippet": "3 hours ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:09.052201",
+      "tags": [],
+      "source_url": "/go/v1/AUfRQpwCqkzEay5tgAE8n7kt94Zb2h4BG5KY4Ig2gn34jwaH41jezOnxbeGC9uNGdNt_LwSoe87eE_wWREPsPW-tXUn4wL4Yvj7_bkyYxV2dkuFGdrlAQ-CTlegrlRx-73iLIgdpURRPLURrqx73u-W2yBv5byA7Njh6uKUglkMh5fC-EkTxrucqosqSq8KoPIMxVPuJG_7eXFwLYJn3BA"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+      "content": "4 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "snippet": "4 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "summary": "",
+      "source_published_at": "",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:09.052227",
+      "tags": [],
+      "source_url": "/go/v1/AUfRQpwCqkzEay5tgAE8n7kt94Zb2h4BG5KY4Ig2g-N5PYTH4HKaMmFP6NtZVWgjgrfVlShUIAec90-MQYGH4lxJpgGzxGuS9X3lof0QLIPg1bL7wxfGGUDBt3amXFy8EBrlit3Kj-gBuLO_V58vm0wroHSEAB7A9vnW3qyU3ipU_hhoB_yaecSEW9YnSE2DLkdd8I4OV2D2fR5oMrwBmXcfwwk"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "Принят бюджет Челябинска - 24 декабря 2026 | 74.ру",
+      "content": "1 day ago - Депутаты Челябинска утвердили бюджет на 2027 год - Экономика - 24 декабря 2026 | 74.ру",
+      "snippet": "1 day ago - Депутаты Челябинска утвердили бюджет на 2027 год - Экономика - 24 декабря 2026 | 74.ру",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:10.876382",
+      "tags": [],
+      "source_url": "/go/v1/Aeaeh0Y_S7gHay5tgAFr1EuQ_WAdel32bFVZhSEqgQ7tz9Yvagzd-WyIyzC6gY4sADpOafhiz_QDpxWbQ7pPORE0YS7povdW0f14FxZHfd4CkxKDRF7CXlSEFi936DeWvpxCKYrDUPwXHCvpzmmnZ3ij76Z9bmUIweHXNzqOCnLI0GZrslUXCo9EnvrYAJO5KaBY25c3wKLZWMAOOR2eF8PAdwI"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "Детские поликлиники № 4 и № 8 Челябинска присоединят к ДГКБ № 1 - 24 декабря 202",
+      "content": "1 day ago - По данным 74.RU, их планируют присоединить к больнице № 1 на ЧТЗ. А теперь очередь дошла и до Челябинска.",
+      "snippet": "1 day ago - По данным 74.RU, их планируют присоединить к больнице № 1 на ЧТЗ. А теперь очередь дошла и до Челябинска.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:10.876427",
+      "tags": [],
+      "source_url": "/go/v1/Aeaeh0Y_S7gHay5tgAFr1EuQ_WAdel32bFVZhSEqguDxqj2wtms7PhUWz_KGa5R6-_tVdc4MiKscr6BmP7AYrrAAhDw7Kw_UJOQeeIolZmX_wZzeu8m9KAr8VaQQWx-6HJrjm7KFnDyyJOeOq2_Pm85Im9kwO2YmsfxJQCAU-ApP8APpk3u8WUACN6FWPFotTb4_HRcO4JSdjn0AzUgm-AE"
+    },
+    {
+      "id": 17,
+      "platform": "Городские события",
+      "title": "Опять столица автоподстав? Челябинск приблизился к красной зоне убыточности ОСАГ",
+      "content": "2 days ago - Сами страховщики считают, что для системного решения проблемы необходимо объединить усилия служб безопасности компаний, региональных…",
+      "snippet": "2 days ago - Сами страховщики считают, что для системного решения проблемы необходимо объединить усилия служб безопасности компаний, региональных…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:10.876451",
+      "tags": [],
+      "source_url": "/go/v1/Aeaeh0Y_S7gHay5tgAFr1EuQ_WAdel32bFVZhSEqg2syw-fPuOmkM1rIlkmmKo25tVnazHj90AiZq3ZQjjbm8e_XnWgi5mDdNd6C3Ww8ajWb9TxB0J-nG5ALOEVb8w-REiTOmaBSy5v-SRrVzaSvUnWd9dwijcncInwjxob5BI9xm6KqSBfsjFD95ikaHe1DELiBxIXERpew_PvyMzwH"
+    },
+    {
+      "id": 18,
+      "platform": "Городские события",
+      "title": "Грузовик загорелся возле стройки метротрама на проспекте ...",
+      "content": "Данная новостная заметка о происшествии на строительной площадке не содержит практических советов, маркетинговых инсайтов или информации для организации городских событий. Текст освещает исключительно рядовой инцидент с возгоранием грузового автомобиля, ликвидированный силами МЧС без пострадавших.",
+      "snippet": "13 hours ago · Грузовик загорелся в Челябинске возле стройки метротрама на проспекте Победы. На место отправлены пожарные машины. - Происшествия - 25 декабря 2026 | 74.ру",
+      "summary": "Данная новостная заметка о происшествии на строительной площадке не содержит практических советов, маркетинговых инсайтов или информации для организации городских событий. Текст освещает исключительно рядовой инцидент с возгоранием грузового автомобиля, ликвидированный силами МЧС без пострадавших.",
+      "source_published_at": "2026-12-25T14:02",
+      "category": "infrastructure",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:16.103932",
+      "tags": [],
+      "source_url": "https://74.ru/text/incidents/2026/12/25/76858181/"
+    },
+    {
+      "id": 19,
+      "platform": "Общество и жизнь",
+      "title": "Солнцев участвует в заседании Госсовета о сохранении наследия страны | Южный Ура",
+      "content": "1 day ago - Уходящий 2026-й выдался непростым, но область справилась со всеми вызовами",
+      "snippet": "1 day ago - Уходящий 2026-й выдался непростым, но область справилась со всеми вызовами",
+      "summary": "",
+      "source_published_at": "",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:31.510860",
+      "tags": [],
+      "source_url": "/go/v1/AY__FGYwSuiCay5tgAFMSFcMOKanlFaN63CtjlkdgU-V73F7XZEHoDniokf38Z9jN2XOhkyjWUrAvRJw61jAYn1i3sPh0N1oyU85_KQcHI9DT475R-8DUssvROSKJ1iOPu8eNTaXUs4MwkNn3PbesCWNgni3UVHuMmGbqyMIVoyIGh1ueD1Jyj54biduSBLFA0yJFQA4UAxmDzQK8jzSa4U1DPoz1rrnuW_fNdjoR6afGMzqWUwObLZDNw96MxWFN2nhB035nhYz5dDa2G8JOwc3FPJTOxai-CsN"
+    },
+    {
+      "id": 20,
+      "platform": "Общество и жизнь",
+      "title": "Уральские ученые отправились на поиски упавшего в Свердловской области метеорита",
+      "content": "1 day ago - 24 декабря 2026, 14:12 · Ученые ищут фрагменты метеорита, пролет которого наблюдался 21 декабря сразу в нескольких регионах…",
+      "snippet": "1 day ago - 24 декабря 2026, 14:12 · Ученые ищут фрагменты метеорита, пролет которого наблюдался 21 декабря сразу в нескольких регионах…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:31.510904",
+      "tags": [],
+      "source_url": "/go/v1/AY__FGYwSuiCay5tgAFMSFcMOKanlFaN63CtjlkdglMp3nC8HtRovCpYisKBqmZXU8HDCebOtnRYFGwwBdhWOdPBU5PpAJaItCae1UZX7G2zO18GP09mheUUOyFwvVE8TwnaQKYOCPmtjKWGvBjGzutl7x7_KtJK1BWCpk_wTc5XaIwDzCyLeNxu8I9i3VMWP8KyvdixKgbZJwTotrNqNgQ"
+    },
+    {
+      "id": 21,
+      "platform": "Общество и жизнь",
+      "title": "Ручное управление смыслами: колонка шеф-редактора ЕАН о свердловских идеологичес",
+      "content": "1 day ago - В Екатеринбурге умер бывший директор Уральского компрессорного завода · В Центробанке рассказали об изменении цен в Тюменской…",
+      "snippet": "1 day ago - В Екатеринбурге умер бывший директор Уральского компрессорного завода · В Центробанке рассказали об изменении цен в Тюменской…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "regional",
+      "confidence": 7,
+      "discovered_at": "2026-12-25T13:20:31.510928",
+      "tags": [],
+      "source_url": "/go/v1/AY__FGYwSuiCay5tgAFMSFcMOKanlFaN63Ctjlkdg-pvMjIIB1kk9rZ13EswXydesig9-Q1K6OisWJv2O64FZ_yaDzRN1kuF_hGAhSYLIGumy7IGnBh7A6FR3PW3VmKSYJ9_p_8ARvLmUgHCB07oi1bc18O2y3a9ecBtn29qfWGnn_OswEae5fL3gt-DsJK2GWnFFhG1l17RruFvdyTUKVSvyWe147GpnVKBO54Y3_KV3GN08XloMQt6VRNWW9rJF0KO5IZG4T2z-Rod97QdRwzAGdvwzvJTZ3iDL11Rp3fFdhO3x5-kDZF1Te2ETA7BQAwpPLUUXFzXy9BY8EmYrmkJ"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 33,
+    "insights_found": 21
+  },
+  "ended_at": "2026-12-25T13:20:31.511466"
+}
