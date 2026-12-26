@@ -1,0 +1,664 @@
+{
+  "session_id": "59909b5c",
+  "started_at": "2026-12-26T15:36:54.476189",
+  "config": "Traffic Research",
+  "research_targets": [
+    "VK",
+    "Threads",
+    "Yandex Direct"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-26T15:36:54.476202",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "59909b5c",
+        "config": "Traffic Research",
+        "platforms": [
+          "VK",
+          "Threads",
+          "Yandex Direct"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:36:54.476230",
+      "action": "Starting VK research",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:36:54.476241",
+      "action": "Searching: ВКонтакте таргетинг лайфхаки 2026 эффективность аудитории",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:36:55.979072",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Таргетированная реклама ВКонтакте в 2026 году: стратегии, продвижение и тренды V",
+        "category": "targeting",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:36:55.979102",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Таргет ВКонтакте в 2026: что работает после обновлений",
+        "category": "targeting",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:36:55.979118",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Таргетинг ВКонтакте в 2026 году: полный обзор видов и новых алгоритмов рекламы",
+        "category": "targeting",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:36:55.979127",
+      "action": "Searching: ВК реклама оптимизация бюджета ROI стратегия 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:10.131707",
+      "action": "Searching: ВКонтакте реклама время публикации объявлений лучшее",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:11.866225",
+      "action": "Searching: VK Ads новые фишки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:14.299169",
+      "action": "Searching: ВК таргет ошибки новичков как избежать",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:21.481853",
+      "action": "VK research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:21.481876",
+      "action": "Starting Threads research",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:21.481885",
+      "action": "Searching: Threads соцсеть Meta продвижение стратегия 2026 охват -ВКонтакте -вк",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:22.553575",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:22.553620",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:22.553634",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:22.553642",
+      "action": "Searching: Threads app хэштеги алгоритм охват 2026 -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:25.436258",
+      "action": "Searching: Threads Instagram Meta монетизация рост аудитории маркетинг",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:32.919799",
+      "action": "Searching: Threads соцсеть вирусный контент что работает -ВК -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:43.407469",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Все говорят о Threads. Что это за соцсеть и как она устроена",
+        "category": "viral",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:43.407495",
+      "action": "Threads research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 4
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:43.407506",
+      "action": "Starting Yandex Direct research",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:43.407516",
+      "action": "Searching: Яндекс Директ ключевые слова Wordstat лайфхаки 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:52.121370",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Подбор ключевых слов для Яндекс Директа через Вордстат",
+        "category": "keywords",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:37:52.121392",
+      "action": "Searching: Яндекс Директ стратегия ставок оптимизация CPC 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:14.281995",
+      "action": "Searching: Яндекс Директ минус-слова фильтрация примеры",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:53.685010",
+      "action": "Searching: Яндекс Директ расширения объявлений CTR увеличение",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:55.465094",
+      "action": "Searching: Яндекс Директ новинки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:57.847835",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Новости Яндекс Рекламы — digital-маркетинг и Яндекс Директ",
+        "category": "updates",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:57.847856",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Яндекс Директ осенью 2026: обновления, которые меняют работу с рекламой",
+        "category": "updates",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:57.847870",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний",
+        "category": "updates",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:57.847896",
+      "action": "Yandex Direct research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 4
+      }
+    },
+    {
+      "timestamp": "2026-12-26T15:38:57.847905",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T15:38:57.847921",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 11,
+        "insights_by_platform": {
+          "VK": 3,
+          "Threads": 4,
+          "Yandex Direct": 4
+        },
+        "insights_by_category": {
+          "targeting": 3,
+          "content_strategy": 3,
+          "viral": 1,
+          "keywords": 1,
+          "updates": 3
+        },
+        "top_categories": [
+          [
+            "targeting",
+            [
+              {
+                "id": 1,
+                "platform": "VK",
+                "title": "Таргетированная реклама ВКонтакте в 2026 году: стратегии, продвижение и тренды V",
+                "content": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую…",
+                "snippet": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "targeting",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:36:55.979060",
+                "tags": [],
+                "source_url": "/go/v1/AVTCnpX2BPG2ay_e4AEguCn2SFQNdNaMaVnFx17rgAu8vYlOLDOek_PPJYUgKuZScewYXPLIdx_HYm3dErlgy6LS0be6gz8a4ZQBxcz01HnU-jMnFYaWgcaNNBI3K4ZFhG6MkJTfEX9o3rOZBWGi2ZLLqYA3EYiOP6WmyjvXfTAbuyn0zEADowuSip4Ycjh4RPmKHgvINRg2GlkfSCDLTUt505CJ2a6NcKFZxZq7TcDO1fYO"
+              },
+              {
+                "id": 2,
+                "platform": "VK",
+                "title": "Таргет ВКонтакте в 2026: что работает после обновлений",
+                "content": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос.",
+                "snippet": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "targeting",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:36:55.979095",
+                "tags": [],
+                "source_url": "/go/v1/AVTCnpX2BPG2ay_e4AEguCn2SFQNdNaMaVnFx17rgkrsDxRZ5itlf5Vi-FnY-Syt2Zuyh3gyKnpMQV8m-MM7ZhGmZ_J4B-xmPN4g1UwxDC5tcbTqT1Ev1ib24qnCSHM73_gv-M_v4vPv9KAYG0qDK40wEItoFK8hw_FUr9k8kK7X4vWdYmj-azV9EEICuR4SjZyUAEF272-oyqNfsp3AHaMD"
+              },
+              {
+                "id": 3,
+                "platform": "VK",
+                "title": "Таргетинг ВКонтакте в 2026 году: полный обзор видов и новых алгоритмов рекламы",
+                "content": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+                "snippet": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "targeting",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:36:55.979113",
+                "tags": [],
+                "source_url": "/go/v1/AVTCnpX2BPG2ay_e4AEguCn2SFQNdNaMaVnFx17rg36vL16l6wRF2Pho702oOGwZrlAAarhw6XpCH2spLwxNepjKitTc6Wa3ZO3WPHoar1GkC57xASQORKHCAp7__rHVI1XxqP-NinVyVwIqIMHWmUDgSnoe5FKzRNToWKp5r1dIHkzAYDmYhK84U6pDACMe2K3p-V6e3vs5H1yzD6iN8uv3FS7eL3NG7uFEeCbz8-rwfvjZ0v6RUbbB5tjmujSrKDUYRqf3_QgP"
+              }
+            ]
+          ],
+          [
+            "content_strategy",
+            [
+              {
+                "id": 4,
+                "platform": "Threads",
+                "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+                "content": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+                "snippet": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:37:22.553565",
+                "tags": [],
+                "source_url": "/go/v1/AflhQh_jq01way_fHAH-w4jiStzSN0Py9RQNdYo_gIJslNfBPsNaJOHDRoA1OZS2J8Kv7Di4-H6aUW5bC56CsLuiUupMEM1iByeuD3yGxLuuOOEdAYzp_jWC3iSu9B0qQUDilvV0ERI32ot4fMGY1Pk_idiaIfs7iHmd8Ftyjfc5OwdEk692y1j_JINHytSaI3v1VMogUSOB69b2mYJWV-63J2i_LqOvzhX2St98GiDTEJuDpp629SroXB6eT1N53yMM7zh1Uw5yjVOxBw"
+              },
+              {
+                "id": 5,
+                "platform": "Threads",
+                "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+                "content": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+                "snippet": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:37:22.553614",
+                "tags": [],
+                "source_url": "/go/v1/AflhQh_jq01way_fHAH-w4jiStzSN0Py9RQNdYo_gQ3wGeQ_MYKb6OksJfKcItGEUCTPWCYInZYd4T0MwSevZO3uMS_Kx4OKYx1Q7PvJv7qdtZJSrEtREMsyNF4s52Gl8rLzzgHlI-_Lk_dknX0EHM15mM0pL8JBM86E0g0jxb3lZR05SPOSA1n2ybhHQUEJvma5ImSmQFMePH9ErMEnEvESr9EA"
+              },
+              {
+                "id": 6,
+                "platform": "Threads",
+                "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+                "content": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+                "snippet": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:37:22.553630",
+                "tags": [],
+                "source_url": "/go/v1/AflhQh_jq01way_fHAH-w4jiStzSN0Py9RQNdYo_gjD54QIy6QdRZ7kQ7m3sP6fXy6q3WfQPZkw4WXtMnkhz-xkZ7oE-rObVAisZSAXCY5FDxoHfSUFuz4426sArAhb46Ip_xqnh5Al8OkgAsRSs1e7Lc8dyLNevSPRjXI8xYdrc27eKCEwCgMlAyj11_RtqdSdxZYzwX_-eyK-RKiM2pxPtKrfIWBcGbqu90pzJbJkYOQY"
+              }
+            ]
+          ],
+          [
+            "updates",
+            [
+              {
+                "id": 9,
+                "platform": "Yandex Direct",
+                "title": "Новости Яндекс Рекламы — digital-маркетинг и Яндекс Директ",
+                "content": "Новогодняя премия Яндекс Директа: выбираем обновления года · 25 декабря 2026, 12:00 · Новый год в кругу партнёров: подводим итоги вместе с РСЯ · 16…",
+                "snippet": "Новогодняя премия Яндекс Директа: выбираем обновления года · 25 декабря 2026, 12:00 · Новый год в кругу партнёров: подводим итоги вместе с РСЯ · 16…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "updates",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T15:38:57.847825",
+                "tags": [],
+                "source_url": "/go/v1/AeXX9KuuU85iay_fWAGzjCZd-KcpNnoxeCsMXUE2gDKw3wS-rjWimVFrjQqNVnJb8zbgJadYJo90tChDYgdOYlq5yKApI485SeN-GQro6uMbr8DCqxgpYDd0-GNelRAmQ8yd9FFEfrD7U-OaxTnWyvlhx1HfmTrmwVQkMA5FoCugT0susfCnW144ioJMJSxmAg"
+              },
+              {
+                "id": 10,
+                "platform": "Yandex Direct",
+                "title": "Яндекс Директ осенью 2026: обновления, которые меняют работу с рекламой",
+                "content": "September 22, 2026 - Осенью 2026 года Яндекс Директ заметно расширяет возможности автоматизации и оптимизации рекламных кампаний.",
+                "snippet": "September 22, 2026 - Осенью 2026 года Яндекс Директ заметно расширяет возможности автоматизации и оптимизации рекламных кампаний.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "updates",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T15:38:57.847852",
+                "tags": [],
+                "source_url": "/go/v1/AeXX9KuuU85iay_fWAGzjCZd-KcpNnoxeCsMXUE2gaJ6Cmp_XcgNOaZveShUplUiVAPmsI48gMjXZ4Uw4T4kb4o_Cs5HZgaIMgzQbcT52jMfdXA_vhdInqzyqYp-7bY9knQTaQKUU6S9Xx2cBgz9-LiqLIr4dfurASB5ORgWcc7SjOlVIz5ZgYJ-A7kcptu3GCtdl7mRVLxlukgF"
+              },
+              {
+                "id": 11,
+                "platform": "Yandex Direct",
+                "title": "Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний",
+                "content": "November 6, 2026 - Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний Теперь доступно продвижение в каналах мессенджера MAX",
+                "snippet": "November 6, 2026 - Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний Теперь доступно продвижение в каналах мессенджера MAX",
+                "summary": "",
+                "source_published_at": "",
+                "category": "updates",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T15:38:57.847866",
+                "tags": [],
+                "source_url": "/go/v1/AeXX9KuuU85iay_fWAGzjCZd-KcpNnoxeCsMXUE2gjEPh7c7JO_M1vb6ewCsi6dGrdpMl9akfGHEjNy4HSW3aXcyve1gir5_WvwCHX18d8xKFXKeysA7GQ2YPitHPQXqqqI76pK5u-THSNPIgEvzFhouQVEXJh_4ElytZV4HrLxDYo4MA_uvUlp21AJ4GlqGYiLCzVP3-b_Z_dON9-aFHS8avIJ7ACX6m-4xVi_edpb29gM"
+              }
+            ]
+          ],
+          [
+            "viral",
+            [
+              {
+                "id": 7,
+                "platform": "Threads",
+                "title": "Все говорят о Threads. Что это за соцсеть и как она устроена",
+                "content": "Вот краткое саммари статьи с практическими инсайтами по Threads:\n\n* Быстрый старт через Instagram: Регистрация возможна только через существующий аккаунт Instagram, что позволяет в один клик перенести весь свой список подписок в новую соцсеть.\n* Интеграция профилей: Связка с экосистемой Meta работает в обе стороны - ваши подписчики из Instagram автоматически видят ссылку на ваш профиль в Threads и могут легко вас найти.\n* Формат для публичных дискуссий: Платформа является прямым аналогом Twitter, созданным для текстовых постов, обсуждений в реальном времени и обмена медиаконтентом.\n* Ограничение функционала: На старте в Threads полностью отсутствуют личные сообщения (директ), поэтому вся коммуникация и продвижение происходят исключительно публично в новостной ленте.",
+                "snippet": "Jul 7, 2023 · Threads — новая социальная сеть от компании Meta* Марка Цукерберга. Она предлагает максимально простой способ вести публичные беседы в режиме реального времени с помощью смартфона.",
+                "summary": "Вот краткое саммари статьи с практическими инсайтами по Threads:\n\n* Быстрый старт через Instagram: Регистрация возможна только через существующий аккаунт Instagram, что позволяет в один клик перенести весь свой список подписок в новую соцсеть.\n* Интеграция профилей: Связка с экосистемой Meta работает в обе стороны - ваши подписчики из Instagram автоматически видят ссылку на ваш профиль в Threads и могут легко вас найти.\n* Формат для публичных дискуссий: Платформа является прямым аналогом Twitter, созданным для текстовых постов, обсуждений в реальном времени и обмена медиаконтентом.\n* Ограничение функционала: На старте в Threads полностью отсутствуют личные сообщения (директ), поэтому вся коммуникация и продвижение происходят исключительно публично в новостной ленте.",
+                "source_published_at": "2023-07-07T12:10",
+                "category": "viral",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T15:37:43.407449",
+                "tags": [],
+                "source_url": "https://lifehacker.ru/threads-chto-eto-za-socset/"
+              }
+            ]
+          ],
+          [
+            "keywords",
+            [
+              {
+                "id": 8,
+                "platform": "Yandex Direct",
+                "title": "Подбор ключевых слов для Яндекс Директа через Вордстат",
+                "content": "Вот краткое и практическое саммари статьи:\n\n* Используйте актуальный интерфейс и фильтры: новый Вордстат имеет три вкладки («Топы запросов», «Динамика», «Регионы») и позволяет сегментировать спрос по устройствам и регионам (обращайте внимание на «индекс интереса» выше 100%).\n* Различайте типы частотности: общая частота маски показывает масштаб темы, а уточненная частота (снимается операторами) - точный спрос именно на конкретную фразу.\n* Учитывайте ограничения сервиса: Вордстат не прогнозирует стоимость клика, конкуренцию и конверсию (для этого используют Метрику и прогноз бюджета), но дает точную частотность запросов.\n* Не отказывайтесь от ручного семантического ядра: даже при использовании автотаргетинга ключевые слова необходимы для фильтрации нецелевого трафика, сбора минус-слов и точного прогноза бюджета.",
+                "snippet": "Подбор слов для Яндекс Директа начинается с Вордстата. Это сервис статистики поисковых запросов Яндекса по адресу wordstat.yandex.ru, и открывается он только после входа в аккаунт.",
+                "summary": "Вот краткое и практическое саммари статьи:\n\n* Используйте актуальный интерфейс и фильтры: новый Вордстат имеет три вкладки («Топы запросов», «Динамика», «Регионы») и позволяет сегментировать спрос по устройствам и регионам (обращайте внимание на «индекс интереса» выше 100%).\n* Различайте типы частотности: общая частота маски показывает масштаб темы, а уточненная частота (снимается операторами) - точный спрос именно на конкретную фразу.\n* Учитывайте ограничения сервиса: Вордстат не прогнозирует стоимость клика, конкуренцию и конверсию (для этого используют Метрику и прогноз бюджета), но дает точную частотность запросов.\n* Не отказывайтесь от ручного семантического ядра: даже при использовании автотаргетинга ключевые слова необходимы для фильтрации нецелевого трафика, сбора минус-слов и точного прогноза бюджета.",
+                "source_published_at": "2026-10-05",
+                "category": "keywords",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T15:37:52.121350",
+                "tags": [],
+                "source_url": "https://aksanov.digital/blog/yandex-direct/podbor-semantiki-cherez-wordstat"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "VK",
+      "title": "Таргетированная реклама ВКонтакте в 2026 году: стратегии, продвижение и тренды V",
+      "content": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую…",
+      "snippet": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "targeting",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:36:55.979060",
+      "tags": [],
+      "source_url": "/go/v1/AVTCnpX2BPG2ay_e4AEguCn2SFQNdNaMaVnFx17rgAu8vYlOLDOek_PPJYUgKuZScewYXPLIdx_HYm3dErlgy6LS0be6gz8a4ZQBxcz01HnU-jMnFYaWgcaNNBI3K4ZFhG6MkJTfEX9o3rOZBWGi2ZLLqYA3EYiOP6WmyjvXfTAbuyn0zEADowuSip4Ycjh4RPmKHgvINRg2GlkfSCDLTUt505CJ2a6NcKFZxZq7TcDO1fYO"
+    },
+    {
+      "id": 2,
+      "platform": "VK",
+      "title": "Таргет ВКонтакте в 2026: что работает после обновлений",
+      "content": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос.",
+      "snippet": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "targeting",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:36:55.979095",
+      "tags": [],
+      "source_url": "/go/v1/AVTCnpX2BPG2ay_e4AEguCn2SFQNdNaMaVnFx17rgkrsDxRZ5itlf5Vi-FnY-Syt2Zuyh3gyKnpMQV8m-MM7ZhGmZ_J4B-xmPN4g1UwxDC5tcbTqT1Ev1ib24qnCSHM73_gv-M_v4vPv9KAYG0qDK40wEItoFK8hw_FUr9k8kK7X4vWdYmj-azV9EEICuR4SjZyUAEF272-oyqNfsp3AHaMD"
+    },
+    {
+      "id": 3,
+      "platform": "VK",
+      "title": "Таргетинг ВКонтакте в 2026 году: полный обзор видов и новых алгоритмов рекламы",
+      "content": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+      "snippet": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "targeting",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:36:55.979113",
+      "tags": [],
+      "source_url": "/go/v1/AVTCnpX2BPG2ay_e4AEguCn2SFQNdNaMaVnFx17rg36vL16l6wRF2Pho702oOGwZrlAAarhw6XpCH2spLwxNepjKitTc6Wa3ZO3WPHoar1GkC57xASQORKHCAp7__rHVI1XxqP-NinVyVwIqIMHWmUDgSnoe5FKzRNToWKp5r1dIHkzAYDmYhK84U6pDACMe2K3p-V6e3vs5H1yzD6iN8uv3FS7eL3NG7uFEeCbz8-rwfvjZ0v6RUbbB5tjmujSrKDUYRqf3_QgP"
+    },
+    {
+      "id": 4,
+      "platform": "Threads",
+      "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+      "content": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+      "snippet": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:37:22.553565",
+      "tags": [],
+      "source_url": "/go/v1/AflhQh_jq01way_fHAH-w4jiStzSN0Py9RQNdYo_gIJslNfBPsNaJOHDRoA1OZS2J8Kv7Di4-H6aUW5bC56CsLuiUupMEM1iByeuD3yGxLuuOOEdAYzp_jWC3iSu9B0qQUDilvV0ERI32ot4fMGY1Pk_idiaIfs7iHmd8Ftyjfc5OwdEk692y1j_JINHytSaI3v1VMogUSOB69b2mYJWV-63J2i_LqOvzhX2St98GiDTEJuDpp629SroXB6eT1N53yMM7zh1Uw5yjVOxBw"
+    },
+    {
+      "id": 5,
+      "platform": "Threads",
+      "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+      "content": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+      "snippet": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:37:22.553614",
+      "tags": [],
+      "source_url": "/go/v1/AflhQh_jq01way_fHAH-w4jiStzSN0Py9RQNdYo_gQ3wGeQ_MYKb6OksJfKcItGEUCTPWCYInZYd4T0MwSevZO3uMS_Kx4OKYx1Q7PvJv7qdtZJSrEtREMsyNF4s52Gl8rLzzgHlI-_Lk_dknX0EHM15mM0pL8JBM86E0g0jxb3lZR05SPOSA1n2ybhHQUEJvma5ImSmQFMePH9ErMEnEvESr9EA"
+    },
+    {
+      "id": 6,
+      "platform": "Threads",
+      "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+      "content": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+      "snippet": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:37:22.553630",
+      "tags": [],
+      "source_url": "/go/v1/AflhQh_jq01way_fHAH-w4jiStzSN0Py9RQNdYo_gjD54QIy6QdRZ7kQ7m3sP6fXy6q3WfQPZkw4WXtMnkhz-xkZ7oE-rObVAisZSAXCY5FDxoHfSUFuz4426sArAhb46Ip_xqnh5Al8OkgAsRSs1e7Lc8dyLNevSPRjXI8xYdrc27eKCEwCgMlAyj11_RtqdSdxZYzwX_-eyK-RKiM2pxPtKrfIWBcGbqu90pzJbJkYOQY"
+    },
+    {
+      "id": 7,
+      "platform": "Threads",
+      "title": "Все говорят о Threads. Что это за соцсеть и как она устроена",
+      "content": "Вот краткое саммари статьи с практическими инсайтами по Threads:\n\n* Быстрый старт через Instagram: Регистрация возможна только через существующий аккаунт Instagram, что позволяет в один клик перенести весь свой список подписок в новую соцсеть.\n* Интеграция профилей: Связка с экосистемой Meta работает в обе стороны - ваши подписчики из Instagram автоматически видят ссылку на ваш профиль в Threads и могут легко вас найти.\n* Формат для публичных дискуссий: Платформа является прямым аналогом Twitter, созданным для текстовых постов, обсуждений в реальном времени и обмена медиаконтентом.\n* Ограничение функционала: На старте в Threads полностью отсутствуют личные сообщения (директ), поэтому вся коммуникация и продвижение происходят исключительно публично в новостной ленте.",
+      "snippet": "Jul 7, 2023 · Threads — новая социальная сеть от компании Meta* Марка Цукерберга. Она предлагает максимально простой способ вести публичные беседы в режиме реального времени с помощью смартфона.",
+      "summary": "Вот краткое саммари статьи с практическими инсайтами по Threads:\n\n* Быстрый старт через Instagram: Регистрация возможна только через существующий аккаунт Instagram, что позволяет в один клик перенести весь свой список подписок в новую соцсеть.\n* Интеграция профилей: Связка с экосистемой Meta работает в обе стороны - ваши подписчики из Instagram автоматически видят ссылку на ваш профиль в Threads и могут легко вас найти.\n* Формат для публичных дискуссий: Платформа является прямым аналогом Twitter, созданным для текстовых постов, обсуждений в реальном времени и обмена медиаконтентом.\n* Ограничение функционала: На старте в Threads полностью отсутствуют личные сообщения (директ), поэтому вся коммуникация и продвижение происходят исключительно публично в новостной ленте.",
+      "source_published_at": "2023-07-07T12:10",
+      "category": "viral",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T15:37:43.407449",
+      "tags": [],
+      "source_url": "https://lifehacker.ru/threads-chto-eto-za-socset/"
+    },
+    {
+      "id": 8,
+      "platform": "Yandex Direct",
+      "title": "Подбор ключевых слов для Яндекс Директа через Вордстат",
+      "content": "Вот краткое и практическое саммари статьи:\n\n* Используйте актуальный интерфейс и фильтры: новый Вордстат имеет три вкладки («Топы запросов», «Динамика», «Регионы») и позволяет сегментировать спрос по устройствам и регионам (обращайте внимание на «индекс интереса» выше 100%).\n* Различайте типы частотности: общая частота маски показывает масштаб темы, а уточненная частота (снимается операторами) - точный спрос именно на конкретную фразу.\n* Учитывайте ограничения сервиса: Вордстат не прогнозирует стоимость клика, конкуренцию и конверсию (для этого используют Метрику и прогноз бюджета), но дает точную частотность запросов.\n* Не отказывайтесь от ручного семантического ядра: даже при использовании автотаргетинга ключевые слова необходимы для фильтрации нецелевого трафика, сбора минус-слов и точного прогноза бюджета.",
+      "snippet": "Подбор слов для Яндекс Директа начинается с Вордстата. Это сервис статистики поисковых запросов Яндекса по адресу wordstat.yandex.ru, и открывается он только после входа в аккаунт.",
+      "summary": "Вот краткое и практическое саммари статьи:\n\n* Используйте актуальный интерфейс и фильтры: новый Вордстат имеет три вкладки («Топы запросов», «Динамика», «Регионы») и позволяет сегментировать спрос по устройствам и регионам (обращайте внимание на «индекс интереса» выше 100%).\n* Различайте типы частотности: общая частота маски показывает масштаб темы, а уточненная частота (снимается операторами) - точный спрос именно на конкретную фразу.\n* Учитывайте ограничения сервиса: Вордстат не прогнозирует стоимость клика, конкуренцию и конверсию (для этого используют Метрику и прогноз бюджета), но дает точную частотность запросов.\n* Не отказывайтесь от ручного семантического ядра: даже при использовании автотаргетинга ключевые слова необходимы для фильтрации нецелевого трафика, сбора минус-слов и точного прогноза бюджета.",
+      "source_published_at": "2026-10-05",
+      "category": "keywords",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T15:37:52.121350",
+      "tags": [],
+      "source_url": "https://aksanov.digital/blog/yandex-direct/podbor-semantiki-cherez-wordstat"
+    },
+    {
+      "id": 9,
+      "platform": "Yandex Direct",
+      "title": "Новости Яндекс Рекламы — digital-маркетинг и Яндекс Директ",
+      "content": "Новогодняя премия Яндекс Директа: выбираем обновления года · 25 декабря 2026, 12:00 · Новый год в кругу партнёров: подводим итоги вместе с РСЯ · 16…",
+      "snippet": "Новогодняя премия Яндекс Директа: выбираем обновления года · 25 декабря 2026, 12:00 · Новый год в кругу партнёров: подводим итоги вместе с РСЯ · 16…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "updates",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T15:38:57.847825",
+      "tags": [],
+      "source_url": "/go/v1/AeXX9KuuU85iay_fWAGzjCZd-KcpNnoxeCsMXUE2gDKw3wS-rjWimVFrjQqNVnJb8zbgJadYJo90tChDYgdOYlq5yKApI485SeN-GQro6uMbr8DCqxgpYDd0-GNelRAmQ8yd9FFEfrD7U-OaxTnWyvlhx1HfmTrmwVQkMA5FoCugT0susfCnW144ioJMJSxmAg"
+    },
+    {
+      "id": 10,
+      "platform": "Yandex Direct",
+      "title": "Яндекс Директ осенью 2026: обновления, которые меняют работу с рекламой",
+      "content": "September 22, 2026 - Осенью 2026 года Яндекс Директ заметно расширяет возможности автоматизации и оптимизации рекламных кампаний.",
+      "snippet": "September 22, 2026 - Осенью 2026 года Яндекс Директ заметно расширяет возможности автоматизации и оптимизации рекламных кампаний.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "updates",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T15:38:57.847852",
+      "tags": [],
+      "source_url": "/go/v1/AeXX9KuuU85iay_fWAGzjCZd-KcpNnoxeCsMXUE2gaJ6Cmp_XcgNOaZveShUplUiVAPmsI48gMjXZ4Uw4T4kb4o_Cs5HZgaIMgzQbcT52jMfdXA_vhdInqzyqYp-7bY9knQTaQKUU6S9Xx2cBgz9-LiqLIr4dfurASB5ORgWcc7SjOlVIz5ZgYJ-A7kcptu3GCtdl7mRVLxlukgF"
+    },
+    {
+      "id": 11,
+      "platform": "Yandex Direct",
+      "title": "Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний",
+      "content": "November 6, 2026 - Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний Теперь доступно продвижение в каналах мессенджера MAX",
+      "snippet": "November 6, 2026 - Обновления Яндекс Директа в 2026 году для масштабирования и оптимизации кампаний Теперь доступно продвижение в каналах мессенджера MAX",
+      "summary": "",
+      "source_published_at": "",
+      "category": "updates",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T15:38:57.847866",
+      "tags": [],
+      "source_url": "/go/v1/AeXX9KuuU85iay_fWAGzjCZd-KcpNnoxeCsMXUE2gjEPh7c7JO_M1vb6ewCsi6dGrdpMl9akfGHEjNy4HSW3aXcyve1gir5_WvwCHX18d8xKFXKeysA7GQ2YPitHPQXqqqI76pK5u-THSNPIgEvzFhouQVEXJh_4ElytZV4HrLxDYo4MA_uvUlp21AJ4GlqGYiLCzVP3-b_Z_dON9-aFHS8avIJ7ACX6m-4xVi_edpb29gM"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 33,
+    "insights_found": 11
+  },
+  "ended_at": "2026-12-26T15:38:57.848174"
+}
