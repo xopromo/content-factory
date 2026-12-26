@@ -1,0 +1,935 @@
+{
+  "session_id": "d33ad904",
+  "started_at": "2026-12-26T05:08:35.628170",
+  "config": "Челябинск — новости и события",
+  "research_targets": [
+    "ЧП и происшествия",
+    "Городские события",
+    "Общество и жизнь"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-26T05:08:35.628192",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "d33ad904",
+        "config": "Челябинск — новости и события",
+        "platforms": [
+          "ЧП и происшествия",
+          "Городские события",
+          "Общество и жизнь"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:35.628234",
+      "action": "Starting ЧП и происшествия research",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:35.628248",
+      "action": "Searching: Челябинск ЧП происшествия сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:42.217463",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Курс CNY в банках и обменниках Челябинска, покупка, продажа ...",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:42.217500",
+      "action": "Searching: Челябинск ДТП авария сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:43.527395",
+      "action": "Searching: Челябинск пожар криминал происшествие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.251115",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Грузовик загорелся возле стройки метротрама на проспекте Победы в Челябинске - 2",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.251153",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Погибшим на шахте горняками оказались граждане Узбекистана — подробности ЧП в Че",
+        "category": "crime",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.251169",
+      "action": "Searching: Челябинская область ЧП экстренные службы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.909179",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.909212",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.909228",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "10 лет колонии дали уральцу за убийство знакомой из Челябинской области - 25 дек",
+        "category": "emergency",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:47.909237",
+      "action": "Searching: Челябинск происшествия сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:48.587265",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:48.587315",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:48.587338",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+        "category": "incidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:48.587351",
+      "action": "Searching: Челябинск ДТП авария 2026",
+      "status": "info",
+      "details": {
+        "platform": "ЧП и происшествия"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:49.273254",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "Обрушение шахты в Челябинской области: пропали двое горняков",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:49.273288",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:49.273303",
+      "action": "New insight discovered: ЧП и происшествия",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области приняли решение о помощи семьям погибших горняков",
+        "category": "accidents",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:49.273313",
+      "action": "ЧП и происшествия research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 12
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:49.273323",
+      "action": "Starting Городские события research",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:49.273333",
+      "action": "Searching: Челябинск новости сегодня site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:50.059421",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:50.059451",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:50.059505",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+        "category": "news",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:50.059519",
+      "action": "Searching: Челябинск события громкие яркие site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:57.075860",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "В Челябинской области объявили ракетную опасность",
+        "category": "highlights",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:57.075896",
+      "action": "Searching: Челябинск мэрия администрация решения site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:57.948019",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "История Торгового центра в Челябинске и его будущее - 26 декабря 2026 | 74.ру",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:57.948049",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:57.948065",
+      "action": "New insight discovered: Городские события",
+      "status": "success",
+      "details": {
+        "title": "Почему семью с собакой не пустили в поезд Челябинск — Москва - 26 декабря 2026 |",
+        "category": "government",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:57.948074",
+      "action": "Searching: Челябинск стройки инфраструктура транспорт site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:08:59.327823",
+      "action": "Searching: Челябинск новости сегодня 2026",
+      "status": "info",
+      "details": {
+        "platform": "Городские события"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:00.232473",
+      "action": "Городские события research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 7
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:00.232528",
+      "action": "Starting Общество и жизнь research",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:00.232542",
+      "action": "Searching: Челябинск скандал резонанс общество site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:01.545053",
+      "action": "Searching: Южный Урал новости события site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:02.715910",
+      "action": "Searching: Челябинск экология промышленность проблемы site:74.ru",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:03.994307",
+      "action": "Searching: Южный Урал новости события 2026",
+      "status": "info",
+      "details": {
+        "platform": "Общество и жизнь"
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:06.495518",
+      "action": "Общество и жизнь research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-26T05:09:06.495563",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-26T05:09:06.495593",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 19,
+        "insights_by_platform": {
+          "ЧП и происшествия": 12,
+          "Городские события": 7
+        },
+        "insights_by_category": {
+          "incidents": 4,
+          "crime": 2,
+          "emergency": 3,
+          "accidents": 3,
+          "news": 3,
+          "highlights": 1,
+          "government": 3
+        },
+        "top_categories": [
+          [
+            "incidents",
+            [
+              {
+                "id": 1,
+                "platform": "ЧП и происшествия",
+                "title": "Курс CNY в банках и обменниках Челябинска, покупка, продажа ...",
+                "content": "В предоставленном тексте полностью отсутствуют информация, инсайты и практические советы по теме ЧП и происшествий. Статья представляет собой исключительно новостную страницу местного СМИ с котировками валют (включая китайский юань), картой банкоковских отделений и рекламными промокодами банков.",
+                "snippet": "5 hours ago · Если вы искали лучшие курсы валют на сегодня в банках Челябинска, то вы обратились по адресу. На этой странице 74.ру мы представляем актуальную информацию о котировках, чтобы вам было проще оперативно узнавать ...",
+                "summary": "В предоставленном тексте полностью отсутствуют информация, инсайты и практические советы по теме ЧП и происшествий. Статья представляет собой исключительно новостную страницу местного СМИ с котировками валют (включая китайский юань), картой банкоковских отделений и рекламными промокодами банков.",
+                "source_published_at": "2026-12-26",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:42.217439",
+                "tags": [],
+                "source_url": "https://74.ru/exchange/cny/"
+              },
+              {
+                "id": 7,
+                "platform": "ЧП и происшествия",
+                "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+                "content": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+                "snippet": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:48.587236",
+                "tags": [],
+                "source_url": "/go/v1/AT-TmxXU7wf6ay9LsAGO_m1rHt-0AuOIdWbhbqPegtZhE6GdN6m_8U4bwVtrXjGOAqzexu_RKTcyKcepaCPNibAEvhdCYbPSXxbM6pb8ab81ECBD-4vW3hV65-9Rnn4Dqatkg4FpBM-X4z29-0kylsGK-EeLOC0L4FaTxuus4gZ3ewzKS1nhkFfoF0XeHXMIjT7j1_zBHIhz0muDr1r91LL-PA4"
+              },
+              {
+                "id": 8,
+                "platform": "ЧП и происшествия",
+                "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+                "content": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+                "snippet": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:48.587303",
+                "tags": [],
+                "source_url": "/go/v1/AT-TmxXU7wf6ay9LsAGO_m1rHt-0AuOIdWbhbqPeg2fFo5ZbeR_nPmgiJtHp--LEKxOU7vXPSGTZRTR9lD9mv5fD-sCofOpYUHPiYDPXSC5_pb64GioCjcXkhUzcFIizMhiWfLuP7HyZVND_bqczgLUUddLRC1KjtcNJAfTplyRgKrN7ry9FxDnMiSnKfJE8G1aGmLz8xVH88sJZohraLdFpYAw"
+              },
+              {
+                "id": 9,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+                "content": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+                "snippet": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "incidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:48.587329",
+                "tags": [],
+                "source_url": "/go/v1/AT-TmxXU7wf6ay9LsAGO_m1rHt-0AuOIdWbhbqPehOAHF-7wYVU5wu71U6zI2UL0UX0tOv3hQUes2DMCr8fxPi_K2-leWPuL6QwAqobDuS1pZr-FOyxFQrjzYF3bAU-B5mrogf3tPSjIxRmIHH9s4vHCRUfYgT1kCvv_phO9YzMOJlR1thee6tcZ_AhJ214wCq22k1102TGfjRBHNhjCCw"
+              }
+            ]
+          ],
+          [
+            "emergency",
+            [
+              {
+                "id": 4,
+                "platform": "ЧП и происшествия",
+                "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+                "content": "20 hours ago - В этот момент под землей находились почти 80 человек.",
+                "snippet": "20 hours ago - В этот момент под землей находились почти 80 человек.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:47.909158",
+                "tags": [],
+                "source_url": "/go/v1/AQGU6typQwwcay9LsAEosi7YXLJc3jjLPullv1nRgOGAC6Jv5-OXuFp0GD2lRf-44FPFPDzXagU1_34XGcqqTWRw-AbQRJKGn0VCCYYDN7f0Y6XZgr_gP3KlqEhC5bXqL77zm3d_lQ_FOXaTEDUciC_9HhENbbJH3wVULO8TwGWI_5Y2dzeAbxrSttmL7ess6lJbOTCV6VbYWK9tcP6PI8cepAc"
+              },
+              {
+                "id": 5,
+                "platform": "ЧП и происшествия",
+                "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+                "content": "16 minutes ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "snippet": "16 minutes ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:47.909206",
+                "tags": [],
+                "source_url": "/go/v1/AQGU6typQwwcay9LsAEosi7YXLJc3jjLPullv1nRgV8qqyre6hnNfK6Bv3ivgiR8kc79-1eqAkvwms00C0mANjGYxt-NVZHj4bsoiiG-vhYsMQD19v9WVRWcqIzrgPsqKGxISEXV4JUtfzPf5FlJCq9a4Re_6ClZt1sST6fNUqpDKpaV-gtWMGlbxSBjj8OoFKkzJaAzV-CeyBcSTxWu65DvHAs"
+              },
+              {
+                "id": 6,
+                "platform": "ЧП и происшествия",
+                "title": "10 лет колонии дали уральцу за убийство знакомой из Челябинской области - 25 дек",
+                "content": "15 hours ago - …· Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "snippet": "15 hours ago - …· Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "summary": "",
+                "source_published_at": "",
+                "category": "emergency",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:47.909223",
+                "tags": [],
+                "source_url": "/go/v1/AQGU6typQwwcay9LsAEosi7YXLJc3jjLPullv1nRgoxXOc2wEjuqcPcEI1ANYgWEQy7Nembxxl0Eby7NHzEq8wmHxaN1YSTBlh6tharugHVvFk7cjpFDL1KvDetpuRlrDdlX6udk-rHhjMMUYIzpcmhetEVoJLhg7joriDTkWHbWj75X7ijv6BrVcBdks3fy1fob4IKYpe50IRsSfUcrS_KDAQ"
+              }
+            ]
+          ],
+          [
+            "accidents",
+            [
+              {
+                "id": 10,
+                "platform": "ЧП и происшествия",
+                "title": "Обрушение шахты в Челябинской области: пропали двое горняков",
+                "content": "20 hours ago - Авария случилась на глубине 712 метров, когда под землей работали 80 человек.",
+                "snippet": "20 hours ago - Авария случилась на глубине 712 метров, когда под землей работали 80 человек.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:49.273235",
+                "tags": [],
+                "source_url": "/go/v1/AftPx2emAecPay9LsAFtEXN-K6wuxQiBfVa1R5W_gIcGRCdMxYFMBw2_MIk-Vap0qozlbedarVolSl4NTos1kGgwiDpKGhf9VeKMRU-avBnMETWcd4zoDQmoFCPZIfAwKtZ9fWAx3WxcPJU_H9cUn__XEsOpX7h7RPC5AZ1X0r-IcVwLz-XZhvXcyZfc5_6aNHBum8HMIv9IOg0S1DNzSFluGWhaCxAFYoJjlvGWMpJLSVPIUVbHs0F23NW6tJlCqslwjSA2Sgwr1kILh8xlJPR9yUWmOaMJAw"
+              },
+              {
+                "id": 11,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+                "content": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+                "snippet": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:49.273283",
+                "tags": [],
+                "source_url": "/go/v1/AftPx2emAecPay9LsAFtEXN-K6wuxQiBfVa1R5W_gpn5jlbFWr8VtpeAuQ9HRqFWUj1iHs-BUOctOuRm9YzeGyzHkjzPloThr_FwsggcV3VIWrEAixpc4992h81T72Ojh1c6bGTR2SctGb4OmhZADNCSGFX3qCAnqORvVFdWj2P_yKsOa_GLz5YvQ4OTu1e9AeNAmvCfUWpT-_rFuNOGBw"
+              },
+              {
+                "id": 12,
+                "platform": "ЧП и происшествия",
+                "title": "В Челябинской области приняли решение о помощи семьям погибших горняков",
+                "content": "16 hours ago - Авария на шахте произошла на глубине 712 метров. Объем рухнувшей горной породы достиг примерно восьми кубометров.",
+                "snippet": "16 hours ago - Авария на шахте произошла на глубине 712 метров. Объем рухнувшей горной породы достиг примерно восьми кубометров.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "accidents",
+                "confidence": 8,
+                "discovered_at": "2026-12-26T05:08:49.273299",
+                "tags": [],
+                "source_url": "/go/v1/AftPx2emAecPay9LsAFtEXN-K6wuxQiBfVa1R5W_gy52Y85ZW7q4wz_g222goTRCiAApwfy0xVR6BZzb400Jiv0KGQ6W0cVmxHTyvEzkyfjkN-kOV-5P9z4aOs98Qrx9HYzexy_N98IFPzaMbPIz7Il8WhFEQoSpRaKPr1_2GFUiLezGTJUATeOd8B2y_m8XYCG7W4JTIALzodd_8nk-PgUJC4QDjxgsxh725eAkX3KPaO-JH0OW4EZadnfOGlWOYnXkpluE42VLBeEG9tA0nlTjFEYHmI4YAg"
+              }
+            ]
+          ],
+          [
+            "news",
+            [
+              {
+                "id": 13,
+                "platform": "Городские события",
+                "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+                "content": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+                "snippet": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T05:08:50.059403",
+                "tags": [],
+                "source_url": "/go/v1/Ac9bwvuJnfFSay9LsAHsnGiA3gzCLxjjSyZ2GMMzgFj3R73ci4vMiSZOSbKl3E4HuEC47BN7LfH2kSzPqp_QQzAQvvlbowvM7L6uL1jN2erOLfXzRWz6SuWpKexmsXVncI0-M69ujjldXJ3PnWqnzR6o7ZpyZXJzWT3tx1J-6tkSPfjyiV92Btfi15B1DaLj_FauqqLDOxn9Rqc_yZl6QgWH-As"
+              },
+              {
+                "id": 14,
+                "platform": "Городские события",
+                "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+                "content": "20 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "snippet": "20 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T05:08:50.059445",
+                "tags": [],
+                "source_url": "/go/v1/Ac9bwvuJnfFSay9LsAHsnGiA3gzCLxjjSyZ2GMMzgXeiWYm-Eo_ltV-tTAW-LvUhAPm4OOtAeIp_vTWKfmOmpr-9Mo10soNWrlt1ptUxAptbJ_WOZx5tJNinQQ07OM3knPWcHVQGkzYYJqSDTqrH7J0knJvtyCFC7DxBDTSxF-WZGBnMp16Jf1vVJI5r2JYRQNwjB0eS7ElW_af5xVagBw8IDgA"
+              },
+              {
+                "id": 15,
+                "platform": "Городские события",
+                "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+                "content": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+                "snippet": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+                "summary": "",
+                "source_published_at": "",
+                "category": "news",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T05:08:50.059497",
+                "tags": [],
+                "source_url": "/go/v1/Ac9bwvuJnfFSay9LsAHsnGiA3gzCLxjjSyZ2GMMzgq3azI1V6ZqGnPSzdhW38hnOLD0a609s5jFtL4kb2lcggcJ3bGMziNySrGZL2KpDFaAgGZyZYLyJ2Pjd-_ZHEt68BGHl9q_Cxfcd5SxY6kIfHaaXGjPJ-IinayFsz5kvwtPKspyDLTwIs1IuiNKAURzkox1rm_2pVg0gxa99LBhTPH-OTQM"
+              }
+            ]
+          ],
+          [
+            "government",
+            [
+              {
+                "id": 17,
+                "platform": "Городские события",
+                "title": "История Торгового центра в Челябинске и его будущее - 26 декабря 2026 | 74.ру",
+                "content": "4 hours ago - Уникальное не только по советским, но и по мировым меркам здание открыли в Челябинске в 1975 году. От решения до воплощения прошло 15 лет.",
+                "snippet": "4 hours ago - Уникальное не только по советским, но и по мировым меркам здание открыли в Челябинске в 1975 году. От решения до воплощения прошло 15 лет.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T05:08:57.948002",
+                "tags": [],
+                "source_url": "/go/v1/AbnDD14uw0sday9LsAESevUElp5a7L1EvBK6fmpRgQJCXvV69o8gIPDpLSVh3qERsp338col9uUDrkt2LgWTLMJCYGp7RKVgVIgjtFApH_Va_sSJ4m4SMCCGoyI6FWa99jcj-ElrGX9TQKGKsfUNKVh5FesoxgNhssoahJZ3NgM0s2VRyczPR_MDI_dJCDv1fIhO41dkFwNMSkwmXerNBw"
+              },
+              {
+                "id": 18,
+                "platform": "Городские события",
+                "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+                "content": "16 minutes ago - На территории Челябинской области введен режим „Ракетная опасность“.",
+                "snippet": "16 minutes ago - На территории Челябинской области введен режим „Ракетная опасность“.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T05:08:57.948043",
+                "tags": [],
+                "source_url": "/go/v1/AbnDD14uw0sday9LsAESevUElp5a7L1EvBK6fmpRgoiURPIMs_31wB5-XcH5QYaYDq88dNwJuJGDgyHEKIpX54PZA5TdEb4z9Y4IetpOG02FulaC2titoh_PvBlLjkdRjFasRJWAtPycqcTmSgdzNX3ZD_xnTWXiGeigH_KMuu0p5Q_o-iVDbd908mM__CVFWMuT179GdibXOUFopFKFoSKckAM"
+              },
+              {
+                "id": 19,
+                "platform": "Городские события",
+                "title": "Почему семью с собакой не пустили в поезд Челябинск — Москва - 26 декабря 2026 |",
+                "content": "2 hours ago - Они собирались отвезти собаку к столичному ветеринару · Ветеринары в Челябинске не смогли помочь собаке и посоветовали показать ее…",
+                "snippet": "2 hours ago - Они собирались отвезти собаку к столичному ветеринару · Ветеринары в Челябинске не смогли помочь собаке и посоветовали показать ее…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "government",
+                "confidence": 7,
+                "discovered_at": "2026-12-26T05:08:57.948060",
+                "tags": [],
+                "source_url": "/go/v1/AbnDD14uw0sday9LsAESevUElp5a7L1EvBK6fmpRh-0QAHfoDHC13-JtL73wH8w5sTH4u5q6_JxnXrdgPRosRyloGHwgYcyxcS3KNmTLWDv00D4la4wp98gSAGs2YKlugyPrjClgOeYfG8ZKzX0zJWoksAJjmMWrrGRPDcc4_0E19wZwrV1kht68MsfSuXQGjaVP4rqAetjnpErclcbW8dcTtwk"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "ЧП и происшествия",
+      "title": "Курс CNY в банках и обменниках Челябинска, покупка, продажа ...",
+      "content": "В предоставленном тексте полностью отсутствуют информация, инсайты и практические советы по теме ЧП и происшествий. Статья представляет собой исключительно новостную страницу местного СМИ с котировками валют (включая китайский юань), картой банкоковских отделений и рекламными промокодами банков.",
+      "snippet": "5 hours ago · Если вы искали лучшие курсы валют на сегодня в банках Челябинска, то вы обратились по адресу. На этой странице 74.ру мы представляем актуальную информацию о котировках, чтобы вам было проще оперативно узнавать ...",
+      "summary": "В предоставленном тексте полностью отсутствуют информация, инсайты и практические советы по теме ЧП и происшествий. Статья представляет собой исключительно новостную страницу местного СМИ с котировками валют (включая китайский юань), картой банкоковских отделений и рекламными промокодами банков.",
+      "source_published_at": "2026-12-26",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:42.217439",
+      "tags": [],
+      "source_url": "https://74.ru/exchange/cny/"
+    },
+    {
+      "id": 2,
+      "platform": "ЧП и происшествия",
+      "title": "Грузовик загорелся возле стройки метротрама на проспекте Победы в Челябинске - 2",
+      "content": "18 hours ago - Происшествия «Боюсь, там только угли»: столб дыма поднялся над Челябинском возле стройки метротрама · На место отправили сразу…",
+      "snippet": "18 hours ago - Происшествия «Боюсь, там только угли»: столб дыма поднялся над Челябинском возле стройки метротрама · На место отправили сразу…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:47.251093",
+      "tags": [],
+      "source_url": "/go/v1/ARaCYUimp0A_ay9LsAFp9BjjhuNqw-vG0qANCORTgGsPMReGRRCtJ4dnwu97lxrDW5OTO1kQ4Rf1XP9wp6yAZOn7CcDd7YHIMUGlTcFXJnvxadwfvBaCUR_S1Z17R5Eo2Mg2CdAjUCVGfCf6xkKCUeJ86vbgx0t3SUBvE_KVAgMpa15dJeBVtOloFHYkcYd-SwHjqcgsSEY1969oo6U5qMYGGwM"
+    },
+    {
+      "id": 3,
+      "platform": "ЧП и происшествия",
+      "title": "Погибшим на шахте горняками оказались граждане Узбекистана — подробности ЧП в Че",
+      "content": "16 hours ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "snippet": "16 hours ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "summary": "",
+      "source_published_at": "",
+      "category": "crime",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:47.251145",
+      "tags": [],
+      "source_url": "/go/v1/ARaCYUimp0A_ay9LsAFp9BjjhuNqw-vG0qANCORTgw43CJQJbl6D9gI5A5B2Sov4N3sOw_Yz0pnWYzMecElnaB0qzEIRKeH0gyreMkP1NyQoGjHWDH93XOJohKVi5hhAbO6s_y-GsHQX8c7dSZaMiYIJs9pjuh8vPlEwlBQU0BpE7KSQy2zPTo4oO9vUCT0Odi8KxUaNnYG616NdiAZjPDQslQQ"
+    },
+    {
+      "id": 4,
+      "platform": "ЧП и происшествия",
+      "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+      "content": "20 hours ago - В этот момент под землей находились почти 80 человек.",
+      "snippet": "20 hours ago - В этот момент под землей находились почти 80 человек.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:47.909158",
+      "tags": [],
+      "source_url": "/go/v1/AQGU6typQwwcay9LsAEosi7YXLJc3jjLPullv1nRgOGAC6Jv5-OXuFp0GD2lRf-44FPFPDzXagU1_34XGcqqTWRw-AbQRJKGn0VCCYYDN7f0Y6XZgr_gP3KlqEhC5bXqL77zm3d_lQ_FOXaTEDUciC_9HhENbbJH3wVULO8TwGWI_5Y2dzeAbxrSttmL7ess6lJbOTCV6VbYWK9tcP6PI8cepAc"
+    },
+    {
+      "id": 5,
+      "platform": "ЧП и происшествия",
+      "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+      "content": "16 minutes ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "snippet": "16 minutes ago - Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:47.909206",
+      "tags": [],
+      "source_url": "/go/v1/AQGU6typQwwcay9LsAEosi7YXLJc3jjLPullv1nRgV8qqyre6hnNfK6Bv3ivgiR8kc79-1eqAkvwms00C0mANjGYxt-NVZHj4bsoiiG-vhYsMQD19v9WVRWcqIzrgPsqKGxISEXV4JUtfzPf5FlJCq9a4Re_6ClZt1sST6fNUqpDKpaV-gtWMGlbxSBjj8OoFKkzJaAzV-CeyBcSTxWu65DvHAs"
+    },
+    {
+      "id": 6,
+      "platform": "ЧП и происшествия",
+      "title": "10 лет колонии дали уральцу за убийство знакомой из Челябинской области - 25 дек",
+      "content": "15 hours ago - …· Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "snippet": "15 hours ago - …· Под землей было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "summary": "",
+      "source_published_at": "",
+      "category": "emergency",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:47.909223",
+      "tags": [],
+      "source_url": "/go/v1/AQGU6typQwwcay9LsAEosi7YXLJc3jjLPullv1nRgoxXOc2wEjuqcPcEI1ANYgWEQy7Nembxxl0Eby7NHzEq8wmHxaN1YSTBlh6tharugHVvFk7cjpFDL1KvDetpuRlrDdlX6udk-rHhjMMUYIzpcmhetEVoJLhg7joriDTkWHbWj75X7ijv6BrVcBdks3fy1fob4IKYpe50IRsSfUcrS_KDAQ"
+    },
+    {
+      "id": 7,
+      "platform": "ЧП и происшествия",
+      "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+      "content": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+      "snippet": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:48.587236",
+      "tags": [],
+      "source_url": "/go/v1/AT-TmxXU7wf6ay9LsAGO_m1rHt-0AuOIdWbhbqPegtZhE6GdN6m_8U4bwVtrXjGOAqzexu_RKTcyKcepaCPNibAEvhdCYbPSXxbM6pb8ab81ECBD-4vW3hV65-9Rnn4Dqatkg4FpBM-X4z29-0kylsGK-EeLOC0L4FaTxuus4gZ3ewzKS1nhkFfoF0XeHXMIjT7j1_zBHIhz0muDr1r91LL-PA4"
+    },
+    {
+      "id": 8,
+      "platform": "ЧП и происшествия",
+      "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+      "content": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+      "snippet": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:48.587303",
+      "tags": [],
+      "source_url": "/go/v1/AT-TmxXU7wf6ay9LsAGO_m1rHt-0AuOIdWbhbqPeg2fFo5ZbeR_nPmgiJtHp--LEKxOU7vXPSGTZRTR9lD9mv5fD-sCofOpYUHPiYDPXSC5_pb64GioCjcXkhUzcFIizMhiWfLuP7HyZVND_bqczgLUUddLRC1KjtcNJAfTplyRgKrN7ry9FxDnMiSnKfJE8G1aGmLz8xVH88sJZohraLdFpYAw"
+    },
+    {
+      "id": 9,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+      "content": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+      "snippet": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "incidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:48.587329",
+      "tags": [],
+      "source_url": "/go/v1/AT-TmxXU7wf6ay9LsAGO_m1rHt-0AuOIdWbhbqPehOAHF-7wYVU5wu71U6zI2UL0UX0tOv3hQUes2DMCr8fxPi_K2-leWPuL6QwAqobDuS1pZr-FOyxFQrjzYF3bAU-B5mrogf3tPSjIxRmIHH9s4vHCRUfYgT1kCvv_phO9YzMOJlR1thee6tcZ_AhJ214wCq22k1102TGfjRBHNhjCCw"
+    },
+    {
+      "id": 10,
+      "platform": "ЧП и происшествия",
+      "title": "Обрушение шахты в Челябинской области: пропали двое горняков",
+      "content": "20 hours ago - Авария случилась на глубине 712 метров, когда под землей работали 80 человек.",
+      "snippet": "20 hours ago - Авария случилась на глубине 712 метров, когда под землей работали 80 человек.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:49.273235",
+      "tags": [],
+      "source_url": "/go/v1/AftPx2emAecPay9LsAFtEXN-K6wuxQiBfVa1R5W_gIcGRCdMxYFMBw2_MIk-Vap0qozlbedarVolSl4NTos1kGgwiDpKGhf9VeKMRU-avBnMETWcd4zoDQmoFCPZIfAwKtZ9fWAx3WxcPJU_H9cUn__XEsOpX7h7RPC5AZ1X0r-IcVwLz-XZhvXcyZfc5_6aNHBum8HMIv9IOg0S1DNzSFluGWhaCxAFYoJjlvGWMpJLSVPIUVbHs0F23NW6tJlCqslwjSA2Sgwr1kILh8xlJPR9yUWmOaMJAw"
+    },
+    {
+      "id": 11,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинской области после обрушения шахты погибло два человека / 25 декабря 20",
+      "content": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+      "snippet": "19 hours ago - 25 декабря 2026, 12:47 · В Челябинской области ЧП – на шахте «Южуралзолото» после обрушения погибло два горняка.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:49.273283",
+      "tags": [],
+      "source_url": "/go/v1/AftPx2emAecPay9LsAFtEXN-K6wuxQiBfVa1R5W_gpn5jlbFWr8VtpeAuQ9HRqFWUj1iHs-BUOctOuRm9YzeGyzHkjzPloThr_FwsggcV3VIWrEAixpc4992h81T72Ojh1c6bGTR2SctGb4OmhZADNCSGFX3qCAnqORvVFdWj2P_yKsOa_GLz5YvQ4OTu1e9AeNAmvCfUWpT-_rFuNOGBw"
+    },
+    {
+      "id": 12,
+      "platform": "ЧП и происшествия",
+      "title": "В Челябинской области приняли решение о помощи семьям погибших горняков",
+      "content": "16 hours ago - Авария на шахте произошла на глубине 712 метров. Объем рухнувшей горной породы достиг примерно восьми кубометров.",
+      "snippet": "16 hours ago - Авария на шахте произошла на глубине 712 метров. Объем рухнувшей горной породы достиг примерно восьми кубометров.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "accidents",
+      "confidence": 8,
+      "discovered_at": "2026-12-26T05:08:49.273299",
+      "tags": [],
+      "source_url": "/go/v1/AftPx2emAecPay9LsAFtEXN-K6wuxQiBfVa1R5W_gy52Y85ZW7q4wz_g222goTRCiAApwfy0xVR6BZzb400Jiv0KGQ6W0cVmxHTyvEzkyfjkN-kOV-5P9z4aOs98Qrx9HYzexy_N98IFPzaMbPIz7Il8WhFEQoSpRaKPr1_2GFUiLezGTJUATeOd8B2y_m8XYCG7W4JTIALzodd_8nk-PgUJC4QDjxgsxh725eAkX3KPaO-JH0OW4EZadnfOGlWOYnXkpluE42VLBeEG9tA0nlTjFEYHmI4YAg"
+    },
+    {
+      "id": 13,
+      "platform": "Городские события",
+      "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+      "content": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+      "snippet": "16 minutes ago - В Челябинской области утром в субботу, 26 декабря, объявили режим ракетной опасности, об этом сообщили в региональном правительстве.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:50.059403",
+      "tags": [],
+      "source_url": "/go/v1/Ac9bwvuJnfFSay9LsAHsnGiA3gzCLxjjSyZ2GMMzgFj3R73ci4vMiSZOSbKl3E4HuEC47BN7LfH2kSzPqp_QQzAQvvlbowvM7L6uL1jN2erOLfXzRWz6SuWpKexmsXVncI0-M69ujjldXJ3PnWqnzR6o7ZpyZXJzWT3tx1J-6tkSPfjyiV92Btfi15B1DaLj_FauqqLDOxn9Rqc_yZl6QgWH-As"
+    },
+    {
+      "id": 14,
+      "platform": "Городские события",
+      "title": "На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской",
+      "content": "20 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "snippet": "20 hours ago - Происшествия На смене было 78 человек: в МЧС рассказали подробности ЧП на шахте в Челябинской области, где погибли двое рабочих",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:50.059445",
+      "tags": [],
+      "source_url": "/go/v1/Ac9bwvuJnfFSay9LsAHsnGiA3gzCLxjjSyZ2GMMzgXeiWYm-Eo_ltV-tTAW-LvUhAPm4OOtAeIp_vTWKfmOmpr-9Mo10soNWrlt1ptUxAptbJ_WOZx5tJNinQQ07OM3knPWcHVQGkzYYJqSDTqrH7J0knJvtyCFC7DxBDTSxF-WZGBnMp16Jf1vVJI5r2JYRQNwjB0eS7ElW_af5xVagBw8IDgA"
+    },
+    {
+      "id": 15,
+      "platform": "Городские события",
+      "title": "Пенсионер упал в разрытую посреди тротуара яму на улице Елькина в Челябинске - 2",
+      "content": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+      "snippet": "1 day ago - Происшествия Проблема «Без помощи не смог выбраться»: пенсионер упал в разрытую посреди тротуара яму в центре Челябинска",
+      "summary": "",
+      "source_published_at": "",
+      "category": "news",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:50.059497",
+      "tags": [],
+      "source_url": "/go/v1/Ac9bwvuJnfFSay9LsAHsnGiA3gzCLxjjSyZ2GMMzgq3azI1V6ZqGnPSzdhW38hnOLD0a609s5jFtL4kb2lcggcJ3bGMziNySrGZL2KpDFaAgGZyZYLyJ2Pjd-_ZHEt68BGHl9q_Cxfcd5SxY6kIfHaaXGjPJ-IinayFsz5kvwtPKspyDLTwIs1IuiNKAURzkox1rm_2pVg0gxa99LBhTPH-OTQM"
+    },
+    {
+      "id": 16,
+      "platform": "Городские события",
+      "title": "В Челябинской области объявили ракетную опасность",
+      "content": "Вот краткое саммари с практическими рекомендациями для жителей при объявлении режима ракетной опасности:\n\n* Алгоритм в здании: немедленно спуститесь в подвал или займите помещение без окон между несущими стенами (коридор, санузел), перекрыв газ и электричество.\n* Алгоритм на улице и в транспорте: покиньте открытое пространство или автомобиль, укройтесь в капитальном здании или подземном переходе (при их отсутствии - лягте в низину, прикрыв голову).\n* Категорический запрет: запрещено снимать работу ПВО и БПЛА, трогать обломки, покидать укрытие до сигнала «Отбой» и распространять фейки.\n* Действия после отбоя: проверьте состояние близких и жилья, а при обнаружении подозрительных предметов ни в коем случае не трогайте их, а сразу звоните по номеру 112.",
+      "snippet": "5 hours ago · Режим ракетной опасности объявили в Челябинской области: заявление властей - Происшествия - 26 декабря 2026 | 74.ру",
+      "summary": "Вот краткое саммари с практическими рекомендациями для жителей при объявлении режима ракетной опасности:\n\n* Алгоритм в здании: немедленно спуститесь в подвал или займите помещение без окон между несущими стенами (коридор, санузел), перекрыв газ и электричество.\n* Алгоритм на улице и в транспорте: покиньте открытое пространство или автомобиль, укройтесь в капитальном здании или подземном переходе (при их отсутствии - лягте в низину, прикрыв голову).\n* Категорический запрет: запрещено снимать работу ПВО и БПЛА, трогать обломки, покидать укрытие до сигнала «Отбой» и распространять фейки.\n* Действия после отбоя: проверьте состояние близких и жилья, а при обнаружении подозрительных предметов ни в коем случае не трогайте их, а сразу звоните по номеру 112.",
+      "source_published_at": "2026-12-26T07:49",
+      "category": "highlights",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:57.075832",
+      "tags": [],
+      "source_url": "https://74.ru/text/incidents/2026/12/26/76618747/"
+    },
+    {
+      "id": 17,
+      "platform": "Городские события",
+      "title": "История Торгового центра в Челябинске и его будущее - 26 декабря 2026 | 74.ру",
+      "content": "4 hours ago - Уникальное не только по советским, но и по мировым меркам здание открыли в Челябинске в 1975 году. От решения до воплощения прошло 15 лет.",
+      "snippet": "4 hours ago - Уникальное не только по советским, но и по мировым меркам здание открыли в Челябинске в 1975 году. От решения до воплощения прошло 15 лет.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:57.948002",
+      "tags": [],
+      "source_url": "/go/v1/AbnDD14uw0sday9LsAESevUElp5a7L1EvBK6fmpRgQJCXvV69o8gIPDpLSVh3qERsp338col9uUDrkt2LgWTLMJCYGp7RKVgVIgjtFApH_Va_sSJ4m4SMCCGoyI6FWa99jcj-ElrGX9TQKGKsfUNKVh5FesoxgNhssoahJZ3NgM0s2VRyczPR_MDI_dJCDv1fIhO41dkFwNMSkwmXerNBw"
+    },
+    {
+      "id": 18,
+      "platform": "Городские события",
+      "title": "Ракетную опасность объявили в Челябинской области: что делать - 26 декабря 2026 ",
+      "content": "16 minutes ago - На территории Челябинской области введен режим „Ракетная опасность“.",
+      "snippet": "16 minutes ago - На территории Челябинской области введен режим „Ракетная опасность“.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:57.948043",
+      "tags": [],
+      "source_url": "/go/v1/AbnDD14uw0sday9LsAESevUElp5a7L1EvBK6fmpRgoiURPIMs_31wB5-XcH5QYaYDq88dNwJuJGDgyHEKIpX54PZA5TdEb4z9Y4IetpOG02FulaC2titoh_PvBlLjkdRjFasRJWAtPycqcTmSgdzNX3ZD_xnTWXiGeigH_KMuu0p5Q_o-iVDbd908mM__CVFWMuT179GdibXOUFopFKFoSKckAM"
+    },
+    {
+      "id": 19,
+      "platform": "Городские события",
+      "title": "Почему семью с собакой не пустили в поезд Челябинск — Москва - 26 декабря 2026 |",
+      "content": "2 hours ago - Они собирались отвезти собаку к столичному ветеринару · Ветеринары в Челябинске не смогли помочь собаке и посоветовали показать ее…",
+      "snippet": "2 hours ago - Они собирались отвезти собаку к столичному ветеринару · Ветеринары в Челябинске не смогли помочь собаке и посоветовали показать ее…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "government",
+      "confidence": 7,
+      "discovered_at": "2026-12-26T05:08:57.948060",
+      "tags": [],
+      "source_url": "/go/v1/AbnDD14uw0sday9LsAESevUElp5a7L1EvBK6fmpRh-0QAHfoDHC13-JtL73wH8w5sTH4u5q6_JxnXrdgPRosRyloGHwgYcyxcS3KNmTLWDv00D4la4wp98gSAGs2YKlugyPrjClgOeYfG8ZKzX0zJWoksAJjmMWrrGRPDcc4_0E19wZwrV1kht68MsfSuXQGjaVP4rqAetjnpErclcbW8dcTtwk"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 26,
+    "insights_found": 19
+  },
+  "ended_at": "2026-12-26T05:09:06.495984"
+}
