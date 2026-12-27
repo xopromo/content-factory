@@ -1,0 +1,454 @@
+{
+  "session_id": "46f831e1",
+  "started_at": "2026-12-27T15:59:02.427720",
+  "config": "Traffic Research",
+  "research_targets": [
+    "VK",
+    "Threads",
+    "Yandex Direct"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-27T15:59:02.427742",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "46f831e1",
+        "config": "Traffic Research",
+        "platforms": [
+          "VK",
+          "Threads",
+          "Yandex Direct"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:02.427784",
+      "action": "Starting VK research",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:02.427801",
+      "action": "Searching: ВКонтакте таргетинг лайфхаки 2026 эффективность аудитории",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:04.051906",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Таргетированная реклама ВКонтакте в 2026 году: стратегии, продвижение и тренды V",
+        "category": "targeting",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:04.051952",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Таргет ВКонтакте в 2026: что работает после обновлений",
+        "category": "targeting",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:04.051980",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Таргетинг ВКонтакте в 2026 году: полный обзор видов и новых алгоритмов рекламы",
+        "category": "targeting",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:04.051995",
+      "action": "Searching: ВК реклама оптимизация бюджета ROI стратегия 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:13.533576",
+      "action": "Searching: ВКонтакте реклама время публикации объявлений лучшее",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:55.084041",
+      "action": "Searching: VK Ads новые фишки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:56.228287",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Новости VK Рекламы — все обновления рекламной платформы",
+        "category": "updates",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:56.228323",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "14 обновлений VK Рекламы в 2026 году: новые форматы и инструменты",
+        "category": "updates",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:56.228345",
+      "action": "New insight discovered: VK",
+      "status": "success",
+      "details": {
+        "title": "Обновления VK Рекламы в феврале 2026 года",
+        "category": "updates",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T15:59:56.228358",
+      "action": "Searching: ВК таргет ошибки новичков как избежать",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:08.506241",
+      "action": "VK research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 6
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:08.506291",
+      "action": "Starting Threads research",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:08.506307",
+      "action": "Searching: Threads соцсеть Meta продвижение стратегия 2026 охват -ВКонтакте -вк",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:27.385263",
+      "action": "Searching: Threads app хэштеги алгоритм охват 2026 -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:30.365571",
+      "action": "Searching: Threads Instagram Meta монетизация рост аудитории маркетинг",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:35.053103",
+      "action": "Searching: Threads соцсеть вирусный контент что работает -ВК -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:38.411176",
+      "action": "Threads research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:38.411217",
+      "action": "Starting Yandex Direct research",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:38.411236",
+      "action": "Searching: Яндекс Директ ключевые слова Wordstat лайфхаки 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:45.282331",
+      "action": "Searching: Яндекс Директ стратегия ставок оптимизация CPC 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:00:58.364087",
+      "action": "Searching: Яндекс Директ минус-слова фильтрация примеры",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:01:12.896150",
+      "action": "Searching: Яндекс Директ расширения объявлений CTR увеличение",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:01:25.958967",
+      "action": "Searching: Яндекс Директ новинки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:01:26.762134",
+      "action": "Yandex Direct research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-27T16:01:26.762177",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-27T16:01:26.762194",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 6,
+        "insights_by_platform": {
+          "VK": 6
+        },
+        "insights_by_category": {
+          "targeting": 3,
+          "updates": 3
+        },
+        "top_categories": [
+          [
+            "targeting",
+            [
+              {
+                "id": 1,
+                "platform": "VK",
+                "title": "Таргетированная реклама ВКонтакте в 2026 году: стратегии, продвижение и тренды V",
+                "content": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую аудиторию…",
+                "snippet": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую аудиторию…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "targeting",
+                "confidence": 7,
+                "discovered_at": "2026-12-27T15:59:04.051889",
+                "tags": [],
+                "source_url": "/go/v1/AWJw2j1AyrFQazE1xAEEbRRblTVYeDFD0X25-nazgLlmFkaTQllWdIhgaIWN2d1myQK8UaDP2K4jRt4Ro_LOLSR9O5YAbz1FIbIHS0SVPOciU1MDgUwD9U9WQts972lFJCNfUjl8Cz2bU-zMWxkNeu4i2wn0YezSFR7jsVUy8RyppRWEqbPuhJnC_NkvUG0O1TXxYD0Gm8QS3_hjXu5mEGi0hcxlCL416AeBhwM00QMbefIJ"
+              },
+              {
+                "id": 2,
+                "platform": "VK",
+                "title": "Таргет ВКонтакте в 2026: что работает после обновлений",
+                "content": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос. ВКонтакте перевёл рекламу в единый кабинет VK Реклама.",
+                "snippet": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос. ВКонтакте перевёл рекламу в единый кабинет VK Реклама.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "targeting",
+                "confidence": 7,
+                "discovered_at": "2026-12-27T15:59:04.051940",
+                "tags": [],
+                "source_url": "/go/v1/AWJw2j1AyrFQazE1xAEEbRRblTVYeDFD0X25-nazgeKoLFZYkzYVj9DO5W7wVo1W8yLvr463s3mAtP8olXQG8ZTig7BiUZutPIfjVRMojPGR-LqFobjbPhtCqNBttxV6kFKYwxdh3T-w-ckq0b0TaL7uMB_U3mWIKnO6Qd821Gr_RWZgXpXpm9aPa13Ypt3piwZoWX2mw6hQEvPvrMk3N1sO"
+              },
+              {
+                "id": 3,
+                "platform": "VK",
+                "title": "Таргетинг ВКонтакте в 2026 году: полный обзор видов и новых алгоритмов рекламы",
+                "content": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+                "snippet": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "targeting",
+                "confidence": 7,
+                "discovered_at": "2026-12-27T15:59:04.051972",
+                "tags": [],
+                "source_url": "/go/v1/AWJw2j1AyrFQazE1xAEEbRRblTVYeDFD0X25-nazgpUvmesV98qLa2DpDsMV4A5uKEEMIsGEmLVLQhRlTls70XPKjks5l3xHAIAsYLpAoHE4l0Uq4CUHbJeRC1Jcqizuj_eACIwP2vn_OLkKFTNW93C2eDGchbHVRCHtAXvBG04KoXoXlRa3Nm-0gLpwWbTChpJsBaCfdw8a_H3CAnCC064111xg6u9ddZSnHNegH0sOL0YgbQmXFmvBfyIn6kPC1SEk6BT15GsI"
+              }
+            ]
+          ],
+          [
+            "updates",
+            [
+              {
+                "id": 4,
+                "platform": "VK",
+                "title": "Новости VK Рекламы — все обновления рекламной платформы",
+                "content": "Новости VK Рекламы за сентябрь 2026 года · 07 октября 2026 · В VK Рекламе появилась оптимизация рекламы каналов MAX на подписку · 02…",
+                "snippet": "Новости VK Рекламы за сентябрь 2026 года · 07 октября 2026 · В VK Рекламе появилась оптимизация рекламы каналов MAX на подписку · 02…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "updates",
+                "confidence": 7,
+                "discovered_at": "2026-12-27T15:59:56.228269",
+                "tags": [],
+                "source_url": "/go/v1/ARp2PBAvzBAbazE1xAHlsIB0O7Eb_l5yUssHkNyUgFXAJJk-7fKNtARhsrZMBpDeLbB2OgRqCI5EzfidRIZldUGCgCe4eEPyM6EllVXtiFM383sePPmTyf5eXEDg7n3Fgi6wjBq8U6iLV1jI2P9GsGMKz1qyPQAhvrfC2D9SK-fVaoNrRaJVhwA"
+              },
+              {
+                "id": 5,
+                "platform": "VK",
+                "title": "14 обновлений VK Рекламы в 2026 году: новые форматы и инструменты",
+                "content": "November 20, 2026 - С июня 2026 года в VK Рекламе появился отдельный объект продвижения «Каналы».",
+                "snippet": "November 20, 2026 - С июня 2026 года в VK Рекламе появился отдельный объект продвижения «Каналы».",
+                "summary": "",
+                "source_published_at": "",
+                "category": "updates",
+                "confidence": 7,
+                "discovered_at": "2026-12-27T15:59:56.228315",
+                "tags": [],
+                "source_url": "/go/v1/ARp2PBAvzBAbazE1xAHlsIB0O7Eb_l5yUssHkNyUgTSWpXTWLXt6-u1siN1PMbuZrs6t_f0xUhyY86q8Sb4sOdZHTI_SBa8tO527shTCF9HAQM46j8flrBNsUd3VkY4ebcIDOkeIlkd95U2dvd-4CXWHvFlMuTv7T1FPppaWNZa_aHqoshKC2efBhJ_pUhymUUz-5QTw5XyXZBL-X91XrrHnRKm4vPKkKtYhEl2YZgzPiAtPGs9547f_grF7CTR__SiAk4BQ13kWqQBBVHyoHSAys_g6BzVzZmg3bkYC"
+              },
+              {
+                "id": 6,
+                "platform": "VK",
+                "title": "Обновления VK Рекламы в феврале 2026 года",
+                "content": "August 4, 2026 - Ключевым нововведением стал запуск инструмента VK Adblogger, который к июню объединит все рекламные инструменты для авторов…",
+                "snippet": "August 4, 2026 - Ключевым нововведением стал запуск инструмента VK Adblogger, который к июню объединит все рекламные инструменты для авторов…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "updates",
+                "confidence": 7,
+                "discovered_at": "2026-12-27T15:59:56.228339",
+                "tags": [],
+                "source_url": "/go/v1/ARp2PBAvzBAbazE1xAHlsIB0O7Eb_l5yUssHkNyUgkaAVPbGgu4WO3BOyCsBiKGG226xn4P1nWVKRYVVKB0gyBQxw4W_skXXKcC0CcANKNAOb66MuUvYQvTWujUKjfbGb2DW7iS4PGnzmXUZz4JC61bs6pmYR7_iwwctm698OrwKWhPoibJE7p19Zg_sYPnDC8rJPYYTDu_1AsbKzXDWj0dmC56v359GJGwFqGrQNZ58fXi-WY6GEa-WUqWsQeHDteSjq4SNWDkrAA"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "VK",
+      "title": "Таргетированная реклама ВКонтакте в 2026 году: стратегии, продвижение и тренды V",
+      "content": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую аудиторию…",
+      "snippet": "March 6, 2026 - Задача рекламодателя заключается в передаче системе качественных сигналов: корректно сегментировать холодную, теплую и горячую аудиторию…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "targeting",
+      "confidence": 7,
+      "discovered_at": "2026-12-27T15:59:04.051889",
+      "tags": [],
+      "source_url": "/go/v1/AWJw2j1AyrFQazE1xAEEbRRblTVYeDFD0X25-nazgLlmFkaTQllWdIhgaIWN2d1myQK8UaDP2K4jRt4Ro_LOLSR9O5YAbz1FIbIHS0SVPOciU1MDgUwD9U9WQts972lFJCNfUjl8Cz2bU-zMWxkNeu4i2wn0YezSFR7jsVUy8RyppRWEqbPuhJnC_NkvUG0O1TXxYD0Gm8QS3_hjXu5mEGi0hcxlCL416AeBhwM00QMbefIJ"
+    },
+    {
+      "id": 2,
+      "platform": "VK",
+      "title": "Таргет ВКонтакте в 2026: что работает после обновлений",
+      "content": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос. ВКонтакте перевёл рекламу в единый кабинет VK Реклама.",
+      "snippet": "September 2, 2026 - Почти как контекст в поиске – ловите горячий спрос. ВКонтакте перевёл рекламу в единый кабинет VK Реклама.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "targeting",
+      "confidence": 7,
+      "discovered_at": "2026-12-27T15:59:04.051940",
+      "tags": [],
+      "source_url": "/go/v1/AWJw2j1AyrFQazE1xAEEbRRblTVYeDFD0X25-nazgeKoLFZYkzYVj9DO5W7wVo1W8yLvr463s3mAtP8olXQG8ZTig7BiUZutPIfjVRMojPGR-LqFobjbPhtCqNBttxV6kFKYwxdh3T-w-ckq0b0TaL7uMB_U3mWIKnO6Qd821Gr_RWZgXpXpm9aPa13Ypt3piwZoWX2mw6hQEvPvrMk3N1sO"
+    },
+    {
+      "id": 3,
+      "platform": "VK",
+      "title": "Таргетинг ВКонтакте в 2026 году: полный обзор видов и новых алгоритмов рекламы",
+      "content": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+      "snippet": "February 2, 2026 - Алгоритм постоянно обновляет аудиторию: добавляет тех, кто выполнил нужное действие, и исключает тех, кто ушел или купил.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "targeting",
+      "confidence": 7,
+      "discovered_at": "2026-12-27T15:59:04.051972",
+      "tags": [],
+      "source_url": "/go/v1/AWJw2j1AyrFQazE1xAEEbRRblTVYeDFD0X25-nazgpUvmesV98qLa2DpDsMV4A5uKEEMIsGEmLVLQhRlTls70XPKjks5l3xHAIAsYLpAoHE4l0Uq4CUHbJeRC1Jcqizuj_eACIwP2vn_OLkKFTNW93C2eDGchbHVRCHtAXvBG04KoXoXlRa3Nm-0gLpwWbTChpJsBaCfdw8a_H3CAnCC064111xg6u9ddZSnHNegH0sOL0YgbQmXFmvBfyIn6kPC1SEk6BT15GsI"
+    },
+    {
+      "id": 4,
+      "platform": "VK",
+      "title": "Новости VK Рекламы — все обновления рекламной платформы",
+      "content": "Новости VK Рекламы за сентябрь 2026 года · 07 октября 2026 · В VK Рекламе появилась оптимизация рекламы каналов MAX на подписку · 02…",
+      "snippet": "Новости VK Рекламы за сентябрь 2026 года · 07 октября 2026 · В VK Рекламе появилась оптимизация рекламы каналов MAX на подписку · 02…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "updates",
+      "confidence": 7,
+      "discovered_at": "2026-12-27T15:59:56.228269",
+      "tags": [],
+      "source_url": "/go/v1/ARp2PBAvzBAbazE1xAHlsIB0O7Eb_l5yUssHkNyUgFXAJJk-7fKNtARhsrZMBpDeLbB2OgRqCI5EzfidRIZldUGCgCe4eEPyM6EllVXtiFM383sePPmTyf5eXEDg7n3Fgi6wjBq8U6iLV1jI2P9GsGMKz1qyPQAhvrfC2D9SK-fVaoNrRaJVhwA"
+    },
+    {
+      "id": 5,
+      "platform": "VK",
+      "title": "14 обновлений VK Рекламы в 2026 году: новые форматы и инструменты",
+      "content": "November 20, 2026 - С июня 2026 года в VK Рекламе появился отдельный объект продвижения «Каналы».",
+      "snippet": "November 20, 2026 - С июня 2026 года в VK Рекламе появился отдельный объект продвижения «Каналы».",
+      "summary": "",
+      "source_published_at": "",
+      "category": "updates",
+      "confidence": 7,
+      "discovered_at": "2026-12-27T15:59:56.228315",
+      "tags": [],
+      "source_url": "/go/v1/ARp2PBAvzBAbazE1xAHlsIB0O7Eb_l5yUssHkNyUgTSWpXTWLXt6-u1siN1PMbuZrs6t_f0xUhyY86q8Sb4sOdZHTI_SBa8tO527shTCF9HAQM46j8flrBNsUd3VkY4ebcIDOkeIlkd95U2dvd-4CXWHvFlMuTv7T1FPppaWNZa_aHqoshKC2efBhJ_pUhymUUz-5QTw5XyXZBL-X91XrrHnRKm4vPKkKtYhEl2YZgzPiAtPGs9547f_grF7CTR__SiAk4BQ13kWqQBBVHyoHSAys_g6BzVzZmg3bkYC"
+    },
+    {
+      "id": 6,
+      "platform": "VK",
+      "title": "Обновления VK Рекламы в феврале 2026 года",
+      "content": "August 4, 2026 - Ключевым нововведением стал запуск инструмента VK Adblogger, который к июню объединит все рекламные инструменты для авторов…",
+      "snippet": "August 4, 2026 - Ключевым нововведением стал запуск инструмента VK Adblogger, который к июню объединит все рекламные инструменты для авторов…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "updates",
+      "confidence": 7,
+      "discovered_at": "2026-12-27T15:59:56.228339",
+      "tags": [],
+      "source_url": "/go/v1/ARp2PBAvzBAbazE1xAHlsIB0O7Eb_l5yUssHkNyUgkaAVPbGgu4WO3BOyCsBiKGG226xn4P1nWVKRYVVKB0gyBQxw4W_skXXKcC0CcANKNAOb66MuUvYQvTWujUKjfbGb2DW7iS4PGnzmXUZz4JC61bs6pmYR7_iwwctm698OrwKWhPoibJE7p19Zg_sYPnDC8rJPYYTDu_1AsbKzXDWj0dmC56v359GJGwFqGrQNZ58fXi-WY6GEa-WUqWsQeHDteSjq4SNWDkrAA"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 39,
+    "insights_found": 6
+  },
+  "ended_at": "2026-12-27T16:01:26.762389"
+}
