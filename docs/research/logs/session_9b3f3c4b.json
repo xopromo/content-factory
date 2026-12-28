@@ -1,0 +1,575 @@
+{
+  "session_id": "9b3f3c4b",
+  "started_at": "2026-12-28T19:55:55.154531",
+  "config": "Traffic Research",
+  "research_targets": [
+    "VK",
+    "Threads",
+    "Yandex Direct"
+  ],
+  "log_entries": [
+    {
+      "timestamp": "2026-12-28T19:55:55.154550",
+      "action": "Agent initialized",
+      "status": "info",
+      "details": {
+        "session_id": "9b3f3c4b",
+        "config": "Traffic Research",
+        "platforms": [
+          "VK",
+          "Threads",
+          "Yandex Direct"
+        ]
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:55:55.154595",
+      "action": "Starting VK research",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:55:55.154612",
+      "action": "Searching: ВКонтакте таргетинг лайфхаки 2026 эффективность аудитории",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:04.357267",
+      "action": "Searching: ВК реклама оптимизация бюджета ROI стратегия 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:12.144612",
+      "action": "Searching: ВКонтакте реклама время публикации объявлений лучшее",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:13.854645",
+      "action": "Searching: VK Ads новые фишки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:41.722358",
+      "action": "Searching: ВК таргет ошибки новичков как избежать",
+      "status": "info",
+      "details": {
+        "platform": "VK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:52.103573",
+      "action": "VK research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:52.103617",
+      "action": "Starting Threads research",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:52.103634",
+      "action": "Searching: Threads соцсеть Meta продвижение стратегия 2026 охват -ВКонтакте -вк",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:53.012506",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:53.012544",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:53.012568",
+      "action": "New insight discovered: Threads",
+      "status": "success",
+      "details": {
+        "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+        "category": "content_strategy",
+        "confidence": "7/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:53.012586",
+      "action": "Searching: Threads app хэштеги алгоритм охват 2026 -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:54.627488",
+      "action": "Searching: Threads Instagram Meta монетизация рост аудитории маркетинг",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:56:56.390911",
+      "action": "Searching: Threads соцсеть вирусный контент что работает -ВК -вконтакте",
+      "status": "info",
+      "details": {
+        "platform": "Threads"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:05.337165",
+      "action": "Threads research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 3
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:05.337226",
+      "action": "Starting Yandex Direct research",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:05.337250",
+      "action": "Searching: Яндекс Директ ключевые слова Wordstat лайфхаки 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:07.173748",
+      "action": "Searching: Яндекс Директ стратегия ставок оптимизация CPC 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:07.999401",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Стратегии Яндекс Директ в 2026: полный гайд по выбору и настройке",
+        "category": "bidding",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:07.999439",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Стратегии в Яндекс Директе 2026: конверсии, клики, ДРР",
+        "category": "bidding",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:07.999461",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Систематизация и масштабирование результатов: как оптимизировать ставки в Яндекс",
+        "category": "bidding",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:07.999474",
+      "action": "Searching: Яндекс Директ минус-слова фильтрация примеры",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:09.051377",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Минус-слова для Яндекс Директа в 2026: список из 615 фраз и как собрать свой — Д",
+        "category": "filtering",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:09.051419",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Минус-слова для Яндекс Директа: что это такое, как подобрать и добавить минус-фр",
+        "category": "filtering",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:09.051440",
+      "action": "New insight discovered: Yandex Direct",
+      "status": "success",
+      "details": {
+        "title": "Минус-слова в Яндекс Директе: настройка, списки и автоматизация в 2026",
+        "category": "filtering",
+        "confidence": "8/10"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:09.051455",
+      "action": "Searching: Яндекс Директ расширения объявлений CTR увеличение",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:10.884908",
+      "action": "Searching: Яндекс Директ новинки обновления 2026",
+      "status": "info",
+      "details": {
+        "platform": "Yandex Direct"
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:12.566715",
+      "action": "Yandex Direct research completed",
+      "status": "success",
+      "details": {
+        "insights_added": 6
+      }
+    },
+    {
+      "timestamp": "2026-12-28T19:57:12.566765",
+      "action": "Generating research summary",
+      "status": "info",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-12-28T19:57:12.566814",
+      "action": "Summary generated",
+      "status": "success",
+      "details": {
+        "total_insights": 9,
+        "insights_by_platform": {
+          "Threads": 3,
+          "Yandex Direct": 6
+        },
+        "insights_by_category": {
+          "content_strategy": 3,
+          "bidding": 3,
+          "filtering": 3
+        },
+        "top_categories": [
+          [
+            "content_strategy",
+            [
+              {
+                "id": 1,
+                "platform": "Threads",
+                "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+                "content": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+                "snippet": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-28T19:56:53.012487",
+                "tags": [],
+                "source_url": "/go/v1/AZyw0u-G4wakazK-0AFe8cmzQs2l5lsdIfXtXXpZgG9FeR7ciaWQH45KnejFRUapTJFHX9NPTFlkBPsnL94xrD_lxH03bW7thOm8qeXDWr9u1ricGwCNfWFZk-keS2jsnwW5n3KweVSkkDBPSSwDKKjOZmkM9Al4-w43-ZH4vnEZaLV6ETvUio69HKfJdorcFFKTcQAXY-LLriqDnfpHSk2SCGlB7nsGHQc_0QUC6l0FVUw-pnGmypCE6YOJzF8v4_tFaS0ck9dVPk6qCw"
+              },
+              {
+                "id": 2,
+                "platform": "Threads",
+                "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+                "content": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+                "snippet": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-28T19:56:53.012536",
+                "tags": [],
+                "source_url": "/go/v1/AZyw0u-G4wakazK-0AFe8cmzQs2l5lsdIfXtXXpZgbKbDRxY6thJRycfRLdAA2pB81tIsC9pKM_q6NbEKPr01mqidFG5bT7pDsCGTmDyFxFkcDmA4nPGYE-hc0FTa81hM7D6yBr15rZ5LTZlCmM609C-zSVHykjXR8rxGvM2C8IncY6nWzSE4xp38f6j8gdahHLvqMOKYzAGWkyF-0Ken4RI1TIP"
+              },
+              {
+                "id": 3,
+                "platform": "Threads",
+                "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+                "content": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+                "snippet": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "content_strategy",
+                "confidence": 7,
+                "discovered_at": "2026-12-28T19:56:53.012561",
+                "tags": [],
+                "source_url": "/go/v1/AZyw0u-G4wakazK-0AFe8cmzQs2l5lsdIfXtXXpZgsbtQCuv1UzC2cS6SLK5KHbscGAx0msdhsgLQlCe5VdJ5E-9TBO-Oj_S2nyOdjNhC3rN1qZHcfq5CFYvLnMm4kNsdllLkljnfyr4F0dtorpMS5K8B2dxvtdC_to-0Y2XK0Wuq_UgIsM9duT2ZnBfc4pqPuYOwyvzhap3K639ToPjpj7v5dF3ra-__JdIkdIRgI2z9AM"
+              }
+            ]
+          ],
+          [
+            "bidding",
+            [
+              {
+                "id": 4,
+                "platform": "Yandex Direct",
+                "title": "Стратегии Яндекс Директ в 2026: полный гайд по выбору и настройке",
+                "content": "Яндекс рекомендует автоматические стратегии для большинства задач: алгоритм может чаще реагировать на изменения в данных и учитывать больше факторов…",
+                "snippet": "Яндекс рекомендует автоматические стратегии для большинства задач: алгоритм может чаще реагировать на изменения в данных и учитывать больше факторов…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "bidding",
+                "confidence": 8,
+                "discovered_at": "2026-12-28T19:57:07.999381",
+                "tags": [],
+                "source_url": "/go/v1/AfT5su1QBoFCazK_DAG6KQvdX0XvPpJuOOeiOnzTgORPkk5qWKm1ilIUy067j-UfiY7_mY2EaaSypIcjEp8N7Y53sk5ytDNM_wzwMNd2uoXF0gB3gFWQsgMOGJ_mJhl2d1m0De8zzl0LUVVJDyqUV27Gx2pSgJP3ckQri7ffB9Xtri8V79-0-LRtP4BL_6FCCHZOmLcv2iNvhtrb-BXKDFhipVGL7EWo0lPK6p1gxvwrM_Ss8Pdr0pOof0k_ztyOo0Nv-mEUFw9hjT4RJZZ8Bw"
+              },
+              {
+                "id": 5,
+                "platform": "Yandex Direct",
+                "title": "Стратегии в Яндекс Директе 2026: конверсии, клики, ДРР",
+                "content": "Автостратегии работают через механизм машинного обучения: система анализирует поведение пользователей, историю конверсий по счётчику Яндекс Метрики и…",
+                "snippet": "Автостратегии работают через механизм машинного обучения: система анализирует поведение пользователей, историю конверсий по счётчику Яндекс Метрики и…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "bidding",
+                "confidence": 8,
+                "discovered_at": "2026-12-28T19:57:07.999430",
+                "tags": [],
+                "source_url": "/go/v1/AfT5su1QBoFCazK_DAG6KQvdX0XvPpJuOOeiOnzTgZTbOXGjuo1eSPt9YMcBpQIJbVFJE3GBI6mGexjuLcI55EJjPC1IsZNxqfb5rwbRGuOYlvA0kWwWmPW3mRTgUs18tBGgRV1fmE3-tbuNkX6Zs2OyCrJE3zhlQ3aUaeiztRH0AOLTbMtQCR5kafT86P43xEnX8UdWKHUdQK0AO2YsHzc7iv0GNTURSM4F1EII"
+              },
+              {
+                "id": 6,
+                "platform": "Yandex Direct",
+                "title": "Систематизация и масштабирование результатов: как оптимизировать ставки в Яндекс",
+                "content": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+                "snippet": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "bidding",
+                "confidence": 8,
+                "discovered_at": "2026-12-28T19:57:07.999454",
+                "tags": [],
+                "source_url": "/go/v1/AfT5su1QBoFCazK_DAG6KQvdX0XvPpJuOOeiOnzTguNRaGD2UciLE9Sg9KyK2FP1wmkEsCokfwJnCTtGLLPg1DDa97docuxcF3_eNjs7UAb5cVtp8h_cUjz2JIvWXTK1cXZmYqPDTk2TX3a7A9t0Fmy_19UcfGAnZZe1-Wqyoe53QBBCjcom6XYsqDLfxikVz6cwgopaiRs5XVv2Ijl4dtTL_jW6VgDPSTQQTeI5wj2QLbODw5ECWL4QCnibaLTByDk4C5VYPbQoj_n3paLPBwRKHj3uMxs9h4fCkdzjyRPj0v0AGIYAawc"
+              }
+            ]
+          ],
+          [
+            "filtering",
+            [
+              {
+                "id": 7,
+                "platform": "Yandex Direct",
+                "title": "Минус-слова для Яндекс Директа в 2026: список из 615 фраз и как собрать свой — Д",
+                "content": "September 18, 2026 - …может искать «доставка обедов в Казани», и показ будет. Минусуйте те города, что всплыли в отчете, а не весь список страны.",
+                "snippet": "September 18, 2026 - …может искать «доставка обедов в Казани», и показ будет. Минусуйте те города, что всплыли в отчете, а не весь список страны.",
+                "summary": "",
+                "source_published_at": "",
+                "category": "filtering",
+                "confidence": 8,
+                "discovered_at": "2026-12-28T19:57:09.051358",
+                "tags": [],
+                "source_url": "/go/v1/AQinqU7RHb-sazK_DAFlHXFQC8ZOfez6_YVF5T-FgktHp4cNLc5h2tHSwMaZZwpsE_xIJQOQ931BY2Y7GOOmVrMeH8VoxrjWfLrZwo4BmlFoT8gJysX0-Q_n4fQlAsh-R_5miXaZWuJ4CKh_NhDuJdMr5yTPd1yF2pKGIyyShtoKkmhi0s0QwrAy-g4XeqTckAHjLRSWEg9zihGAAF5WFYRZ8oTB0OQVevafotCm4ZTIkc4rMIrBET2ZY35eYe-fD2W-wyejkUCvBA"
+              },
+              {
+                "id": 8,
+                "platform": "Yandex Direct",
+                "title": "Минус-слова для Яндекс Директа: что это такое, как подобрать и добавить минус-фр",
+                "content": "April 21, 2026 - Пример. Если добавить минус-слово «скачать», объявление не будет показываться по любым запросам с этим словом — например…",
+                "snippet": "April 21, 2026 - Пример. Если добавить минус-слово «скачать», объявление не будет показываться по любым запросам с этим словом — например…",
+                "summary": "",
+                "source_published_at": "",
+                "category": "filtering",
+                "confidence": 8,
+                "discovered_at": "2026-12-28T19:57:09.051409",
+                "tags": [],
+                "source_url": "/go/v1/AQinqU7RHb-sazK_DAFlHXFQC8ZOfez6_YVF5T-Fg6GgCec8_TNyU8t00zuYrhHHKg-JMfOXYzf_uzsV4OYIttwBTEt6lvOnwuXJcnWiiLs8tbWeB_1DDKQ_62QaGNdWoayVqDIJdpxzzj-mudnZT9RxlBZW9GI8oDqP4UpJpK-fjJKGsVnD8iA-y70ZuJ4U3Pdh96b-sRrkgQmFCKOtM5qh5Fz53XRdjPKYfk38ayERjm4LdFYaYzg35vSThvw0IdcOqDZ8thgJ"
+              },
+              {
+                "id": 9,
+                "platform": "Yandex Direct",
+                "title": "Минус-слова в Яндекс Директе: настройка, списки и автоматизация в 2026",
+                "content": "February 18, 2026 - В минус-фразе использована не та часть речи · Пример: запрос …",
+                "snippet": "February 18, 2026 - В минус-фразе использована не та часть речи · Пример: запрос …",
+                "summary": "",
+                "source_published_at": "",
+                "category": "filtering",
+                "confidence": 8,
+                "discovered_at": "2026-12-28T19:57:09.051434",
+                "tags": [],
+                "source_url": "/go/v1/AQinqU7RHb-sazK_DAFlHXFQC8ZOfez6_YVF5T-FhA1Ex71d5pc6hn_QFKif9Jbh3sl5GBvIhYS-KrWV9Ox-Ok5yok_WEJTAEpnPRsOOVIUPdqrS514pEyKFX95fc-jSiBvT-H64fYawGYq9_GzkLgTLbLRcXbmwcKIjugT12Imh19D8q-3Y8FOg6Ii4gGY7hBzmD4RJjl1B9odF0xp0PGHECNQLZntlxDawO4aK0tg3QRsuH3lP3GN773oWNIrUcUrR-8V6X8EtAg"
+              }
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "insights": [
+    {
+      "id": 1,
+      "platform": "Threads",
+      "title": "Как продвигаться в Threads в 2026 году: алгоритмы, контент и аналитика – PR-CY Б",
+      "content": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+      "snippet": "August 24, 2026 - По данным Meta, посты с темой в среднем получают больше просмотров, чем посты без нее.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-28T19:56:53.012487",
+      "tags": [],
+      "source_url": "/go/v1/AZyw0u-G4wakazK-0AFe8cmzQs2l5lsdIfXtXXpZgG9FeR7ciaWQH45KnejFRUapTJFHX9NPTFlkBPsnL94xrD_lxH03bW7thOm8qeXDWr9u1ricGwCNfWFZk-keS2jsnwW5n3KweVSkkDBPSSwDKKjOZmkM9Al4-w43-ZH4vnEZaLV6ETvUio69HKfJdorcFFKTcQAXY-LLriqDnfpHSk2SCGlB7nsGHQc_0QUC6l0FVUw-pnGmypCE6YOJzF8v4_tFaS0ck9dVPk6qCw"
+    },
+    {
+      "id": 2,
+      "platform": "Threads",
+      "title": "Продвижение в Threads в 2026: гайд по росту | Heroverin SMM",
+      "content": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+      "snippet": "June 15, 2026 - Контент, который набирает охваты: Редкие публикации. Алгоритм любит активность — длинные паузы откатывают охваты назад.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-28T19:56:53.012536",
+      "tags": [],
+      "source_url": "/go/v1/AZyw0u-G4wakazK-0AFe8cmzQs2l5lsdIfXtXXpZgbKbDRxY6thJRycfRLdAA2pB81tIsC9pKM_q6NbEKPr01mqidFG5bT7pDsCGTmDyFxFkcDmA4nPGYE-hc0FTa81hM7D6yBr15rZ5LTZlCmM609C-zSVHykjXR8rxGvM2C8IncY6nWzSE4xp38f6j8gdahHLvqMOKYzAGWkyF-0Ken4RI1TIP"
+    },
+    {
+      "id": 3,
+      "platform": "Threads",
+      "title": "Стратегия продвижения в Threads для бизнеса: рост через разговоры",
+      "content": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+      "snippet": "September 27, 2026 - Какие цифры смотреть в Threads: Просмотры показывают охват, но сами по себе мало что говорят.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "content_strategy",
+      "confidence": 7,
+      "discovered_at": "2026-12-28T19:56:53.012561",
+      "tags": [],
+      "source_url": "/go/v1/AZyw0u-G4wakazK-0AFe8cmzQs2l5lsdIfXtXXpZgsbtQCuv1UzC2cS6SLK5KHbscGAx0msdhsgLQlCe5VdJ5E-9TBO-Oj_S2nyOdjNhC3rN1qZHcfq5CFYvLnMm4kNsdllLkljnfyr4F0dtorpMS5K8B2dxvtdC_to-0Y2XK0Wuq_UgIsM9duT2ZnBfc4pqPuYOwyvzhap3K639ToPjpj7v5dF3ra-__JdIkdIRgI2z9AM"
+    },
+    {
+      "id": 4,
+      "platform": "Yandex Direct",
+      "title": "Стратегии Яндекс Директ в 2026: полный гайд по выбору и настройке",
+      "content": "Яндекс рекомендует автоматические стратегии для большинства задач: алгоритм может чаще реагировать на изменения в данных и учитывать больше факторов…",
+      "snippet": "Яндекс рекомендует автоматические стратегии для большинства задач: алгоритм может чаще реагировать на изменения в данных и учитывать больше факторов…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "bidding",
+      "confidence": 8,
+      "discovered_at": "2026-12-28T19:57:07.999381",
+      "tags": [],
+      "source_url": "/go/v1/AfT5su1QBoFCazK_DAG6KQvdX0XvPpJuOOeiOnzTgORPkk5qWKm1ilIUy067j-UfiY7_mY2EaaSypIcjEp8N7Y53sk5ytDNM_wzwMNd2uoXF0gB3gFWQsgMOGJ_mJhl2d1m0De8zzl0LUVVJDyqUV27Gx2pSgJP3ckQri7ffB9Xtri8V79-0-LRtP4BL_6FCCHZOmLcv2iNvhtrb-BXKDFhipVGL7EWo0lPK6p1gxvwrM_Ss8Pdr0pOof0k_ztyOo0Nv-mEUFw9hjT4RJZZ8Bw"
+    },
+    {
+      "id": 5,
+      "platform": "Yandex Direct",
+      "title": "Стратегии в Яндекс Директе 2026: конверсии, клики, ДРР",
+      "content": "Автостратегии работают через механизм машинного обучения: система анализирует поведение пользователей, историю конверсий по счётчику Яндекс Метрики и…",
+      "snippet": "Автостратегии работают через механизм машинного обучения: система анализирует поведение пользователей, историю конверсий по счётчику Яндекс Метрики и…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "bidding",
+      "confidence": 8,
+      "discovered_at": "2026-12-28T19:57:07.999430",
+      "tags": [],
+      "source_url": "/go/v1/AfT5su1QBoFCazK_DAG6KQvdX0XvPpJuOOeiOnzTgZTbOXGjuo1eSPt9YMcBpQIJbVFJE3GBI6mGexjuLcI55EJjPC1IsZNxqfb5rwbRGuOYlvA0kWwWmPW3mRTgUs18tBGgRV1fmE3-tbuNkX6Zs2OyCrJE3zhlQ3aUaeiztRH0AOLTbMtQCR5kafT86P43xEnX8UdWKHUdQK0AO2YsHzc7iv0GNTURSM4F1EII"
+    },
+    {
+      "id": 6,
+      "platform": "Yandex Direct",
+      "title": "Систематизация и масштабирование результатов: как оптимизировать ставки в Яндекс",
+      "content": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+      "snippet": "April 16, 2026 - Настройка расписания: найдите пиковые часы по CR и ставьте повышающие коэффициенты; в непиковые часы снижайте.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "bidding",
+      "confidence": 8,
+      "discovered_at": "2026-12-28T19:57:07.999454",
+      "tags": [],
+      "source_url": "/go/v1/AfT5su1QBoFCazK_DAG6KQvdX0XvPpJuOOeiOnzTguNRaGD2UciLE9Sg9KyK2FP1wmkEsCokfwJnCTtGLLPg1DDa97docuxcF3_eNjs7UAb5cVtp8h_cUjz2JIvWXTK1cXZmYqPDTk2TX3a7A9t0Fmy_19UcfGAnZZe1-Wqyoe53QBBCjcom6XYsqDLfxikVz6cwgopaiRs5XVv2Ijl4dtTL_jW6VgDPSTQQTeI5wj2QLbODw5ECWL4QCnibaLTByDk4C5VYPbQoj_n3paLPBwRKHj3uMxs9h4fCkdzjyRPj0v0AGIYAawc"
+    },
+    {
+      "id": 7,
+      "platform": "Yandex Direct",
+      "title": "Минус-слова для Яндекс Директа в 2026: список из 615 фраз и как собрать свой — Д",
+      "content": "September 18, 2026 - …может искать «доставка обедов в Казани», и показ будет. Минусуйте те города, что всплыли в отчете, а не весь список страны.",
+      "snippet": "September 18, 2026 - …может искать «доставка обедов в Казани», и показ будет. Минусуйте те города, что всплыли в отчете, а не весь список страны.",
+      "summary": "",
+      "source_published_at": "",
+      "category": "filtering",
+      "confidence": 8,
+      "discovered_at": "2026-12-28T19:57:09.051358",
+      "tags": [],
+      "source_url": "/go/v1/AQinqU7RHb-sazK_DAFlHXFQC8ZOfez6_YVF5T-FgktHp4cNLc5h2tHSwMaZZwpsE_xIJQOQ931BY2Y7GOOmVrMeH8VoxrjWfLrZwo4BmlFoT8gJysX0-Q_n4fQlAsh-R_5miXaZWuJ4CKh_NhDuJdMr5yTPd1yF2pKGIyyShtoKkmhi0s0QwrAy-g4XeqTckAHjLRSWEg9zihGAAF5WFYRZ8oTB0OQVevafotCm4ZTIkc4rMIrBET2ZY35eYe-fD2W-wyejkUCvBA"
+    },
+    {
+      "id": 8,
+      "platform": "Yandex Direct",
+      "title": "Минус-слова для Яндекс Директа: что это такое, как подобрать и добавить минус-фр",
+      "content": "April 21, 2026 - Пример. Если добавить минус-слово «скачать», объявление не будет показываться по любым запросам с этим словом — например…",
+      "snippet": "April 21, 2026 - Пример. Если добавить минус-слово «скачать», объявление не будет показываться по любым запросам с этим словом — например…",
+      "summary": "",
+      "source_published_at": "",
+      "category": "filtering",
+      "confidence": 8,
+      "discovered_at": "2026-12-28T19:57:09.051409",
+      "tags": [],
+      "source_url": "/go/v1/AQinqU7RHb-sazK_DAFlHXFQC8ZOfez6_YVF5T-Fg6GgCec8_TNyU8t00zuYrhHHKg-JMfOXYzf_uzsV4OYIttwBTEt6lvOnwuXJcnWiiLs8tbWeB_1DDKQ_62QaGNdWoayVqDIJdpxzzj-mudnZT9RxlBZW9GI8oDqP4UpJpK-fjJKGsVnD8iA-y70ZuJ4U3Pdh96b-sRrkgQmFCKOtM5qh5Fz53XRdjPKYfk38ayERjm4LdFYaYzg35vSThvw0IdcOqDZ8thgJ"
+    },
+    {
+      "id": 9,
+      "platform": "Yandex Direct",
+      "title": "Минус-слова в Яндекс Директе: настройка, списки и автоматизация в 2026",
+      "content": "February 18, 2026 - В минус-фразе использована не та часть речи · Пример: запрос …",
+      "snippet": "February 18, 2026 - В минус-фразе использована не та часть речи · Пример: запрос …",
+      "summary": "",
+      "source_published_at": "",
+      "category": "filtering",
+      "confidence": 8,
+      "discovered_at": "2026-12-28T19:57:09.051434",
+      "tags": [],
+      "source_url": "/go/v1/AQinqU7RHb-sazK_DAFlHXFQC8ZOfez6_YVF5T-FhA1Ex71d5pc6hn_QFKif9Jbh3sl5GBvIhYS-KrWV9Ox-Ok5yok_WEJTAEpnPRsOOVIUPdqrS514pEyKFX95fc-jSiBvT-H64fYawGYq9_GzkLgTLbLRcXbmwcKIjugT12Imh19D8q-3Y8FOg6Ii4gGY7hBzmD4RJjl1B9odF0xp0PGHECNQLZntlxDawO4aK0tg3QRsuH3lP3GN773oWNIrUcUrR-8V6X8EtAg"
+    }
+  ],
+  "statistics": {
+    "sources_analyzed": 27,
+    "insights_found": 9
+  },
+  "ended_at": "2026-12-28T19:57:12.567265"
+}
